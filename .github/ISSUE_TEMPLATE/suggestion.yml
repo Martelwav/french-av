@@ -1,0 +1,26 @@
+name: 💡 Proposer une idée
+description: Une fonction ou une amélioration pour Point Vidéo ou BAL
+title: "[Idée] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: produit
+    attributes:
+      label: Logiciel
+      options:
+        - Point Vidéo
+        - BAL
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+      description: Qu'aimeriez-vous pouvoir faire ?
+    validations:
+      required: true
+  - type: textarea
+    id: usage
+    attributes:
+      label: Dans quelle situation ?
+      description: Le contexte (concert, conférence, théâtre…) aide à bien comprendre le besoin.
