@@ -1,8 +1,8 @@
 /* ================== À RÉGLER ==================
    Les installeurs sont hébergés dans les « Releases » du dépôt GitHub.
-   Une release par logiciel, avec un tag fixe (« point-video » et « bal ») :
-   pour publier une nouvelle version, on remplace les fichiers de la release
-   et on change "version" et les noms de fichiers ci-dessous.
+   Point Vidéo : release du dépôt point-video (tag de la version, ex. v2.9.2).
+   BAL : release « bal » du dépôt BAL.
+   Pour publier une nouvelle version : changer "version", "tag" et les noms de fichiers ci-dessous.
    "soon: true" grise un bouton tant que le fichier n'est pas en ligne. */
 const SITE = {
   owner: "Martelwav",
@@ -10,11 +10,12 @@ const SITE = {
   products: {
     pv: {
       version: "2.9.2",
-      tag: "point-video",
+      tag: "v2.9.2",
+      repo: "point-video",   // les installeurs sont joints à la release v2.9.2 du dépôt point-video
       files: [
-        { os: "win", label: "Windows",           sub: "10 et 11 · 64 bits", file: "Point_Video_2_9_2_-_Windows.zip" },
-        { os: "mac", label: "Mac Apple Silicon", sub: "M1 à M4",            file: "Point_Video_2_9_2_-_Mac_Apple_Silicon.zip" },
-        { os: "mac", label: "Mac Intel",         sub: "Processeur Intel",   file: "Point_Video_2_9_2_-_Mac_Intel.zip" }
+        { os: "win", label: "Windows",           sub: "10 et 11 · 64 bits", file: "Point.Video.2.9.2.-.Windows.zip" },
+        { os: "mac", label: "Mac Apple Silicon", sub: "M1 à M4",            file: "Point.Video.2.9.2.-.Mac.Apple.Silicon.zip" },
+        { os: "mac", label: "Mac Intel",         sub: "Processeur Intel",   file: "Point.Video.2.9.2.-.Mac.Intel.zip" }
       ],
       source: "https://github.com/Martelwav/point-video", license: "GPLv3"
     },

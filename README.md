@@ -15,14 +15,14 @@ Site de présentation et de téléchargement de **Point Vidéo** (lecture vidéo
 
 ## Installeurs
 
-Les installeurs ne sont pas dans le dépôt : ils sont joints aux **Releases** GitHub, une par logiciel, avec un tag fixe :
+Les installeurs ne sont pas dans ce dépôt : ils sont joints aux **Releases** GitHub du dépôt de chaque logiciel :
 
-| Logiciel | Tag | Fichiers |
+| Logiciel | Dépôt et tag | Fichiers |
 |---|---|---|
-| Point Vidéo | `point-video` | `Point_Video_2_9_2_-_Windows.zip`, `Point_Video_2_9_2_-_Mac_Apple_Silicon.zip`, `Point_Video_2_9_2_-_Mac_Intel.zip` |
-| BAL | `bal` | `BAL-Windows-Setup.exe` (à venir), `BAL-Mac.dmg` (à venir) |
+| Point Vidéo | `point-video`, tag `v2.9.2` | `Point.Video.2.9.2.-.Windows.zip`, `Point.Video.2.9.2.-.Mac.Apple.Silicon.zip`, `Point.Video.2.9.2.-.Mac.Intel.zip` |
+| BAL | `BAL`, tag `bal` | `BAL-Windows-Setup.exe` (à venir), `BAL-Mac.dmg` (à venir) |
 
-Pour publier une nouvelle version : remplacer les fichiers dans la release, puis changer le numéro de version et les noms de fichiers en haut de `assets/site.js`.
+Pour publier une nouvelle version : créer la release dans le dépôt du logiciel, puis changer le numéro de version, le tag et les noms de fichiers en haut de `assets/site.js`.
 
 Code source : [Point Vidéo](https://github.com/Martelwav/point-video) · [BAL](https://github.com/Martelwav/BAL)
 
