@@ -19,11 +19,12 @@ const SITE = {
       source: "https://github.com/Martelwav/point-video", license: "GPLv3"
     },
     bal: {
-      version: "1.2.0",
+      version: "1.6.0",
       tag: "bal",
+      repo: "BAL",   // les installeurs sont publiés automatiquement par le dépôt BAL (release « bal »)
       files: [
-        { os: "win", label: "Windows", sub: "10 et 11 · 64 bits", file: "BAL-Windows-Setup.exe", soon: true },
-        { os: "mac", label: "Mac",     sub: "Bientôt disponible", file: "BAL-Mac.dmg", soon: true }
+        { os: "win", label: "Windows", sub: "10 et 11 · 64 bits",       file: "BAL-Windows-Setup.exe" },
+        { os: "mac", label: "Mac",     sub: "Apple Silicon et Intel",   file: "BAL-Mac.dmg" }
       ],
       source: "https://github.com/Martelwav/BAL", license: "AGPLv3"
     }
@@ -42,7 +43,7 @@ const BASE = `https://github.com/${SITE.owner}/${SITE.repo}`;
 /* --- langue de la page (fr par défaut, en pour /en/) --- */
 const EN = document.documentElement.lang === "en";
 const tr = (fr, en) => EN ? en : fr;
-const SUB_EN = { "10 et 11 · 64 bits": "10 & 11 · 64-bit", "M1 à M4": "M1 to M4", "Processeur Intel": "Intel processor", "Bientôt disponible": "Coming soon" };
+const SUB_EN = { "10 et 11 · 64 bits": "10 & 11 · 64-bit", "M1 à M4": "M1 to M4", "Processeur Intel": "Intel processor", "Bientôt disponible": "Coming soon", "Apple Silicon et Intel": "Apple Silicon & Intel" };
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -51,13 +52,14 @@ const fmt = s => { s = Math.max(0, Math.ceil(s)); return String(Math.floor(s / 6
 /* --- versions et boutons de téléchargement --- */
 for (const [key, p] of Object.entries(SITE.products)) {
   $$(`[data-ver="${key}"]`).forEach(el => el.textContent = "Version " + p.version);
+  const base = p.repo ? `https://github.com/${SITE.owner}/${p.repo}` : BASE;
   $$(`[data-downloads="${key}"]`).forEach(box => {
     let html = p.files.map(f => {
-      const href = `${BASE}/releases/download/${p.tag}/${encodeURIComponent(f.file)}`;
+      const href = `${base}/releases/download/${p.tag}/${encodeURIComponent(f.file)}`;
       return `<a class="btn${f.soon ? " off" : ""}" href="${f.soon ? "#" : href}">${ICONS[f.os]}<span>${f.label}<small>${EN ? (SUB_EN[f.sub] || f.sub) : f.sub}</small></span></a>`;
     }).join("");
     if (p.source) html += `<a class="btn ghost" href="${p.source}">${ICONS.code}<span>${tr("Code source", "Source code")}<small>Open source · ${p.license}</small></span></a>`;
-    html += `<a class="btn ghost" href="${BASE}/releases/tag/${p.tag}">${ICONS.list}<span>${tr("Toutes les versions", "All versions")}<small>${tr("Notes et fichiers", "Notes and files")}</small></span></a>`;
+    html += `<a class="btn ghost" href="${base}/releases/tag/${p.tag}">${ICONS.list}<span>${tr("Toutes les versions", "All versions")}<small>${tr("Notes et fichiers", "Notes and files")}</small></span></a>`;
     box.innerHTML = html;
   });
 }
