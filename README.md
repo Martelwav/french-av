@@ -4,7 +4,8 @@ Site de présentation et de téléchargement de **Point Vidéo** (lecture vidéo
 
 - `index.html` : accueil
 - `point-video.html`, `bal.html` : une page par logiciel
-- `assets/` : style, script, polices (Barlow, licence SIL OFL)
+- `en/` : version anglaise des trois pages (générée depuis les pages françaises)
+- `assets/` : style, script, polices (Barlow, licence SIL OFL), logo FAV
 
 ## Licences
 

@@ -39,6 +39,10 @@ const ICONS = {
 };
 
 const BASE = `https://github.com/${SITE.owner}/${SITE.repo}`;
+/* --- langue de la page (fr par défaut, en pour /en/) --- */
+const EN = document.documentElement.lang === "en";
+const tr = (fr, en) => EN ? en : fr;
+const SUB_EN = { "10 et 11 · 64 bits": "10 & 11 · 64-bit", "M1 à M4": "M1 to M4", "Processeur Intel": "Intel processor", "Bientôt disponible": "Coming soon" };
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -50,10 +54,10 @@ for (const [key, p] of Object.entries(SITE.products)) {
   $$(`[data-downloads="${key}"]`).forEach(box => {
     let html = p.files.map(f => {
       const href = `${BASE}/releases/download/${p.tag}/${encodeURIComponent(f.file)}`;
-      return `<a class="btn${f.soon ? " off" : ""}" href="${f.soon ? "#" : href}">${ICONS[f.os]}<span>${f.label}<small>${f.sub}</small></span></a>`;
+      return `<a class="btn${f.soon ? " off" : ""}" href="${f.soon ? "#" : href}">${ICONS[f.os]}<span>${f.label}<small>${EN ? (SUB_EN[f.sub] || f.sub) : f.sub}</small></span></a>`;
     }).join("");
-    if (p.source) html += `<a class="btn ghost" href="${p.source}">${ICONS.code}<span>Code source<small>Open source · ${p.license}</small></span></a>`;
-    html += `<a class="btn ghost" href="${BASE}/releases/tag/${p.tag}">${ICONS.list}<span>Toutes les versions<small>Notes et fichiers</small></span></a>`;
+    if (p.source) html += `<a class="btn ghost" href="${p.source}">${ICONS.code}<span>${tr("Code source", "Source code")}<small>Open source · ${p.license}</small></span></a>`;
+    html += `<a class="btn ghost" href="${BASE}/releases/tag/${p.tag}">${ICONS.list}<span>${tr("Toutes les versions", "All versions")}<small>${tr("Notes et fichiers", "Notes and files")}</small></span></a>`;
     box.innerHTML = html;
   });
 }
@@ -82,7 +86,14 @@ setInterval(meters, 110);
    Point Vidéo : fenêtre principale (cue list, GO, fondu)
    ========================================================= */
 function pvMain(root) {
-  const CUES = [
+  const CUES = EN ? [
+    { t: "Opening – jingle", s: "ProRes 4444 · loop ×1", d: 14, c: "#f5a623", sc: 0 },
+    { t: "Holding logo", s: "Image · 1 s fade", d: 10, c: "#9b7bff", sc: 3 },
+    { t: "Speaker 1 – lower third", s: "H.264 · 0.5 s fade", d: 12, c: "#4c8dff", sc: 1 },
+    { t: "Presentation clip", s: "HEVC · follow on", d: 16, c: "#3ecf8e", sc: 2 },
+    { t: "Break – countdown", s: "Countdown 15:00", d: 11, c: "#e5484d", sc: 4 },
+    { t: "Back to stage", s: "MXF · fade to black", d: 13, c: "#f5a623", sc: 0 }
+  ] : [
     { t: "Ouverture – jingle", s: "ProRes 4444 · boucle ×1", d: 14, c: "#f5a623", sc: 0 },
     { t: "Logo d'attente", s: "Image · fondu 1 s", d: 10, c: "#9b7bff", sc: 3 },
     { t: "Intervenant 1 – titrage", s: "H.264 · fondu 0,5 s", d: 12, c: "#4c8dff", sc: 1 },
@@ -90,10 +101,11 @@ function pvMain(root) {
     { t: "Pause – compte à rebours", s: "Compte à rebours 15:00", d: 11, c: "#e5484d", sc: 4 },
     { t: "Retour plateau", s: "MXF · fondu au noir", d: 13, c: "#f5a623", sc: 0 }
   ];
-  const NOTES = ["Attendre le signal du régisseur", "Lancer à la fin des applaudissements", "Top départ sur « merci »", "Couper la musique avant", "Vérifier le micro HF 2", "Dernier cue de la partie"];
+  const NOTES = EN ? ["Wait for the stage manager's cue", "Go at the end of the applause", "Go on “thank you”", "Kill the music first", "Check wireless mic 2", "Last cue of this part"]
+    : ["Attendre le signal du régisseur", "Lancer à la fin des applaudissements", "Top départ sur « merci »", "Couper la musique avant", "Vérifier le micro HF 2", "Dernier cue de la partie"];
   const list = $(".pv-list", root), pgm = $(".pv-mon.pgm .scr", root), pvw = $(".pv-mon.pvw .scr", root);
   const tc = $(".pv-remain .tc", root), prog = $(".pv-prog div", root), go = $(".pv-go", root), note = $(".pv-note span", root);
-  list.innerHTML = `<div class="pv-row sep">Partie 1 · Accueil</div>` + CUES.map((c, i) =>
+  list.innerHTML = `<div class="pv-row sep">${tr("Partie 1 · Accueil", "Part 1 · Welcome")}</div>` + CUES.map((c, i) =>
     `<div class="pv-row" data-i="${i}"><span class="tag" style="background:${c.c}"></span><span class="n">${i + 1}</span><span class="t">${c.t}<small>${c.s}</small></span><span class="d">${fmt(c.d)}</span></div>`).join("");
   const rows = $$(".pv-row[data-i]", list);
   let cur = -1, t0 = 0;
@@ -142,13 +154,13 @@ function padsAnim(root, names, colors, keys) {
 /* --- retour plateau --- */
 function stageReturn(root) {
   const big = $(".big", root), clock = $(".clock", root), msg = $(".msg", root);
-  const MSG = ["Il reste 5 minutes", "Questions du public", "Conclure, s'il vous plaît"];
+  const MSG = EN ? ["5 minutes left", "Audience questions", "Please wrap up"] : ["Il reste 5 minutes", "Questions du public", "Conclure, s'il vous plaît"];
   let rem = 7 * 60 + 12, m = 0;
   setInterval(() => {
     rem = rem <= 0 ? 7 * 60 + 12 : rem - 7;
     big.textContent = fmt(rem);
     big.classList.toggle("warn", rem < 180 && rem >= 60); big.classList.toggle("crit", rem < 60);
-    const d = new Date(); clock.textContent = d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+    const d = new Date(); clock.textContent = d.toLocaleTimeString(EN ? "en-GB" : "fr-FR", { hour: "2-digit", minute: "2-digit" });
   }, 400);
   setInterval(() => {
     msg.textContent = MSG[m++ % MSG.length];
@@ -239,8 +251,8 @@ addEventListener("resize", fit); fit();
 $$("[data-anim]").forEach(el => {
   const a = el.dataset.anim;
   if (a === "pv-main") pvMain(el);
-  if (a === "pv-pads") padsAnim(el, ["Jingle", "Applause", "Logo", "Countdown", "Titre 1", "Titre 2", "Vidéo fin", "Noir", "Attente", "Bonus"], ["#f5a623", "#4c8dff", "#3ecf8e", "#e5484d", "#9b7bff"], ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]);
-  if (a === "bal-pads") padsAnim(el, ["Applause", "Intro", "Sting", "Rire", "Porte", "Pluie", "Tonnerre", "Clic", "Jingle", "Outro", "Vent", "Foule", "Gong", "Bip", "Cloche", "Fanfare"], ["#e5484d", "#f5a623", "#4c8dff", "#3ecf8e"], [..."123456789"].concat(["10", "11", "12", "13", "14", "15", "16"]));
+  if (a === "pv-pads") padsAnim(el, EN ? ["Jingle", "Applause", "Logo", "Countdown", "Title 1", "Title 2", "End video", "Black", "Holding", "Bonus"] : ["Jingle", "Applause", "Logo", "Countdown", "Titre 1", "Titre 2", "Vidéo fin", "Noir", "Attente", "Bonus"], ["#f5a623", "#4c8dff", "#3ecf8e", "#e5484d", "#9b7bff"], ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]);
+  if (a === "bal-pads") padsAnim(el, EN ? ["Applause", "Intro", "Sting", "Laugh", "Door", "Rain", "Thunder", "Click", "Jingle", "Outro", "Wind", "Crowd", "Gong", "Beep", "Bell", "Fanfare"] : ["Applause", "Intro", "Sting", "Rire", "Porte", "Pluie", "Tonnerre", "Clic", "Jingle", "Outro", "Vent", "Foule", "Gong", "Bip", "Cloche", "Fanfare"], ["#e5484d", "#f5a623", "#4c8dff", "#3ecf8e"], [..."123456789"].concat(["10", "11", "12", "13", "14", "15", "16"]));
   if (a === "stage") stageReturn(el);
   if (a === "bal-rack") balRack(el);
   if (a === "bal-player") balPlayer(el);

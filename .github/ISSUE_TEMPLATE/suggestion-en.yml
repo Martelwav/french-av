@@ -1,0 +1,26 @@
+name: 💡 Suggest an idea (English)
+description: A feature or improvement for Point Vidéo or BAL
+title: "[Idea] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: produit
+    attributes:
+      label: Software
+      options:
+        - Point Vidéo
+        - BAL
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Your idea
+      description: What would you like to be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: usage
+    attributes:
+      label: In what situation?
+      description: The context (concert, conference, theatre…) helps us understand the need.

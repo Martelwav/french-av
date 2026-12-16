@@ -1,0 +1,47 @@
+name: 🐞 Report a bug (English)
+description: A problem with Point Vidéo or BAL
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: produit
+    attributes:
+      label: Software
+      options:
+        - Point Vidéo
+        - BAL
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "e.g. 2.9.2"
+  - type: dropdown
+    id: systeme
+    attributes:
+      label: System
+      options:
+        - Windows
+        - Mac Apple Silicon
+        - Mac Intel
+  - type: textarea
+    id: probleme
+    attributes:
+      label: What happens?
+      description: Describe the problem and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: How to reproduce it?
+      placeholder: |
+        1. Open…
+        2. Click…
+        3. …
+  - type: textarea
+    id: materiel
+    attributes:
+      label: Hardware used (optional)
+      description: Audio interface, ATEM, Stream Deck, plugins… You can also drop screenshots here.

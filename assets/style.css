@@ -396,3 +396,5 @@ footer .igl{display:inline-flex;align-items:center;gap:7px;text-decoration:none;
 footer .igl:hover{color:var(--text)}
 footer .igl svg{width:18px;height:18px}
 @media (max-width:720px){nav.top .links a.ig{display:grid!important}.brand span{display:none}}
+nav.top .links a.lang{font-size:13px;letter-spacing:.08em;border:1px solid var(--line2);padding:5px 9px;margin-right:2px}
+@media (max-width:720px){nav.top .links a.lang{display:inline-block!important}}
