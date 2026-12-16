@@ -60,7 +60,7 @@ for src, lang, out, prod, pdf, other in MANUALS:
     # liens « Télécharger » du menu vers la page produit
     head_nav = head_nav.replace('<a class="cta" href="#telecharger">', f'<a class="cta" href="{prod}#telecharger">')
 
-    logo = '<span class="logo pv m">PV</span>' if is_pv else '<span class="logo bal m"><span>BAL</span><i></i></span>'
+    logo = (f'<img class="appicon m" src="{pre}assets/brand/pv-icon-128.png" alt="Point Vidéo">' if is_pv else f'<img class="appicon m" src="{pre}assets/brand/bal-icon-128.png" alt="BAL">')
     pdf_href = f"{pre}assets/manuels/{pdf}"
     doc = head_nav + f"""<header class="mhead"><div class="wrap">
   <div class="mtitle">{logo}<div><div class="caption">{t['ver']} {meta['version']} · {t['updated']}</div><h1>{meta['title']}</h1></div></div>

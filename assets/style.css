@@ -329,7 +329,7 @@ footer nav a:hover{color:var(--text)}
 .dev .led{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ecf8e;margin-right:6px;animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:.25}}
 .pipe{position:relative;height:84px;border-radius:12px;background:#11151f;border:1px solid #262d3f;overflow:hidden}
-.pipe .flow{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 18px,rgba(229,72,77,.55) 18px 22px);animation:flow 1.2s linear infinite}
+.pipe .flow{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 18px,rgba(143,134,255,.6) 18px 22px);animation:flow 1.2s linear infinite}
 @keyframes flow{to{background-position:44px 0}}
 .pipe .lab{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:11px;color:#c9d0de;background:radial-gradient(closest-side,rgba(17,21,31,.95),rgba(17,21,31,.55))}
 .pipe .lab b{display:block;color:#3ecf8e;font:700 18px "Barlow Condensed",sans-serif}
@@ -479,3 +479,19 @@ nav.top .links a.lang{font-size:13px;letter-spacing:.08em;border:1px solid var(-
 .mlinks a{color:var(--accent);font-weight:600;text-decoration:none}
 .mlinks a:hover{text-decoration:underline}
 .manual-text{min-width:0}.manual-text code{overflow-wrap:anywhere}.manual-text pre code{overflow-wrap:normal}
+
+/* icônes officielles des logiciels */
+.appicon{display:block;flex:none;height:auto;border-radius:22%;box-shadow:0 12px 30px -12px rgba(0,0,0,.7)}
+.appicon.xs{width:30px;border-radius:7px;box-shadow:none}
+.appicon.m{width:56px}
+.appicon.l{width:88px}
+/* BAL : néon cyan → violet de son icône */
+:root{--neon-c:#3fd8f2;--neon-b:#6a8cff;--neon-v:#b45cff;--bal:#8f7dff}
+body.bal{--accent:#8f86ff}
+body.bal .btn:not(.ghost):not(.off),.pcard.bal .more{background:linear-gradient(90deg,var(--neon-c),var(--neon-b) 50%,var(--neon-v));color:#0b0d16}
+.pcard.bal .more{background:none;color:#8f86ff}
+.pcard.bal{--accent:#8f86ff;--glow:rgba(106,140,255,.2)}
+body.bal .hero::before{background:radial-gradient(760px 400px at 20% 8%,rgba(63,216,242,.16),transparent 62%),radial-gradient(560px 320px at 88% 18%,rgba(180,92,255,.2),transparent 62%)}
+body.bal nav.top .links a.cta{background:linear-gradient(90deg,var(--neon-c),var(--neon-b) 50%,var(--neon-v));color:#0b0d16}
+.bal-rack.on{border-color:#8f86ff;background:rgba(106,140,255,.12)}
+.baldl .btn:not(.ghost):not(.off){background:linear-gradient(90deg,var(--neon-c),var(--neon-b) 50%,var(--neon-v));color:#0b0d16}

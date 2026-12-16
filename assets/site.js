@@ -180,7 +180,7 @@ function eqCurve(svg, phase) {
     const y = h / 2 - 9 * Math.exp(-Math.pow((x - 22) / 9, 2)) * Math.cos(phase) + 7 * Math.exp(-Math.pow((x - 62) / 12, 2)) * Math.sin(phase * .7 + 1) - 5 * Math.exp(-Math.pow((x - 88) / 8, 2));
     d += ` L${x} ${y.toFixed(2)}`;
   }
-  svg.innerHTML = `<path d="${d} L100 40 L0 40Z" fill="rgba(229,72,77,.16)"/><path d="${d}" fill="none" stroke="#e5484d" stroke-width="1.4" vector-effect="non-scaling-stroke"/><line x1="0" y1="20" x2="100" y2="20" stroke="#2c3447" stroke-width=".5" vector-effect="non-scaling-stroke"/>`;
+  svg.innerHTML = `<path d="${d} L100 40 L0 40Z" fill="rgba(106,140,255,.18)"/><path d="${d}" fill="none" stroke="#8f86ff" stroke-width="1.4" vector-effect="non-scaling-stroke"/><line x1="0" y1="20" x2="100" y2="20" stroke="#2c3447" stroke-width=".5" vector-effect="non-scaling-stroke"/>`;
 }
 function grBars(svg) {
   let s = ""; for (let i = 0; i < 18; i++) { const v = rnd(4, 30); s += `<rect x="${i * 5.6 + .6}" y="0" width="4" height="${v.toFixed(1)}" fill="#f5a623" opacity=".85"/>`; }

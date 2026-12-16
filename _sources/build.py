@@ -84,7 +84,7 @@ def vu(n=2, h=46):
 PV_MAIN = f"""<div class="win" data-anim="pv-main">
   {bar("Concert de gala.pvshow – Point Vidéo", "made by French AV 🇫🇷")}
   <div class="body">
-    <div class="pv-head"><span class="logo pv xs">PV</span><span class="lbl">Show · 6 cues</span>
+    <div class="pv-head"><img class="appicon xs" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><span class="lbl">Show · 6 cues</span>
       <div class="pv-seg"><span class="on">Liste</span><span>Pads</span></div></div>
     <div class="pv-ui">
       <div class="pv-list"></div>
@@ -134,7 +134,7 @@ def slot(name, vend, gfx, tags, lat, cls=""):
 BAL_RACK = f"""<div class="win" data-anim="bal-rack">
   {bar("Concert.bal – La Boîte A Live", "made by French AV 🇫🇷")}
   <div class="body">
-    <div class="bal-top"><span class="logo bal xs"><span>BAL</span><i></i></span><span class="lbl">Racks d'effets</span>
+    <div class="bal-top"><img class="appicon xs" src="assets/brand/bal-icon-128.png" alt="BAL"><span class="lbl">Racks d'effets</span>
       <div class="pv-seg" style="margin-left:14px"><span class="on">Racks</span><span>Lecteur</span><span>Performances</span></div>
       <div class="tcbox tc">01:12:00:00</div></div>
     <div class="bal-ui">
@@ -242,11 +242,11 @@ index = head("FAV · French AV · Point Vidéo & BAL, logiciels de régie gratui
   <div class="products">
     <a class="pcard pv rv" href="point-video.html">
       <div class="stage"><div class="fit">{PV_MAIN}</div></div>
-      <div class="pbody"><span class="logo pv m">PV</span><div><h2>Point Vidéo</h2><p>Lecture vidéo de régie pour conférences, concerts et événements.</p><span class="chip" data-ver="pv" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
+      <div class="pbody"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><h2>Point Vidéo</h2><p>Lecture vidéo de régie pour conférences, concerts et événements.</p><span class="chip" data-ver="pv" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
     </a>
     <a class="pcard bal rv" href="bal.html">
       <div class="stage"><div class="fit">{BAL_RACK}</div></div>
-      <div class="pbody"><span class="logo bal m"><span>BAL</span><i></i></span><div><h2>BAL · La Boîte A Live</h2><p>Hôte de plugins audio et lecteur de sons pour le spectacle vivant.</p><span class="chip" data-ver="bal" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
+      <div class="pbody"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><div><h2>BAL · La Boîte A Live</h2><p>Hôte de plugins audio et lecteur de sons pour le spectacle vivant.</p><span class="chip" data-ver="bal" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
     </a>
   </div>
 </div></header>
@@ -264,12 +264,12 @@ index = head("FAV · French AV · Point Vidéo & BAL, logiciels de régie gratui
 <section id="telecharger"><div class="wrap">
   <div class="sec-head rv"><div class="caption">Téléchargement</div><h2>Installez-les en deux minutes</h2></div>
   <div class="dl rv" style="margin-top:36px;--accent:var(--amber)">
-    <div class="top"><span class="logo pv m">PV</span><h2>Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
+    <div class="top"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><h2>Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
     <div class="btns" data-downloads="pv"></div>
     {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.2.pdf", "Point Vidéo")}
   </div>
-  <div class="dl rv" style="margin-top:20px;--accent:var(--red)">
-    <div class="top"><span class="logo bal m"><span>BAL</span><i></i></span><h2>BAL · La Boîte A Live</h2><span class="ver" data-ver="bal"></span></div>
+  <div class="dl rv baldl" style="margin-top:20px;--accent:#8f86ff">
+    <div class="top"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><h2>BAL · La Boîte A Live</h2><span class="ver" data-ver="bal"></span></div>
     <div class="btns" data-downloads="bal"></div>
     {mlinks("manuel-bal.html", "Manuel-BAL-1.6.0.pdf", "BAL")}
   </div>
@@ -281,7 +281,7 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
           "Point Vidéo : liste de cues, GO instantané, fondus, jusqu'à 4 sorties, retour plateau, ATEM, Stream Deck, PC de secours. Gratuit, Windows et Mac.", "pv") + nav("pv") + f"""
 <header class="hero"><div class="wrap prod-hero">
   <div>
-    <div class="title rv"><span class="logo pv l">PV</span><div><div class="caption">Lecture vidéo de régie</div><h1>Point Vidéo</h1></div></div>
+    <div class="title rv"><img class="appicon l" src="assets/brand/pv-icon-256.png" alt="Point Vidéo"><div><div class="caption">Lecture vidéo de régie</div><h1>Point Vidéo</h1></div></div>
     <p class="lead rv">Préparez vos vidéos, images et sons, puis lancez-les à l'écran d'une touche : fondus, boucles et temps restant toujours sous les yeux. Simple quand il faut, complet quand il le faut.</p>
     <div class="chips rv"><span class="chip" data-ver="pv">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">Français · English</span><span class="chip">Open source · GPLv3</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Télécharger Point Vidéo</a><a class="btn ghost" href="#fonctions">Voir les fonctions</a></div>
@@ -322,7 +322,7 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
 
 <section class="alt" id="telecharger"><div class="wrap">
   <div class="dl rv">
-    <div class="top"><span class="logo pv m">PV</span><h2>Télécharger Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
+    <div class="top"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><h2>Télécharger Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
     <div class="btns" data-downloads="pv"></div>
     {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.2.pdf", "Point Vidéo")}
     <p class="note">Gratuit et open source (licence GPLv3). Installation sans droits administrateur. Le zip Windows contient aussi le mode d'emploi (FR/EN) et les icônes Stream Deck. La sortie NDI utilise NDI Tools, à installer séparément.</p>
@@ -336,7 +336,7 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
            "BAL : racks de plugins VST3/AU en sandbox, snapshots, MIDI/OSC/timecode, lecteur audio avec cue list et 16 pads, multi-cartes son. Gratuit et open source.", "bal") + nav("bal") + f"""
 <header class="hero"><div class="wrap prod-hero">
   <div>
-    <div class="title rv"><span class="logo bal l"><span>BAL</span><i></i></span><div><div class="caption">Hôte de plugins pour le spectacle vivant</div><h1>La Boîte A Live</h1></div></div>
+    <div class="title rv"><img class="appicon l" src="assets/brand/bal-icon-256.png" alt="BAL"><div><div class="caption">Hôte de plugins pour le spectacle vivant</div><h1>La Boîte A Live</h1></div></div>
     <p class="lead rv">Vos plugins audio sur scène, sans stress : racks d'effets protégés contre les plantages, snapshots, pilotage MIDI, OSC et timecode, et un lecteur de sons avec cue list et pads.</p>
     <div class="chips rv"><span class="chip" data-ver="bal">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">Français · English</span><span class="chip">VST3 &amp; AU</span><span class="chip">Open source</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Télécharger BAL</a><a class="btn ghost" href="#telecharger">Code source</a></div>
@@ -369,7 +369,7 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
 
 <section class="alt" id="telecharger" style="background:var(--bg)"><div class="wrap">
   <div class="dl rv">
-    <div class="top"><span class="logo bal m"><span>BAL</span><i></i></span><h2>Télécharger BAL</h2><span class="ver" data-ver="bal"></span></div>
+    <div class="top"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><h2>Télécharger BAL</h2><span class="ver" data-ver="bal"></span></div>
     <div class="btns" data-downloads="bal"></div>
     {mlinks("manuel-bal.html", "Manuel-BAL-1.6.0.pdf", "BAL")}
     <p class="note">Gratuit et open source (licence AGPLv3). Installation sans droits administrateur. Une session de démo est fournie. Pas de VST2. Interface en français ou en anglais.</p>
