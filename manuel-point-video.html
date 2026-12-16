@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel de Point Vidéo 2.9.2 · French AV</title>
+
+<meta name="description" content="Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.">
+<meta property="og:title" content="Manuel de Point Vidéo">
+<meta property="og:description" content="Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.">
+<meta name="theme-color" content="#0e1118">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/brand/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<meta property="og:image" content="https://martelwav.github.io/french-av/assets/brand/og-image.jpg">
+<meta property="og:site_name" content="FAV · French AV">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" hreflang="fr" href="https://martelwav.github.io/french-av/manuel-point-video.html">
+<link rel="alternate" hreflang="en" href="https://martelwav.github.io/french-av/en/manual-point-video.html">
+</head>
+<body class="pv manual">
+<nav class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="FAV · French AV, accueil"><img src="assets/brand/fav-mark-240.png" alt="FAV" width="60" height="25"><span>French AV</span></a>
+  <div class="links">
+    <a href="index.html">Accueil</a>
+    <a href="point-video.html" class="on">Point Vidéo</a>
+    <a href="bal.html">BAL</a>
+    <a class="lang" href="en/manual-point-video.html" hreflang="en" lang="en" title="English version">EN</a>
+    <a class="ig" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener" aria-label="Instagram @fav_french.av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+    <a class="cta" href="point-video.html#telecharger">Télécharger</a>
+  </div>
+</div></nav>
+
+<header class="mhead"><div class="wrap">
+  <div class="mtitle"><span class="logo pv m">PV</span><div><div class="caption">Version 2.9.2 · Mis à jour le 16 décembre 2026</div><h1>Manuel de Point Vidéo</h1></div></div>
+  <p class="lead">Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.</p>
+  <div class="btns">
+    <a class="btn" href="assets/manuels/Manuel-Point-Video-2.9.2.pdf" download>Télécharger le PDF</a>
+    <a class="btn ghost" href="point-video.html#telecharger">Télécharger Point Vidéo</a>
+  </div>
+</div></header>
+<div class="wrap mbody">
+  <aside class="mtoc"><nav><div class="caption">Sommaire</div><ol><li><a href="#demarrer">Avant de commencer</a></li><li><a href="#essentiel">L'essentiel en 2 minutes</a></li><li><a href="#preparer">Préparer le show</a></li><li><a href="#cue">Réglages d'un cue</a></li><li><a href="#direct">En direct</a></li><li><a href="#sorties">Sorties et image</a></li><li><a href="#son">Son</a></li><li><a href="#plateau">Retour plateau</a></li><li><a href="#pilotage">Pilotage à distance</a></li><li><a href="#atem">Mélangeur ATEM</a></li><li><a href="#secours">PC de secours</a></li><li><a href="#perf">Performances et dépannage</a></li></ol></nav></aside>
+  <article class="manual-text">
+<h2 id="demarrer">Avant de commencer</h2>
+<h3>Ce qu'il faut</h3>
+<ul>
+<li><strong>Windows 10 ou 11</strong> (64 bits), ou un <strong>Mac</strong> Apple Silicon (M1 à M4) ou Intel.</li>
+<li>Un écran de régie, et un ou plusieurs écrans de sortie (vidéoprojecteur, écran LED, téléviseur…).</li>
+<li>Pour la sortie réseau NDI : <strong>NDI Tools</strong> (gratuit, ndi.video).</li>
+</ul>
+<h3>Installer sous Windows</h3>
+<ol>
+<li>Lancez <strong>Installer Point Video 2.9.2.exe</strong> (dans le zip Windows).</li>
+<li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>. Ce message vient du fait que le logiciel n'est pas signé numériquement.</li>
+<li>L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show <code>.pvshow</code>.</li>
+</ol>
+<p>Pour désinstaller : Paramètres Windows › Applications, ou « Désinstaller Point Vidéo » dans le menu Démarrer.</p>
+<h3>Installer sur Mac</h3>
+<ol>
+<li>Choisissez la bonne version : menu Pomme › À propos de ce Mac. Ligne « Puce » = <strong>Apple Silicon</strong> ; « Processeur Intel » = <strong>Intel</strong>.</li>
+<li>Décompressez le zip, puis glissez <strong>Point Vidéo</strong> dans le dossier Applications.</li>
+<li>Au premier lancement, macOS bloque le logiciel une fois (il n'est pas signé par Apple). Ouvrez Réglages Système › Confidentialité et sécurité, puis <strong>Ouvrir quand même</strong> en bas de la page. Sur les anciens macOS : clic droit sur l'app › Ouvrir.</li>
+<li>Acceptez les demandes d'autorisation :
+   - <strong>Enregistrement de l'écran</strong>, pour afficher la vidéo des sorties dans la fenêtre principale (retour Master). Relancez Point Vidéo après l'avoir acceptée.
+   - <strong>Réseau local</strong>, pour l'ATEM, l'OSC, le HTTP et le PC de secours.</li>
+</ol>
+<blockquote>
+<p><strong>Sur Mac :</strong> la touche ⌘ remplace Ctrl dans tous les raccourcis. La résolution des écrans se règle dans Réglages Système › Écrans, et le nombre de canaux d'une carte son multicanal dans Configuration audio et MIDI.</p>
+</blockquote>
+<h3>Langue</h3>
+<p>À l'ouverture, Point Vidéo demande la langue : <strong>English</strong> ou <strong>Français</strong>. Cochez « Ne plus demander » pour garder ce choix. Vous pouvez aussi changer de langue dans Paramètres › Apparence : Point Vidéo redémarre et reprend le show en cours tel quel.</p>
+<h3>Mode simple ou avancé</h3>
+<p>En haut à gauche, le sélecteur <strong>Simple / Avancé</strong> :</p>
+<ul>
+<li><strong>Simple</strong> garde l'essentiel : une seule sortie, la liste ou les pads, le fondu, la boucle, l'action de fin et le volume.</li>
+<li><strong>Avancé</strong> ouvre tout le reste : plusieurs sorties, retour Master, audio avancé, cadrage, ATEM, retour plateau, télécommandes, PC de secours.</li>
+</ul>
+<p>Passer en simple ne supprime rien : tout revient en repassant en avancé.</p>
+<h2 id="essentiel">L'essentiel en 2 minutes</h2>
+<figure><img src="assets/manuels/pv-main-fr.jpg" alt="Fenêtre principale de Point Vidéo (illustration)" loading="lazy"><figcaption>Fenêtre principale de Point Vidéo (illustration)</figcaption></figure>
+<ol>
+<li><strong>Glissez</strong> des vidéos, images ou sons dans la liste.</li>
+<li>Le cue sélectionné est le <strong>suivant</strong> : il est préchargé et repéré par un voyant vert.</li>
+<li><strong>GO</strong> (barre d'espace) le lance. Le cue à l'antenne a un voyant rouge ; la sélection passe au cue d'après.</li>
+<li><strong>Échap</strong> fait un fondu au noir, <strong>Maj+Échap</strong> une coupe au noir.</li>
+</ol>
+<p>Le grand compteur affiche le <strong>temps restant</strong> du cue à l'antenne, boucles comprises : il passe à l'orange sous 10 s et au rouge sous 5 s.</p>
+<h3>Raccourcis clavier</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Touche</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espace</td>
+<td>GO</td>
+</tr>
+<tr>
+<td>Échap · Maj+Échap</td>
+<td>Fondu au noir · coupe au noir</td>
+</tr>
+<tr>
+<td>P</td>
+<td>Pause et reprise</td>
+</tr>
+<tr>
+<td>↑ ↓</td>
+<td>Cue précédent ou suivant</td>
+</tr>
+<tr>
+<td>1 … 0</td>
+<td>Pads 1 à 10 (vue Pads)</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Retour Master</td>
+</tr>
+<tr>
+<td>Ctrl+L</td>
+<td>Mode live (cadenas)</td>
+</tr>
+<tr>
+<td>Ctrl+Z · Ctrl+Y</td>
+<td>Annuler · rétablir</td>
+</tr>
+<tr>
+<td>Ctrl+S · Ctrl+O · Ctrl+N</td>
+<td>Enregistrer · ouvrir · nouveau show</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preparer">Préparer le show</h2>
+<h3>Liste ou pads</h3>
+<p>En haut, <strong>Liste / Pads</strong>. La vue Pads affiche les cues en grosses touches : un clic lance le pad tout de suite, et les touches 1 à 0 lancent les pads 1 à 10. Le crayon d'un pad le sélectionne pour le régler.</p>
+<figure><img src="assets/manuels/pv-pads-fr.jpg" alt="Vue pads (illustration)" loading="lazy"><figcaption>Vue pads (illustration)</figcaption></figure>
+<h3>Comptes à rebours et séparateurs</h3>
+<p>Le menu <strong>Ajouter des médias ▾</strong> ajoute aussi :</p>
+<ul>
+<li>un <strong>compte à rebours</strong> : une durée, ou jusqu'à une heure précise, avec un texte au-dessus, posé sur l'image de fond ;</li>
+<li>un <strong>séparateur de partie</strong>, pour découper un long show.</li>
+</ul>
+<h3>Couleurs et notes de régie</h3>
+<p>Chaque cue peut avoir une <strong>couleur</strong> et une <strong>note de régie</strong>. La note du cue suivant s'affiche en orange au-dessus du bouton GO : pratique pour « Attendre le signal du régisseur ».</p>
+<h3>Image de fond</h3>
+<p>L'image de fond s'affiche quand rien ne joue (logo, visuel d'attente). Bouton <strong>Fond</strong> en haut (la première fois, il demande l'image), ou menu <strong>Show ▾ › Image de fond…</strong>. Avec plusieurs sorties, chaque sortie a la sienne, dans Paramètres › Sorties. L'image est enregistrée avec le show.</p>
+<h3>Vérifier le show</h3>
+<p>Menu <strong>Show ▾ › Vérifier le show</strong> : fichiers introuvables, formats lourds, ATEM non connecté, image de fond manquante, durée totale… <strong>À faire avant chaque show.</strong></p>
+<h3>Annuler, enregistrer, récupérer</h3>
+<ul>
+<li><strong>Annuler / rétablir</strong> : Ctrl+Z et Ctrl+Y (ou menu Show), jusqu'à 100 modifications. Désactivé en mode live.</li>
+<li><strong>Sauvegarde automatique</strong> 3 secondes après chaque modification et toutes les minutes. Si le PC ou le logiciel plante, Point Vidéo propose de récupérer le show au redémarrage.</li>
+<li>L'enregistrement est sûr : le fichier n'est jamais à moitié écrit, et la version précédente est gardée à côté (<code>.pvshow.bak</code>).</li>
+</ul>
+<blockquote>
+<p><strong>Déplacer un show sur un autre ordinateur :</strong> copiez le fichier <code>.pvshow</code> <strong>et</strong> les médias.</p>
+</blockquote>
+<h2 id="cue">Réglages d'un cue</h2>
+<p>Sélectionnez un cue : ses réglages s'affichent à côté de l'aperçu.</p>
+<ul>
+<li><strong>Fondu d'entrée</strong> (image et son). 0 = coupe sèche.</li>
+<li><strong>Boucle</strong> : aucune, infinie, ou un nombre de lectures (3 = joué 3 fois).</li>
+<li><strong>À la fin</strong> : figer la dernière image, fondu au noir, ou enchaîner le cue suivant.</li>
+<li><strong>Points de début et de fin</strong>, pour ne jouer qu'une partie du média.</li>
+<li><strong>Cadrage</strong> : rognage en % et ajustement à l'écran (adapter, remplir, étirer). En mode avancé, <strong>Cadrer à la souris</strong> sous l'aperçu : déplacez le cadre et tirez ses poignées directement dans l'image.</li>
+<li><strong>Touche de lancement</strong> : cliquez dans la case puis appuyez sur une lettre (sauf P et M), une touche F1 à F12 ou Maj + chiffre. Cette touche lance le cue directement, même en mode live. Retour arrière pour l'effacer.</li>
+<li><strong>Commandes ATEM</strong> au lancement et à la fin du cue (voir <a href="#atem">Mélangeur ATEM</a>).</li>
+</ul>
+<h3>Son du cue</h3>
+<ul>
+<li><strong>Volume</strong> (modifiable en direct), <strong>fondu audio d'entrée</strong> et <strong>fondu audio de sortie</strong>.</li>
+<li><strong>Audio avancé…</strong> :</li>
+<li>égaliseur paramétrique <strong>4 bandes</strong> (grave et aigu en plateau, deux bandes en cloche) avec sa courbe : déplacez les points à la souris (fréquence à l'horizontale, gain à la verticale, molette pour la largeur Q) ;</li>
+<li><strong>compresseur</strong> : seuil réglable, ratio 8:1, vumètre de réduction de gain.</li>
+<li>Les réglages s'appliquent en direct pendant la lecture.</li>
+</ul>
+<h3>ProRes et formats pro</h3>
+<p>ProRes, DNxHD/HR, HEVC, MXF… sont <strong>lus directement</strong>, transparence (alpha) comprise. Un badge orange signale une lecture directe, plus gourmande : un clic dessus propose une <strong>copie H.264</strong> plus légère, et le cue reste jouable pendant la conversion.</p>
+<h2 id="direct">En direct</h2>
+<h3>Mode live (cadenas)</h3>
+<p>Le <strong>cadenas</strong> (Ctrl+L) verrouille toute l'édition. Il reste : lancer, pause, noir, sélection, volume et retour Master. La mire et le bouton Fond sont masqués. Un liseré rouge en haut rappelle que le mode live est actif, et le déverrouillage demande une confirmation.</p>
+<h3>Le bas de l'écran</h3>
+<ul>
+<li>Programme en cours, temps restant, transport.</li>
+<li>Charge du processeur : vert, orange au-delà de 60 %, rouge au-delà de 85 %.</li>
+<li>Vumètres gauche et droite, voyants ATEM et PC de secours.</li>
+<li>En mode édition, <strong>la barre de progression est cliquable</strong> : un clic ou un glisser avance ou recule dans le cue à l'antenne (désactivé en mode live).</li>
+</ul>
+<h3>Protections automatiques</h3>
+<ul>
+<li>Une seule fenêtre Point Vidéo à la fois : le relancer ramène la fenêtre déjà ouverte.</li>
+<li>Si une sortie plante, elle se relance seule et reprend la vidéo là où elle en était. Si la fenêtre de régie plante, elle se recharge sans couper les sorties.</li>
+<li>Un fichier lâché par erreur sur une sortie ne remplace pas l'image. Le clavier revient toujours à la régie : Espace = GO marche même après un clic sur une sortie.</li>
+<li>Un même cue lancé deux fois en moins de 0,3 s (double appui, contrôleur qui rebondit) n'est lancé qu'une fois.</li>
+<li><strong>Carte son débranchée</strong> : alerte, le son passe par la carte par défaut, puis revient seul au rebranchement.</li>
+<li><strong>Écran déconnecté</strong> : alerte rouge en haut à droite avec les sorties concernées. Elles sont replacées sur un autre écran ou en fenêtre, puis reviennent seules à la reconnexion (alerte verte).</li>
+</ul>
+<h2 id="sorties">Sorties et image</h2>
+<figure><img src="assets/manuels/pv-outs-fr.jpg" alt="Quatre sorties (illustration)" loading="lazy"><figcaption>Quatre sorties (illustration)</figcaption></figure>
+<p>Dans <strong>Paramètres › Diffusion</strong> :</p>
+<ul>
+<li><strong>Miroir</strong> : toutes les sorties montrent la même chose.</li>
+<li><strong>Éclaté</strong> : chaque cue choisit sa ou ses sorties ; plusieurs médias peuvent jouer en même temps sur des écrans différents.</li>
+</ul>
+<p>Jusqu'à <strong>4 sorties</strong>. Pour chacune, dans Paramètres › Sorties : l'écran, l'image de fond, et en mode avancé :</p>
+<ul>
+<li><strong>Trapèze</strong> : pour un vidéoprojecteur posé de biais. La mire s'affiche sur la sortie ; faites glisser les 4 coins (ou réglage fin aux flèches) jusqu'aux coins de l'écran.</li>
+<li><strong>NDI</strong> : la sortie est aussi diffusée sur le réseau (sans le son, à 30 images/s) sous le nom « Point Vidéo - nom de la sortie ». NDI Tools doit être installé.</li>
+<li><strong>Retour Master</strong> (touche M) : la vidéo de chaque sortie dans la fenêtre principale.</li>
+</ul>
+<p>Paramètres › Avancé : résolution et fréquence des écrans de sortie (retour automatique sans confirmation), images par seconde du retour Master.</p>
+<h2 id="son">Son</h2>
+<p>Paramètres › Son : la carte son de sortie. En mode avancé, <strong>stéréo ou mono</strong>, et <strong>sur quelles sorties de la carte</strong> (ex. sorties 3 et 4, ou sortie 5 en mono), pour les cartes à nombreuses sorties.</p>
+<blockquote>
+<p><strong>Windows :</strong> si la carte n'annonce que 2 canaux, réglez son format sur 4, 6 ou 8 canaux dans les paramètres son de Windows.</p>
+</blockquote>
+<h2 id="plateau">Retour plateau</h2>
+<figure><img src="assets/manuels/pv-stage-fr.jpg" alt="Retour plateau (illustration)" loading="lazy"><figcaption>Retour plateau (illustration)</figcaption></figure>
+<p>Paramètres › Retour plateau (mode avancé) : une fenêtre pour un écran retour ou une TV au pupitre, avec le <strong>temps restant en très gros</strong>, l'heure et le nom du cue. Elle s'ouvre sur l'écran choisi (jamais celui d'une sortie vidéo ; sans écran dédié, elle s'ouvre en fenêtre sur l'écran de régie).</p>
+<p>Le panneau « Retour plateau » de la fenêtre principale envoie un <strong>message aux intervenants</strong> (« Plus que 5 minutes »), qui peut clignoter.</p>
+<h2 id="pilotage">Pilotage à distance</h2>
+<h3>Clavier et Stream Deck</h3>
+<p>Paramètres › Télécommande : des <strong>raccourcis globaux</strong>, qui marchent même quand Point Vidéo n'est pas au premier plan, pour Cue précédent, Cue suivant, Lecture, Pause, Stop.</p>
+<p>Sur un <strong>Stream Deck</strong> : action « Raccourci clavier » avec une touche F13 à F24, puis la même touche dans Point Vidéo. Des icônes prêtes sont fournies dans le dossier « Icones Stream Deck (FR) » (et EN).</p>
+<h3>HTTP (Bitfocus Companion)</h3>
+<p>Activez l'option HTTP, puis appelez (requête GET) :</p>
+<pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3
+</code></pre>
+<p>Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ».</p>
+<h3>OSC</h3>
+<p>Pour une console lumière, QLab, TouchOSC…, sur le port UDP choisi (8000 par défaut) :</p>
+<pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
+</code></pre>
+<h3>MIDI</h3>
+<p>Choisissez l'appareil, puis <strong>apprenez</strong> une touche ou un bouton pour chaque action. Option : un Program Change lance le cue correspondant.</p>
+<h2 id="atem">Mélangeur ATEM</h2>
+<ol>
+<li>Paramètres › Mélangeur ATEM : l'<strong>adresse IP</strong> et le <strong>bus M/E</strong>.</li>
+<li>Dans chaque cue, <strong>Commandes ATEM…</strong> : au lancement et/ou à la fin, choisissez l'entrée, la transition (coupe, transition auto, preview seulement), l'audio (activer l'audio de l'entrée, ou AFV) et un délai.</li>
+</ol>
+<p>La commande de fin est envoyée quand le cue se termine, ou quand on fait Noir pendant qu'il joue.</p>
+<h2 id="secours">PC de secours</h2>
+<p>Deux ordinateurs jouent le même show en même temps : si le principal tombe, le secours continue.</p>
+<ol>
+<li>Copiez le même show (fichier <code>.pvshow</code> et médias) sur les deux ordinateurs.</li>
+<li>Sur l'un choisissez <strong>PC principal</strong>, sur l'autre <strong>PC de secours</strong>, et indiquez l'adresse IP de l'autre ordinateur.</li>
+<li>Autorisez le port <strong>UDP 7400</strong> dans le pare-feu.</li>
+</ol>
+<p>Le secours joue la même chose en même temps et se recale tout seul. Voyant en bas : <strong>vert</strong> = relié, <strong>orange</strong> = shows différents, <strong>rouge</strong> = liaison perdue. <strong>Prendre la main</strong> rend le secours autonome.</p>
+<h2 id="perf">Performances et dépannage</h2>
+<p>La vidéo à l'antenne est toujours prioritaire sur la fenêtre de régie, l'aperçu et les conversions.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Usage</th>
+<th>Charge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H.264 / VP9</td>
+<td>très faible (carte graphique)</td>
+</tr>
+<tr>
+<td>ProRes 1080p en direct</td>
+<td>½ à 1 cœur par flux</td>
+</tr>
+<tr>
+<td>ProRes 4K en direct</td>
+<td>2 à 4 cœurs : préférez la copie H.264</td>
+</tr>
+<tr>
+<td>Égaliseur, compresseur</td>
+<td>négligeable</td>
+</tr>
+<tr>
+<td>Retour Master</td>
+<td>faible</td>
+</tr>
+<tr>
+<td>Miroir sur N sorties</td>
+<td>chaque sortie décode : charge × N</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Pendant qu'une vidéo joue, le cue suivant n'est pas préchargé (ouvrir un décodeur pourrait faire saccader l'image à l'antenne) : il se précharge dès que la sortie est libre. Sinon, il démarre environ 0,2 s après le GO. Une option dans Paramètres › Avancé permet de précharger quand même.</li>
+<li>L'aperçu montre une image fixe avec une barre pour se déplacer ; <strong>Lire l'aperçu</strong> charge la vraie vidéo à la demande.</li>
+</ul>
+<h3>Avant un premier show</h3>
+<p>Faites une répétition sur l'ordinateur de régie, avec le vrai vidéoprojecteur et tout le matériel utilisé (ATEM, Stream Deck, MIDI, NDI, PC de secours). Lancez <strong>Vérifier le show</strong>, puis passez en <strong>mode live</strong>.</p>
+  </article>
+</div>
+<footer><div class="wrap">
+  <a class="flogo" href="index.html"><img src="assets/brand/fav-logo-640.png" alt="FAV · French AV" width="160" height="92"></a>
+  <span class="made">made by French AV 🇫🇷 <span class="x">x</span> <span class="claude">Claude</span></span>
+  <a class="igl" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>@fav_french.av</span></a>
+  <nav><a href="index.html">Accueil</a><a href="point-video.html">Point Vidéo</a><a href="bal.html">BAL</a><a href="#remarques">Remarques</a><a data-gh href="#">GitHub</a></nav>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

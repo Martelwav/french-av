@@ -4,6 +4,7 @@ Site de présentation et de téléchargement de **Point Vidéo** (lecture vidéo
 
 - `index.html` : accueil
 - `point-video.html`, `bal.html` : une page par logiciel
+- `manuel-point-video.html`, `manuel-bal.html` (et `en/manual-*.html`) : manuels en ligne ; PDF dans `assets/manuels/`
 - `en/` : version anglaise des trois pages (générée depuis les pages françaises)
 - `assets/` : style, script, polices (Barlow, licence SIL OFL), logo FAV
 

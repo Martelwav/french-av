@@ -262,3 +262,15 @@ $$("[data-anim]").forEach(el => {
   if (a === "perf") perfAnim(el);
   if (a === "bridge") bridgeAnim(el);
 });
+
+/* --- manuels : rubrique en cours dans le sommaire --- */
+{
+  const links = $$(".mtoc a");
+  if (links.length) {
+    const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+    const spy = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { links.forEach(a => a.classList.remove("on")); const a = map.get(e.target.id); a && a.classList.add("on"); }
+    }), { rootMargin: "-20% 0px -70% 0px" });
+    $$(".manual-text h2[id]").forEach(h => spy.observe(h));
+  }
+}

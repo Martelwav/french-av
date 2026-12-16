@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Point Vidéo user guide 2.9.2 · French AV</title>
+
+<meta name="description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
+<meta property="og:title" content="Point Vidéo user guide">
+<meta property="og:description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
+<meta name="theme-color" content="#0e1118">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/brand/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta property="og:image" content="https://martelwav.github.io/french-av/assets/brand/og-image.jpg">
+<meta property="og:site_name" content="FAV · French AV">
+<link rel="preload" href="../assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="fr" href="https://martelwav.github.io/french-av/manuel-point-video.html">
+<link rel="alternate" hreflang="en" href="https://martelwav.github.io/french-av/en/manual-point-video.html">
+</head>
+<body class="pv manual">
+<nav class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="FAV · French AV, home"><img src="../assets/brand/fav-mark-240.png" alt="FAV" width="60" height="25"><span>French AV</span></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="point-video.html" class="on">Point Vidéo</a>
+    <a href="bal.html">BAL</a>
+    <a class="lang" href="../manuel-point-video.html" hreflang="fr" lang="fr" title="Version française">FR</a>
+    <a class="ig" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener" aria-label="Instagram @fav_french.av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+    <a class="cta" href="point-video.html#telecharger">Download</a>
+  </div>
+</div></nav>
+
+<header class="mhead"><div class="wrap">
+  <div class="mtitle"><span class="logo pv m">PV</span><div><div class="caption">Version 2.9.2 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
+  <p class="lead">Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.</p>
+  <div class="btns">
+    <a class="btn" href="../assets/manuels/Point-Video-2.9.2-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn ghost" href="point-video.html#telecharger">Download Point Vidéo</a>
+  </div>
+</div></header>
+<div class="wrap mbody">
+  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#essentiel">The essentials in 2 minutes</a></li><li><a href="#preparer">Preparing the show</a></li><li><a href="#cue">Cue settings</a></li><li><a href="#direct">Running the show</a></li><li><a href="#sorties">Outputs and picture</a></li><li><a href="#son">Sound</a></li><li><a href="#plateau">Stage display</a></li><li><a href="#pilotage">Remote control</a></li><li><a href="#atem">ATEM switcher</a></li><li><a href="#secours">Backup computer</a></li><li><a href="#perf">Performance and troubleshooting</a></li></ol></nav></aside>
+  <article class="manual-text">
+<h2 id="demarrer">Getting started</h2>
+<h3>What you need</h3>
+<ul>
+<li><strong>Windows 10 or 11</strong> (64-bit), or a <strong>Mac</strong> with Apple Silicon (M1 to M4) or Intel.</li>
+<li>A control screen, and one or more output screens (projector, LED wall, TV…).</li>
+<li>For NDI network output: <strong>NDI Tools</strong> (free, ndi.video).</li>
+</ul>
+<h3>Installing on Windows</h3>
+<ol>
+<li>Run <strong>Installer Point Video 2.9.2.exe</strong> (in the Windows zip).</li>
+<li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the software is not digitally signed.</li>
+<li>The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates <code>.pvshow</code> show files.</li>
+</ol>
+<p>To uninstall: Windows Settings › Apps, or “Uninstall Point Vidéo” in the Start menu.</p>
+<h3>Installing on Mac</h3>
+<ol>
+<li>Pick the right version: Apple menu › About This Mac. “Chip” line = <strong>Apple Silicon</strong>; “Processor … Intel” = <strong>Intel</strong>.</li>
+<li>Unzip, then drag <strong>Point Vidéo</strong> into the Applications folder.</li>
+<li>On first launch, macOS blocks the app once (it is not signed by Apple). Open System Settings › Privacy &amp; Security, then <strong>Open Anyway</strong> at the bottom of the page. On older macOS: right-click the app › Open.</li>
+<li>Accept the permission requests:
+   - <strong>Screen Recording</strong>, to show the outputs' video in the main window (Master monitor). Restart Point Vidéo after allowing it.
+   - <strong>Local network</strong>, for ATEM, OSC, HTTP and the backup computer.</li>
+</ol>
+<blockquote>
+<p><strong>On Mac:</strong> the ⌘ key replaces Ctrl in every shortcut. Screen resolution is set in System Settings › Displays, and the channel count of a multichannel sound card in Audio MIDI Setup.</p>
+</blockquote>
+<h3>Language</h3>
+<p>At launch, Point Vidéo asks for the language: <strong>English</strong> or <strong>Français</strong>. Tick “Don't ask again” to keep that choice. You can also change it in Settings › Appearance: Point Vidéo restarts and picks the current show up exactly where it was.</p>
+<h3>Simple or advanced mode</h3>
+<p>At the top left, the <strong>Simple / Advanced</strong> switch:</p>
+<ul>
+<li><strong>Simple</strong> keeps the essentials: a single output, the list or pads, fade, loop, end action and volume.</li>
+<li><strong>Advanced</strong> opens everything else: several outputs, Master monitor, advanced audio, framing, ATEM, stage display, remote controls, backup computer.</li>
+</ul>
+<p>Switching to simple deletes nothing: everything comes back in advanced mode.</p>
+<h2 id="essentiel">The essentials in 2 minutes</h2>
+<figure><img src="../assets/manuels/pv-main-en.jpg" alt="Point Vidéo main window (illustration)" loading="lazy"><figcaption>Point Vidéo main window (illustration)</figcaption></figure>
+<ol>
+<li><strong>Drag</strong> videos, images or sounds into the list.</li>
+<li>The selected cue is the <strong>next</strong> one: it is preloaded and marked by a green light.</li>
+<li><strong>GO</strong> (space bar) plays it. The cue on air has a red light; the selection moves to the following cue.</li>
+<li><strong>Esc</strong> fades to black, <strong>Shift+Esc</strong> cuts to black.</li>
+</ol>
+<p>The big counter shows the <strong>time remaining</strong> of the cue on air, loops included: it turns orange under 10 s and red under 5 s.</p>
+<h3>Keyboard shortcuts</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Space</td>
+<td>GO</td>
+</tr>
+<tr>
+<td>Esc · Shift+Esc</td>
+<td>Fade to black · cut to black</td>
+</tr>
+<tr>
+<td>P</td>
+<td>Pause and resume</td>
+</tr>
+<tr>
+<td>↑ ↓</td>
+<td>Previous or next cue</td>
+</tr>
+<tr>
+<td>1 … 0</td>
+<td>Pads 1 to 10 (Pads view)</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Master monitor</td>
+</tr>
+<tr>
+<td>Ctrl+L</td>
+<td>Live mode (padlock)</td>
+</tr>
+<tr>
+<td>Ctrl+Z · Ctrl+Y</td>
+<td>Undo · redo</td>
+</tr>
+<tr>
+<td>Ctrl+S · Ctrl+O · Ctrl+N</td>
+<td>Save · open · new show</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preparer">Preparing the show</h2>
+<h3>List or pads</h3>
+<p>At the top, <strong>List / Pads</strong>. The Pads view shows cues as large buttons: a click plays the pad straight away, and keys 1 to 0 play pads 1 to 10. The pencil on a pad selects it for editing.</p>
+<figure><img src="../assets/manuels/pv-pads-en.jpg" alt="Pads view (illustration)" loading="lazy"><figcaption>Pads view (illustration)</figcaption></figure>
+<h3>Countdowns and dividers</h3>
+<p>The <strong>Add media ▾</strong> menu also adds:</p>
+<ul>
+<li>a <strong>countdown</strong>: a duration, or until a set time, with text above it, shown over the background image;</li>
+<li>a <strong>section divider</strong>, to split a long show.</li>
+</ul>
+<h3>Colours and operator notes</h3>
+<p>Each cue can have a <strong>colour</strong> and an <strong>operator note</strong>. The next cue's note shows in orange above the GO button: handy for “Wait for the stage manager's cue”.</p>
+<h3>Background image</h3>
+<p>The background image shows when nothing is playing (logo, holding slide). <strong>Background</strong> button at the top (the first time, it asks for the image), or <strong>Show ▾ › Background image…</strong>. With several outputs, each output has its own, in Settings › Outputs. The image is saved with the show.</p>
+<h3>Checking the show</h3>
+<p><strong>Show ▾ › Check the show</strong>: missing files, heavy formats, ATEM not connected, missing background image, total duration… <strong>Do it before every show.</strong></p>
+<h3>Undo, save, recover</h3>
+<ul>
+<li><strong>Undo / redo</strong>: Ctrl+Z and Ctrl+Y (or the Show menu), up to 100 changes. Disabled in live mode.</li>
+<li><strong>Automatic backup</strong> 3 seconds after each change and every minute. If the computer or the software crashes, Point Vidéo offers to recover the show at the next launch.</li>
+<li>Saving is safe: the file is never half written, and the previous version is kept next to it (<code>.pvshow.bak</code>).</li>
+</ul>
+<blockquote>
+<p><strong>Moving a show to another computer:</strong> copy the <code>.pvshow</code> file <strong>and</strong> the media.</p>
+</blockquote>
+<h2 id="cue">Cue settings</h2>
+<p>Select a cue: its settings appear next to the preview.</p>
+<ul>
+<li><strong>Fade in</strong> (picture and sound). 0 = hard cut.</li>
+<li><strong>Loop</strong>: none, infinite, or a number of plays (3 = played 3 times).</li>
+<li><strong>At the end</strong>: hold the last frame, fade to black, or play the next cue.</li>
+<li><strong>Start and end points</strong>, to play only part of the media.</li>
+<li><strong>Framing</strong>: crop in % and fit to screen (fit, fill, stretch). In advanced mode, <strong>Crop with the mouse</strong> under the preview: move the frame and drag its handles directly in the picture.</li>
+<li><strong>Trigger key</strong>: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. That key plays the cue directly, even in live mode. Backspace clears it.</li>
+<li><strong>ATEM commands</strong> when the cue starts and ends (see <a href="#atem">ATEM switcher</a>).</li>
+</ul>
+<h3>Cue audio</h3>
+<ul>
+<li><strong>Volume</strong> (adjustable live), <strong>audio fade in</strong> and <strong>audio fade out</strong>.</li>
+<li><strong>Advanced audio…</strong>:</li>
+<li><strong>4-band</strong> parametric equaliser (low and high shelves, two bell bands) with its curve: drag the points with the mouse (frequency horizontally, gain vertically, mouse wheel for Q width);</li>
+<li><strong>compressor</strong>: adjustable threshold, 8:1 ratio, gain reduction meter.</li>
+<li>Settings apply live during playback.</li>
+</ul>
+<h3>ProRes and pro formats</h3>
+<p>ProRes, DNxHD/HR, HEVC, MXF… <strong>play directly</strong>, alpha included. An orange badge flags direct playback, which is heavier: clicking it offers a lighter <strong>H.264 copy</strong>, and the cue stays playable while it converts.</p>
+<h2 id="direct">Running the show</h2>
+<h3>Live mode (padlock)</h3>
+<p>The <strong>padlock</strong> (Ctrl+L) locks all editing. You can still play, pause, go to black, select, change the volume and use the Master monitor. The test pattern and Background button are hidden. A red line at the top reminds you that live mode is on, and unlocking asks for confirmation.</p>
+<h3>The bottom of the screen</h3>
+<ul>
+<li>Current program, time remaining, transport.</li>
+<li>Processor load: green, orange above 60 %, red above 85 %.</li>
+<li>Left and right meters, ATEM and backup computer lights.</li>
+<li>In edit mode, <strong>the progress bar is clickable</strong>: click or drag to move forwards or backwards in the cue on air (disabled in live mode).</li>
+</ul>
+<h3>Automatic safeguards</h3>
+<ul>
+<li>Only one Point Vidéo window at a time: launching it again brings the open window to the front.</li>
+<li>If an output crashes, it restarts by itself and resumes the video where it was. If the control window crashes, it reloads without cutting the outputs.</li>
+<li>A file dropped by mistake on an output does not replace the picture. The keyboard always comes back to the control window: Space = GO works even after clicking an output.</li>
+<li>The same cue triggered twice within 0.3 s (double press, bouncing controller) only plays once.</li>
+<li><strong>Sound card unplugged</strong>: alert, sound goes to the default device, then comes back by itself when plugged in again.</li>
+<li><strong>Screen disconnected</strong>: red alert at the top right with the affected outputs. They move to another screen or a window, then come back by themselves on reconnection (green alert).</li>
+</ul>
+<h2 id="sorties">Outputs and picture</h2>
+<figure><img src="../assets/manuels/pv-outs-en.jpg" alt="Four outputs (illustration)" loading="lazy"><figcaption>Four outputs (illustration)</figcaption></figure>
+<p>In <strong>Settings › Playout</strong>:</p>
+<ul>
+<li><strong>Mirror</strong>: all outputs show the same thing.</li>
+<li><strong>Split</strong>: each cue chooses its output(s); several media can play at once on different screens.</li>
+</ul>
+<p>Up to <strong>4 outputs</strong>. For each one, in Settings › Outputs: the screen, the background image, and in advanced mode:</p>
+<ul>
+<li><strong>Keystone</strong>: for a projector set at an angle. The test pattern shows on the output; drag the 4 corners (or fine-tune with the arrows) onto the corners of the screen.</li>
+<li><strong>NDI</strong>: the output is also sent over the network (without sound, at 30 frames/s) as “Point Vidéo - output name”. NDI Tools must be installed.</li>
+<li><strong>Master monitor</strong> (M key): each output's video in the main window.</li>
+</ul>
+<p>Settings › Advanced: resolution and refresh rate of the output screens (reverts automatically without confirmation), Master monitor frame rate.</p>
+<h2 id="son">Sound</h2>
+<p>Settings › Sound: the output sound card. In advanced mode, <strong>stereo or mono</strong>, and <strong>which outputs of the card</strong> (e.g. outputs 3 and 4, or output 5 in mono), for cards with many outputs.</p>
+<blockquote>
+<p><strong>Windows:</strong> if the card only reports 2 channels, set its format to 4, 6 or 8 channels in the Windows sound settings.</p>
+</blockquote>
+<h2 id="plateau">Stage display</h2>
+<figure><img src="../assets/manuels/pv-stage-en.jpg" alt="Stage display (illustration)" loading="lazy"><figcaption>Stage display (illustration)</figcaption></figure>
+<p>Settings › Stage display (advanced mode): a window for a confidence monitor or a TV at the lectern, with <strong>very large time remaining</strong>, the clock and the cue name. It opens on the screen you choose (never one used by a video output; without a dedicated screen, it opens as a window on the control screen).</p>
+<p>The “Stage display” panel in the main window sends a <strong>message to the speakers</strong> (“5 minutes left”), which can flash.</p>
+<h2 id="pilotage">Remote control</h2>
+<h3>Keyboard and Stream Deck</h3>
+<p>Settings › Remote control: <strong>global shortcuts</strong>, which work even when Point Vidéo is not in front, for Previous cue, Next cue, Play, Pause, Stop.</p>
+<p>On a <strong>Stream Deck</strong>: “Hotkey” action with a key from F13 to F24, then the same key in Point Vidéo. Ready-made icons are included in the “Stream Deck icons (EN)” folder (and FR).</p>
+<h3>HTTP (Bitfocus Companion)</h3>
+<p>Turn the HTTP option on, then call (GET request):</p>
+<pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3
+</code></pre>
+<p>On a Stream Deck: “Website” action with the “GET request in background” option.</p>
+<h3>OSC</h3>
+<p>For a lighting desk, QLab, TouchOSC…, on the chosen UDP port (8000 by default):</p>
+<pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
+</code></pre>
+<h3>MIDI</h3>
+<p>Choose the device, then <strong>learn</strong> a key or button for each action. Option: a Program Change plays the matching cue.</p>
+<h2 id="atem">ATEM switcher</h2>
+<ol>
+<li>Settings › ATEM switcher: the <strong>IP address</strong> and the <strong>M/E bus</strong>.</li>
+<li>In each cue, <strong>ATEM commands…</strong>: on start and/or at the end, choose the input, the transition (cut, auto transition, preview only), the audio (turn the input audio on, or AFV) and a delay.</li>
+</ol>
+<p>The end command is sent when the cue ends, or when you go to Black while it plays.</p>
+<h2 id="secours">Backup computer</h2>
+<p>Two computers play the same show at the same time: if the main one fails, the backup keeps going.</p>
+<ol>
+<li>Copy the same show (<code>.pvshow</code> file and media) to both computers.</li>
+<li>On one choose <strong>The main PC</strong>, on the other <strong>The backup PC</strong>, and enter the other computer's IP address.</li>
+<li>Allow <strong>UDP port 7400</strong> in the firewall.</li>
+</ol>
+<p>The backup plays the same thing at the same time and re-syncs by itself. Light at the bottom: <strong>green</strong> = linked, <strong>orange</strong> = different shows, <strong>red</strong> = link lost. <strong>Take over</strong> makes the backup independent.</p>
+<h2 id="perf">Performance and troubleshooting</h2>
+<p>The video on air always takes priority over the control window, the preview and conversions.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Load</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H.264 / VP9</td>
+<td>very low (graphics card)</td>
+</tr>
+<tr>
+<td>Direct 1080p ProRes</td>
+<td>½ to 1 core per stream</td>
+</tr>
+<tr>
+<td>Direct 4K ProRes</td>
+<td>2 to 4 cores: prefer the H.264 copy</td>
+</tr>
+<tr>
+<td>Equaliser, compressor</td>
+<td>negligible</td>
+</tr>
+<tr>
+<td>Master monitor</td>
+<td>low</td>
+</tr>
+<tr>
+<td>Mirror on N outputs</td>
+<td>each output decodes: load × N</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>While a video plays, the next cue is not preloaded (opening a decoder could make the on-air picture stutter): it preloads as soon as the output is free. Otherwise it starts about 0.2 s after GO. An option in Settings › Advanced preloads anyway.</li>
+<li>The preview shows a still frame with a bar to move through it; <strong>Play preview</strong> loads the real video on demand.</li>
+</ul>
+<h3>Before your first show</h3>
+<p>Rehearse on the control computer with the real projector and all the equipment you will use (ATEM, Stream Deck, MIDI, NDI, backup computer). Run <strong>Check the show</strong>, then switch to <strong>live mode</strong>.</p>
+  </article>
+</div>
+<footer><div class="wrap">
+  <a class="flogo" href="index.html"><img src="../assets/brand/fav-logo-640.png" alt="FAV · French AV" width="160" height="92"></a>
+  <span class="made">made by French AV 🇫🇷 <span class="x">x</span> <span class="claude">Claude</span></span>
+  <a class="igl" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>@fav_french.av</span></a>
+  <nav><a href="index.html">Home</a><a href="point-video.html">Point Vidéo</a><a href="bal.html">BAL</a><a href="#remarques">Feedback</a><a data-gh href="#">GitHub</a></nav>
+</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -36,7 +36,7 @@
   <div>
     <div class="title rv"><span class="logo bal l"><span>BAL</span><i></i></span><div><div class="caption">Plugin host for live shows</div><h1>La Boîte A Live</h1></div></div>
     <p class="lead rv">Your audio plugins on stage, stress-free: crash-proof effect racks, snapshots, MIDI, OSC and timecode control, and a sound player with cue list and pads.</p>
-    <div class="chips rv"><span class="chip" data-ver="bal">Version</span><span class="chip">Windows &amp; Mac coming soon</span><span class="chip">VST3 &amp; AU</span><span class="chip">Open source</span></div>
+    <div class="chips rv"><span class="chip" data-ver="bal">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">English · Français</span><span class="chip">VST3 &amp; AU</span><span class="chip">Open source</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Download BAL</a><a class="btn ghost" href="#telecharger">Source code</a></div>
   </div>
   <figure class="shot rv"><div class="win" data-anim="bal-rack">
@@ -81,7 +81,7 @@
 
 <section class="alt"><div class="wrap">
   <div class="show">
-  <div class="txt rv"><div class="caption accent">Effect racks</div><h3>Plugin chains you can rely on.</h3><p>Each rack takes its inputs, runs its plugins and feeds its outputs. Third-party plugins run in a sandbox: if they crash, the audio keeps going.</p><ul><li>VST3 (and AU on Mac), drag to reorder</li><li>Bypass, mute, solo, gains in / out, dry/wet</li><li>Snapshots recalled live, MIDI learn, OSC</li><li>Timecode and automation recorded live</li></ul></div>
+  <div class="txt rv"><div class="caption accent">Effect racks</div><h3>Plugin chains you can rely on.</h3><p>Each rack takes its inputs, runs its plugins and feeds its outputs. For a temperamental third-party plugin, turn on the sandbox: if it crashes, the audio keeps going.</p><ul><li>VST3 (and AU on Mac), drag to reorder</li><li>Bypass, mute, solo, gains in / out, dry/wet, parallel processing</li><li>Snapshots recalled live, MIDI learn, OSC</li><li>Locked LIVE mode and rack presets</li><li>Timecode and automation recorded live</li></ul></div>
   <figure class="shot rv"><div class="grid" style="margin-top:0;grid-template-columns:1fr 1fr"><div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><h4>EQ8 · DynEQ4</h4><p>Parametric and dynamic EQs.</p></div><div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></div><h4>Comp · MultiComp · BusComp</h4><p>Compressors, multiband and bus.</p></div><div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>AntiLarsen · DeFeed</h4><p>Feedback suppression, about 5 ms latency.</p></div><div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg></div><h4>DeEsser · Gate · Exciter</h4><p>Everyday tools, verified by measurement.</p></div></div><figcaption>The BAL bank: 10 plugins included.</figcaption></figure>
 </div>
   <div class="show rev">
@@ -119,6 +119,10 @@
 </div><figcaption>The Performance tab.</figcaption></figure>
 </div>
   <div class="show rev">
+  <div class="txt rv"><div class="caption accent">Multitrack</div><h3>Virtual sound check, without the band.</h3><p>Record up to 64 tracks during sound check or the show, then send them back to the console as if the band were playing: do the sound check in peace, without the musicians.</p><ul><li>1 to 64 tracks in 24- or 32-bit WAV</li><li>Each track's name written into the file</li><li>Playback to the console, loop and markers</li></ul></div>
+  <figure class="shot rv"><div class="win"><div class="win-bar"><i></i><i></i><i></i><b>Multitrack – La Boîte A Live</b><em>real screenshot</em></div><img src="../assets/manuels/bal-multipiste.jpg" alt="BAL Multitrack tab" loading="lazy" style="width:100%;display:block"></div><figcaption>The Multitrack tab (BAL 1.5 screenshot).</figcaption></figure>
+</div>
+  <div class="show">
   <div class="txt rv"><div class="caption accent">Multiple audio interfaces</div><h3>Two audio interfaces, zero clicks.</h3><p>Use several audio interfaces at once. Their clocks are never exactly the same: BAL corrects the drift continuously, with no clicks or dropouts, even between 44.1 and 48 kHz.</p><ul><li>ASIO, WASAPI, CoreAudio</li><li>One engine per audio interface</li><li>Corrections of a few ppm, inaudible</li></ul></div>
   <figure class="shot rv"><div class="bridge" data-anim="bridge">
   <div class="dev"><span class="led"></span><b>Interface A</b><small>Inputs · 48,000 Hz</small><div class="tc">48.000 kHz</div></div>
@@ -132,7 +136,8 @@
   <div class="dl rv">
     <div class="top"><span class="logo bal m"><span>BAL</span><i></i></span><h2>Download BAL</h2><span class="ver" data-ver="bal"></span></div>
     <div class="btns" data-downloads="bal"></div>
-    <p class="note">Free and open source (AGPLv3 licence). No admin rights needed to install. A demo session is included. No VST2. Installers are coming very soon: in the meantime, the source code is on GitHub.</p>
+    <div class="mlinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg><span>BAL user guide</span><a href="manual-bal.html">Read online</a><a href="../assets/manuels/BAL-1.6.0-User-Guide.pdf" download>Download the PDF</a></div>
+    <p class="note">Free and open source (AGPLv3 licence). No admin rights needed to install. A demo session is included. No VST2. Interface in English or French.</p>
     <details><summary>First launch: a Windows or Mac warning?</summary>
   <p><b>Windows</b> : the software is not signed. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.</p>
   <p><b>Mac</b> : drag “La Boite A Live” into Applications, then System Settings › Privacy &amp; Security › “Open Anyway”. Allow microphone access for audio inputs.</p>

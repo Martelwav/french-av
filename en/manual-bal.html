@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAL · La Boîte A Live user guide 1.6.0 · French AV</title>
+
+<meta name="description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
+<meta property="og:title" content="BAL · La Boîte A Live user guide">
+<meta property="og:description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
+<meta name="theme-color" content="#0e1118">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/brand/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta property="og:image" content="https://martelwav.github.io/french-av/assets/brand/og-image.jpg">
+<meta property="og:site_name" content="FAV · French AV">
+<link rel="preload" href="../assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="fr" href="https://martelwav.github.io/french-av/manuel-bal.html">
+<link rel="alternate" hreflang="en" href="https://martelwav.github.io/french-av/en/manual-bal.html">
+</head>
+<body class="bal manual">
+<nav class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="FAV · French AV, home"><img src="../assets/brand/fav-mark-240.png" alt="FAV" width="60" height="25"><span>French AV</span></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="point-video.html">Point Vidéo</a>
+    <a href="bal.html" class="on">BAL</a>
+    <a class="lang" href="../manuel-bal.html" hreflang="fr" lang="fr" title="Version française">FR</a>
+    <a class="ig" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener" aria-label="Instagram @fav_french.av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+    <a class="cta" href="bal.html#telecharger">Download</a>
+  </div>
+</div></nav>
+
+<header class="mhead"><div class="wrap">
+  <div class="mtitle"><span class="logo bal m"><span>BAL</span><i></i></span><div><div class="caption">Version 1.6.0 · Updated 16 December 2026</div><h1>BAL · La Boîte A Live user guide</h1></div></div>
+  <p class="lead">Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.</p>
+  <div class="btns">
+    <a class="btn" href="../assets/manuels/BAL-1.6.0-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn ghost" href="bal.html#telecharger">Download BAL</a>
+  </div>
+</div></header>
+<div class="wrap mbody">
+  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#prise-en-main">First steps</a></li><li><a href="#racks">Racks and plugins</a></li><li><a href="#banque">The BAL plugin bank</a></li><li><a href="#live">LIVE mode</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#midi-osc">MIDI and OSC control</a></li><li><a href="#timecode">Timecode, automation and cues</a></li><li><a href="#lecteur">Audio player: cue list and pads</a></li><li><a href="#multipiste">Multitrack: virtual sound check</a></li><li><a href="#cartes">Several audio interfaces</a></li><li><a href="#perf">Performance and monitoring</a></li><li><a href="#affichage">Display and shortcuts</a></li><li><a href="#limites">Known limitations</a></li></ol></nav></aside>
+  <article class="manual-text">
+<h2 id="demarrer">Getting started</h2>
+<blockquote>
+<p><strong>English interface:</strong> BAL starts in French. Click <strong>EN · English</strong> at the bottom right (or Réglages › Affichage › Langue) to switch to English instantly, without restarting or cutting the audio.</p>
+</blockquote>
+<h3>What you need</h3>
+<ul>
+<li><strong>Windows 10 or 11</strong> (64-bit) or <strong>macOS</strong>.</li>
+<li>One audio interface (ASIO recommended on Windows), or several.</li>
+<li>Your <strong>VST3</strong> plugins (and <strong>AU</strong> on Mac), if you use any. VST2 is not supported.</li>
+</ul>
+<h3>Installing on Windows</h3>
+<ol>
+<li>Run <strong>Installer BAL 1.6.0.exe</strong>. No administrator rights are needed, and ASIO is included.</li>
+<li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong> (the software is not digitally signed).</li>
+</ol>
+<h3>Installing on Mac</h3>
+<ol>
+<li>Open the archive and drag <strong>La Boite A Live</strong> into Applications.</li>
+<li>On first launch: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong>.</li>
+<li>Allow <strong>microphone access</strong>: macOS asks for it for all audio inputs.</li>
+</ol>
+<h3>Demo session</h3>
+<p>An example session (racks, snapshots, cue list, pads and sounds) is included: on Windows in <code>Documents\BAL\Exemples\Demo_Concert.bal</code>, on Mac in the archive. The last session reopens at launch, and a backup copy is written every minute.</p>
+<blockquote>
+<p><strong>Before any live use:</strong> BAL is young. Run a full technical rehearsal with your own equipment.</p>
+</blockquote>
+<h2 id="prise-en-main">First steps</h2>
+<figure><img src="../assets/manuels/bal-main.jpg" alt="The main window: rack list, plugin chain, snapshots and timeline (French interface)" loading="lazy"><figcaption>The main window: rack list, plugin chain, snapshots and timeline (French interface)</figcaption></figure>
+<ol>
+<li><strong>Settings › Audio</strong>: choose the driver (ASIO, WASAPI, CoreAudio…) and the audio interface. You can add several engines, one per interface.</li>
+<li><strong>Effect racks</strong> tab (Ctrl/Cmd+1): <strong>Add a rack</strong>, choose the engine and channel count, then route inputs and outputs in the rack header.</li>
+<li><strong>Add a plugin</strong> (blue / purple gradient button in the rack header, or the “+” box at the end of the chain).</li>
+<li>Unmute the rack: a new rack is created <strong>muted</strong>, to avoid feedback.</li>
+<li><strong>Store</strong> your snapshots on the right, then recall them with PREV / NEXT.</li>
+</ol>
+<p>The main window has three views at the top: <strong>Effect racks</strong>, <strong>Audio player</strong> and <strong>Multitrack</strong>. At the bottom: the timeline (automation and cues), MIDI / OSC mappings, performance and the log.</p>
+<h2 id="racks">Racks and plugins</h2>
+<h3>Racks</h3>
+<p>A rack is a chain of plugins, mono, stereo or up to 8 channels, connected to any inputs and outputs of the interface. Each rack has its input and output gain, a big <strong>MUTE</strong> button and meters.</p>
+<ul>
+<li>The list on the left shows each rack with its latency and CPU load.</li>
+<li><strong>Inputs from</strong> (rack header): a rack can take its inputs from another engine, i.e. another audio interface (see <a href="#cartes">Several audio interfaces</a>).</li>
+<li><strong>Editors</strong> button: opens every plugin window in the chain.</li>
+<li><strong>Wiring</strong> button: a view of the wires inputs › chain › outputs; drag to connect.</li>
+<li><strong>Multiple outputs</strong>: one rack channel, even mono, can feed several outputs (checkbox menu in the rack header, or several wires in the Wiring view).</li>
+</ul>
+<figure><img src="../assets/manuels/bal-cablage.jpg" alt="Wiring view (French interface)" loading="lazy"><figcaption>Wiring view (French interface)</figcaption></figure>
+<h3>Rack and chain presets</h3>
+<p>Save a whole rack (right-click the rack › <strong>Save as preset</strong>) or a series of plugins (right-click a plugin › <strong>Save as chain preset</strong>), with all their settings, in a <code>.balrack</code> file. To recall them: <strong>Add a rack › From a preset</strong>, <strong>Add a plugin › Presets</strong>, or drop a <code>.balrack</code> file on the rack. Presets live in <code>Documents/BAL/Presets</code>.</p>
+<h3>Adding a plugin</h3>
+<ol>
+<li>Select a rack, then <strong>Add a plugin</strong>.</li>
+<li>Pick from the list: <strong>BAL bank</strong> (the 10 included plugins) or your plugins sorted by manufacturer.</li>
+<li>To see your VST3 / AU the first time: <strong>Menu › Plugins: scan / manage › Scan</strong>. Scanning runs in a separate process: a plugin that crashes during the scan is simply set aside.</li>
+</ol>
+<p>The plugin is added at the end of the chain. Drag its title to reorder; the ▾ menu inserts it before another, hot-swaps it (no dropout) or removes it. The cross removes it, with confirmation.</p>
+<h3>On each plugin</h3>
+<ul>
+<li><strong>BYP</strong> (bypass), <strong>MUTE</strong>, <strong>SOLO</strong>.</li>
+<li><strong>Input gain</strong>, <strong>output gain</strong> and <strong>dry / wet</strong> mix. Double-click = 0 dB.</li>
+<li><strong>Editor</strong>: opens the plugin interface. Drag the right edge of a plugin to <strong>embed its editor</strong> in the rack.</li>
+<li>▾ menu: mono / stereo mode, routing, parameters, sandbox.</li>
+</ul>
+<figure><img src="../assets/manuels/bal-editeur-integre.jpg" alt="Editor embedded in the rack (French interface)" loading="lazy"><figcaption>Editor embedded in the rack (French interface)</figcaption></figure>
+<h3>Mono, stereo and routing</h3>
+<p>BAL negotiates the format with each plugin automatically: a mono plugin in a stereo rack becomes 2 linked instances (dual mono, synced settings), a stereo plugin in a mono rack gets the input duplicated. You can force Stereo or Dual mono.</p>
+<p><strong>Per-plugin routing</strong> (▾ menu) chooses which rack channels feed the plugin and where its outputs go; an unrouted channel stays dry.</p>
+<h3>Parallel processing and latency</h3>
+<ul>
+<li>Right-click a plugin › <strong>Parallel processing</strong> › Branch A, B, C or D.</li>
+<li><strong>Comp.</strong> button: latency compensation (off by default) for parallel branches and dry / wet.</li>
+</ul>
+<h3>Sandbox: crash protection</h3>
+<p>By default, plugins run directly inside BAL (minimum latency and CPU). For an unreliable third-party plugin, turn on the <strong>sandbox</strong>: right-click the plugin › Sandbox (or Settings › Plugins for the default).</p>
+<p>A sandboxed plugin runs in its own process. <strong>If it crashes, hangs or takes too long, its slot passes the dry signal instantly</strong>: the audio never stops. The plugin is restarted and its state restored automatically (about 0.3 s). After 5 crashes in one minute, it stays disabled. The sandbox costs a little CPU and latency.</p>
+<h2 id="banque">The BAL plugin bank</h2>
+<p>Ten included plugins, zero latency unless stated.</p>
+<figure><img src="../assets/manuels/bal-plugins-1.jpg" alt="A few plugins from the BAL bank (French interface)" loading="lazy"><figcaption>A few plugins from the BAL bank (French interface)</figcaption></figure>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Plugin</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>EQ8</strong></td>
+<td>8-band parametric EQ: bell, shelves, high / low cut 12 to 48 dB/oct, notch, band-pass. Draggable points on the curve, double-click to add a band, spectrum analyser.</td>
+</tr>
+<tr>
+<td><strong>DynEQ4</strong></td>
+<td>4-band dynamic EQ: threshold, ratio, ±24 dB range, above / below modes, spectrum analyser.</td>
+</tr>
+<tr>
+<td><strong>Comp</strong></td>
+<td>Compressor: soft knee, peak or RMS, sidechain high-pass, auto makeup, parallel mix, stereo link.</td>
+</tr>
+<tr>
+<td><strong>MultiComp</strong></td>
+<td>4-band compressor, perfectly flat sum, solo / bypass per band.</td>
+</tr>
+<tr>
+<td><strong>DeEsser</strong></td>
+<td>Split-band or wide-band de-esser, listen to the detection.</td>
+</tr>
+<tr>
+<td><strong>Gate</strong></td>
+<td>Noise gate: threshold, range, hysteresis, hold, key filters, key listen.</td>
+</tr>
+<tr>
+<td><strong>AntiLarsen</strong></td>
+<td>Detects feedback and places narrow notches that deepen progressively; freeze, optional release.</td>
+</tr>
+<tr>
+<td><strong>DeFeed</strong></td>
+<td>Wide-band feedback and resonance suppressor, from 100 Hz to 16 kHz: 12 ms reaction, sustained notes with vibrato are left alone. About 5 ms latency, or zero-latency <strong>Notches</strong> mode.</td>
+</tr>
+<tr>
+<td><strong>Exciter</strong></td>
+<td>Adds harmonics to the high end (3 samples of latency).</td>
+</tr>
+<tr>
+<td><strong>BusComp</strong></td>
+<td>Stepped “glue” bus compressor, auto release, needle meter.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>DeFeed</strong> is an original algorithm from the same family as commercial feedback suppressors, not a copy: test it and tune it on your system.</p>
+</blockquote>
+<h2 id="live">LIVE mode</h2>
+<p>The <strong>padlock</strong> in the top bar locks editing during the show: click to lock, <strong>hold for 1 s</strong> to unlock (shortcut Ctrl/Cmd+L).</p>
+<ul>
+<li>Everything stays playable: GO, pads, snapshots, MIDI / OSC, multitrack, MUTE and BYPASS, rack volumes.</li>
+<li>Editing is blocked, and a message appears if you try. Plugin windows become read-only.</li>
+<li>If BAL was closed while locked, it restarts in LIVE mode.</li>
+</ul>
+<h2 id="snapshots">Snapshots</h2>
+<p>A snapshot stores the state of the racks and plugins.</p>
+<ul>
+<li><strong>Store</strong> (Ctrl/Cmd+T), <strong>Update</strong>, <strong>Recall</strong>, <strong>Rename</strong>, reorder.</li>
+<li>Recall with or without the <strong>full plugin state</strong> (checkbox).</li>
+<li><strong>PREV / NEXT</strong> navigation (← / →, Page↑ / Page↓). Right-click these buttons to assign them to a MIDI footswitch.</li>
+<li>A MIDI <strong>Program Change</strong> n recalls snapshot n; also via OSC and timecode cues.</li>
+</ul>
+<h2 id="midi-osc">MIDI and OSC control</h2>
+<h3>Learn</h3>
+<p>Right-click any button or knob (bypass, mute, solo, gains, mix, plugin parameter, snapshots, transport) › <strong>MIDI / OSC Learn</strong>, then move a controller (CC, note toggle, pitch bend) or send an OSC message. Esc cancels a learn.</p>
+<p>“Learn: last touched control” (a plugin's Parameters window): touch a control in the plugin's interface, and BAL finds it.</p>
+<p>BAL sends state feedback (LEDs, motorised faders) to a MIDI output and / or an OSC host.</p>
+<h3>OSC addresses (port 9000)</h3>
+<p>Numbers start at 1.</p>
+<pre><code>/bal/snapshot/recall &lt;n | &quot;name&quot;&gt;   /bal/snapshot/next   /bal/snapshot/prev
+/bal/rack/&lt;r&gt;/mute &lt;0|1&gt;   /bal/rack/&lt;r&gt;/ingain &lt;dB&gt;   /bal/rack/&lt;r&gt;/outgain &lt;dB&gt;
+/bal/rack/&lt;r&gt;/slot/&lt;s&gt;/bypass|mute|solo &lt;0|1&gt;   /bal/rack/&lt;r&gt;/slot/&lt;s&gt;/mix &lt;0..1&gt;
+/bal/rack/&lt;r&gt;/slot/&lt;s&gt;/ingain|outgain &lt;dB&gt;   /bal/rack/&lt;r&gt;/slot/&lt;s&gt;/param/&lt;p&gt; &lt;0..1&gt;
+/bal/cue/go   /bal/cue/stop   /bal/cue/&lt;n&gt;/go   /bal/pad/&lt;n&gt;
+/bal/transport/play   /bal/transport/stop   /bal/transport/locate &quot;hh:mm:ss:ff&quot;
+</code></pre>
+<h2 id="timecode">Timecode, automation and cues</h2>
+<h3>Timecode sources</h3>
+<p>Click the timecode display to choose:</p>
+<ul>
+<li><strong>LTC</strong>, decoded on any audio input (24, 25, 29.97 or 30 fps, detected automatically);</li>
+<li><strong>MTC</strong> (MIDI);</li>
+<li>the <strong>internal clock</strong> (space bar = play / stop, outside the Player tab).</li>
+</ul>
+<p>If the signal is lost, BAL freewheels for an adjustable time, then holds the position: no cue is retriggered. A show start offset can be set.</p>
+<h3>Automation</h3>
+<p>Any parameter of any plugin, as well as gains and bypass, can be automated. Use the timeline's <strong>+ Automation</strong> button (Rack › Plugin › Parameter), or <strong>+ Last touched</strong> for the last control you moved. Then:</p>
+<ul>
+<li><strong>with the mouse</strong> in the timeline: click = point, drag = move, double-click = delete; the value shows under the mouse;</li>
+<li><strong>by recording</strong> (REC automation) moves made in BAL, in the plugins' own interfaces, via MIDI or OSC, while timecode runs.</li>
+</ul>
+<p>The operator always keeps control of a setting they touch. Selection tool (or Shift + drag), snap grid, Copy / Cut / Paste / Delete (Ctrl/Cmd + C / X / V, Del, Ctrl/Cmd+D to duplicate).</p>
+<h3>Cues</h3>
+<p><strong>+ Cue</strong> places the selected snapshot at the current position: it is recalled when timecode passes that point (moving forwards only).</p>
+<h2 id="lecteur">Audio player: cue list and pads</h2>
+<figure><img src="../assets/manuels/bal-player.jpg" alt="The audio player: cue list, inspector and 16 pads (French interface)" loading="lazy"><figcaption>The audio player: cue list, inspector and 16 pads (French interface)</figcaption></figure>
+<p><strong>Audio player</strong> tab (Ctrl/Cmd+2). <strong>Add sounds</strong>, or drag your files (WAV, AIFF, FLAC, MP3, OGG) into the list.</p>
+<h3>Cue list</h3>
+<ul>
+<li><strong>GO</strong> (space bar) plays the standby cue, then moves to the next one. <strong>STOP ALL</strong> (Esc) stops everything with a 1 s fade.</li>
+<li>Each cue has its <strong>output</strong> (stereo pair or mono output, on the engine of your choice), volume, fade in and out, loop and follow action: <strong>auto-continue</strong> (starts with the next one) or <strong>auto-follow</strong> (the next one starts at the end).</li>
+<li>A cue can also recall a snapshot on GO, and has its own colour.</li>
+<li>Instant start: the beginning of every sound is kept in memory.</li>
+</ul>
+<h3>Inspector</h3>
+<p>A click on a cue opens it in the inspector; double-click or Enter puts it in standby.</p>
+<ul>
+<li>The <strong>waveform</strong> shows the <strong>E</strong> (in) and <strong>S</strong> (out) markers: drag them to play only part of the sound. Double-click or “Whole file” to go back to the whole file.</li>
+<li><strong>EQ · Comp</strong>: 3-band EQ, high-pass and compressor per cue.</li>
+<li><strong>Assign</strong>: trigger the cue from a keyboard key, MIDI or OSC.</li>
+</ul>
+<h3>16 pads</h3>
+<p>Click to play; right-click › <strong>Pad settings</strong>. Three modes: <strong>toggle</strong> (press = play / stop), <strong>one-shot</strong> or <strong>retrigger</strong>. Each pad has its own MIDI / OSC learn, handy with a controller's pads.</p>
+<p><strong>Separate window</strong> opens the player in its own window (on a second screen); close it to dock it again.</p>
+<h2 id="multipiste">Multitrack: virtual sound check</h2>
+<figure><img src="../assets/manuels/bal-multipiste.jpg" alt="The Multitrack tab (BAL 1.5, French interface)" loading="lazy"><figcaption>The Multitrack tab (BAL 1.5, French interface)</figcaption></figure>
+<p><strong>Multitrack</strong> tab (Ctrl/Cmd+3): record the band during sound check or the show, then send the tracks back to the console to do the sound check without the musicians.</p>
+<ol>
+<li>Choose the <strong>engine</strong> (the band's audio interface), the <strong>number of tracks</strong> (1 to 64) and the <strong>format</strong> (24-bit or 32-bit float WAV).</li>
+<li>For each track: its <strong>name</strong> (Kick, Bass DI, Lead vocal…), the interface <strong>input</strong> to record, and the <strong>output</strong> used for playback. The name is written into each WAV file: it shows up in Reaper, Pro Tools, Audition…</li>
+<li><strong>Arm</strong> the tracks (each track's REC button), name the take if you like, then <strong>REC</strong>. Each take is a dated folder in <code>Documents/BAL/Multipistes</code> (“Folder” button to change it).</li>
+<li><strong>Virtual sound check</strong>: choose the take in “Take to play back”, then <strong>PLAY</strong>: each track goes out on its interface output, to the console. Mute / Solo per track.</li>
+<li><strong>Take timeline</strong>: waveform, click to move, drag in the lower half to select a section then <strong>LOOP</strong>. <strong>Markers</strong>: button or M key, double-click to rename, right-click to delete, Alt+arrows to jump to the previous / next. Markers and loop are saved with the take.</li>
+</ol>
+<p>Shortcuts: Ctrl/Cmd+Alt+R record / stop, Ctrl/Cmd+Alt+P or Space (in the tab) play / stop.</p>
+<h2 id="cartes">Several audio interfaces</h2>
+<p>Each <strong>engine</strong> opens its own audio interface and driver (ASIO, WASAPI, DirectSound on Windows; CoreAudio on Mac). Each rack belongs to an engine.</p>
+<p>Two interfaces never have exactly the same clock. BAL links engines with a <strong>clock bridge</strong> that corrects the drift continuously, with no clicks or dropouts, even between 44.1 and 48 kHz. A rack can therefore take its inputs from one interface and output to another (rack header › <strong>Inputs from</strong>).</p>
+<p>If an engine has its input and output on two different devices, the alert banner offers <strong>Synchronise</strong>: BAL splits it into two engines linked by this bridge.</p>
+<blockquote>
+<p><strong>ASIO:</strong> most ASIO drivers only allow one device open at a time.</p>
+</blockquote>
+<h2 id="perf">Performance and monitoring</h2>
+<figure><img src="../assets/manuels/bal-perf.jpg" alt="Performance summary at the bottom of the window (French interface)" loading="lazy"><figcaption>Performance summary at the bottom of the window (French interface)</figcaption></figure>
+<ul>
+<li><strong>For each chain</strong>: chain latency, total input › output latency and CPU load, in the rack list, the rack header and the <strong>Performance</strong> tab.</li>
+<li><strong>For each plugin</strong>: latency and CPU load on its strip.</li>
+<li><strong>Per engine and overall</strong>, with a permanent summary at the bottom of the window.</li>
+</ul>
+<h3>Audio engine alerts</h3>
+<ul>
+<li>Flashing <strong>red</strong> banner: an interface is disconnected or not responding. BAL tries to reopen it every 2 s.</li>
+<li><strong>Orange</strong> banner: unstable engine (dropouts in the last 10 seconds, or CPU above 90 %).</li>
+<li>The banner's <strong>Audio settings</strong> button opens the interface selection directly.</li>
+</ul>
+<h2 id="affichage">Display and shortcuts</h2>
+<p>Settings › Display: interface size, text size, language (French / English), and <strong>Daylight</strong> (light) mode for daylight shows.</p>
+<figure><img src="../assets/manuels/bal-daylight.jpg" alt="Daylight mode (French interface)" loading="lazy"><figcaption>Daylight mode (French interface)</figcaption></figure>
+<p>Every shortcut can be changed in Settings › Shortcuts. By default:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Shortcut</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ctrl/Cmd+S · Ctrl/Cmd+O</td>
+<td>Save · open</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+T</td>
+<td>Store a snapshot</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+L</td>
+<td>LIVE mode (lock)</td>
+</tr>
+<tr>
+<td>→ / Page↓ · ← / Page↑</td>
+<td>Next · previous snapshot</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+1 · 2 · 3</td>
+<td>Effect racks · Audio player · Multitrack</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+M</td>
+<td>Mute the displayed rack</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+E</td>
+<td>Open all editors</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+W</td>
+<td>Wiring view</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+Shift+R</td>
+<td>Add a rack</td>
+</tr>
+<tr>
+<td>Ctrl/Cmd+Shift+L</td>
+<td>Light / dark mode</td>
+</tr>
+<tr>
+<td>Space (Player)</td>
+<td>GO</td>
+</tr>
+<tr>
+<td>Esc (Player)</td>
+<td>Stop all (1 s fade)</td>
+</tr>
+<tr>
+<td>Space (elsewhere)</td>
+<td>Play / stop the internal clock</td>
+</tr>
+<tr>
+<td>Esc (elsewhere)</td>
+<td>Cancel a learn</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="limites">Known limitations</h2>
+<ul>
+<li>No <strong>VST2</strong> (Steinberg no longer distributes its kit); VST3, AU (Mac) and LV2 are supported.</li>
+<li>No latency compensation <strong>between</strong> racks: each rack is an independent chain.</li>
+<li>Sandboxed plugins: their editor window belongs to the sandbox process.</li>
+<li>The Windows and Mac versions have not yet been proven on stage: run a full technical rehearsal before any live use.</li>
+</ul>
+  </article>
+</div>
+<footer><div class="wrap">
+  <a class="flogo" href="index.html"><img src="../assets/brand/fav-logo-640.png" alt="FAV · French AV" width="160" height="92"></a>
+  <span class="made">made by French AV 🇫🇷 <span class="x">x</span> <span class="claude">Claude</span></span>
+  <a class="igl" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>@fav_french.av</span></a>
+  <nav><a href="index.html">Home</a><a href="point-video.html">Point Vidéo</a><a href="bal.html">BAL</a><a href="#remarques">Feedback</a><a data-gh href="#">GitHub</a></nav>
+</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
