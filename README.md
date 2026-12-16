@@ -29,4 +29,4 @@ Code source : [Point Vidéo](https://github.com/Martelwav/point-video) · [BAL](
 
 Bugs et idées : onglet **Issues** de ce dépôt (formulaires « Signaler un bug » et « Proposer une idée »).
 
-made by French AV 🇫🇷 x Claude
+made by FAV · French AV 🇫🇷 x Claude · Instagram : https://www.instagram.com/fav_french.av/
