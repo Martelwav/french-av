@@ -324,7 +324,7 @@ for name in PAGES:
     h = h.replace("</b> : ", "</b>: ")
     # liens vers les manuels anglais
     h = h.replace('href="manuel-point-video.html"', 'href="manual-point-video.html"').replace('href="manuel-bal.html"', 'href="manual-bal.html"')
-    h = h.replace('Manuel-Point-Video-2.9.3.pdf', 'Point-Video-2.9.3-User-Guide.pdf').replace('Manuel-BAL-1.7.0.pdf', 'BAL-1.7.0-User-Guide.pdf')
+    h = h.replace('Manuel-Point-Video-3.0.0.pdf', 'Point-Video-3.0.0-User-Guide.pdf').replace('Manuel-BAL-1.7.0.pdf', 'BAL-1.7.0-User-Guide.pdf')
     # formulaires de remarques en anglais
     h = h.replace('data-issue="bug"', 'data-issue="bug-en"').replace('data-issue="suggestion"', 'data-issue="suggestion-en"')
     # sélecteur de langue et liens alternatifs

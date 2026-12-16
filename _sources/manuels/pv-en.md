@@ -1,7 +1,7 @@
 ---
 title: Point Vidéo user guide
 product: Point Vidéo
-version: 2.9.3
+version: 3.0.0
 lead: Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.
 ---
 
@@ -9,13 +9,13 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### What you need
 
-- **Windows 10 or 11** (64-bit), or a **Mac** with Apple Silicon (M1 to M4) or Intel, running macOS 12 or later.
+- **Windows 10 or 11** (64-bit), or a **Mac** with Apple Silicon (M1 to M5) or Intel, running macOS 12 or later.
 - A control screen, and one or more output screens (projector, LED wall, TV…).
 - For NDI network output: **NDI Tools** (free, ndi.video).
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 2.9.3.exe** (in the Windows zip).
+1. Run **Installer Point Video 3.0.0.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
@@ -24,7 +24,7 @@ To uninstall: Windows Settings › Apps, or “Uninstall Point Vidéo” in the 
 ### Installing on Mac
 
 1. Pick the right version: Apple menu › About This Mac. “Chip” line = **Apple Silicon**; “Processor … Intel” = **Intel**.
-2. Unzip, then drag **Point Vidéo** into the Applications folder.
+2. Unzip, then drag **Point Vidéo** into the Applications folder (on disk the app is called “Point Video.app”; move an old “Point Vidéo” to the Trash, settings are kept).
 3. On first launch, macOS blocks the app once (it is not signed by Apple). Open System Settings › Privacy & Security, then **Open Anyway** at the bottom of the page. On older macOS: right-click the app › Open.
 4. Accept the permission requests:
    - **Screen Recording**, to show the outputs' video in the main window (Master monitor). Restart Point Vidéo after allowing it.
@@ -168,6 +168,16 @@ Up to **4 outputs**. For each one, in Settings › Outputs: the screen, the back
 
 Settings › Advanced: resolution and refresh rate of the output screens (reverts automatically without confirmation), Master monitor frame rate.
 
+## Video mapping (beta) {#mapping}
+
+Settings › Playout › **Mapping (beta)**, in advanced mode, then **Open mapping settings** (or the Mapping button at the top). One composition is spread over **up to 4 projectors**; the video is decoded only once and a single window covers all projectors, which stay perfectly in sync.
+
+- **Wizard**: number of projectors, layout (row, column, 2 × 2, independent), resolution and overlap → composition, zones, blends and screens are worked out for you.
+- For each projector: screen, zone of the composition, rotation and mirrors, **edge blending** (curve, gamma, black level).
+- **Grid warp** (2 × 2 = keystone, up to 9 × 9 for curved surfaces), **masks**, test pattern and IDs. Everything applies live and is saved on the computer (mapping depends on the venue, not the show).
+- Projectors must use the same refresh rate and display scale (100%); on Mac, “Displays have separate Spaces” must be off. Point Vidéo checks this at the top of the mapping settings and offers a fix.
+- The control screen is never used as a projector. **Ctrl+Shift+F12** (Cmd+Shift+F12) hides or shows all outputs.
+
 ## Sound {#son}
 
 Settings › Sound: the output sound card. In advanced mode, **stereo or mono**, and **which outputs of the card** (e.g. outputs 3 and 4, or output 5 in mono), for cards with many outputs.
@@ -196,9 +206,15 @@ Turn the HTTP option on, then call (GET request):
 
 ```
 /go   /pause   /stop   /next   /prev   /cut   /cue/3
+/select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
+/live/toggle   /test/toggle   /bg/toggle   /state
 ```
 
-On a Stream Deck: “Website” action with the “GET request in background” option.
+On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue is refused in live mode.
+
+### Companion module and Mirabox N4 Pro
+
+The “Companion” folder of the zip contains the **Point Vidéo** module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Its presets for the **Mirabox N4 Pro** use the touch-strip knobs: pick the cue (press = GO), scrub within the cue (press = pause), pick a spot in the cue and go there, volume; and the keys for GO, pause, black and the cues with their names. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces.
 
 ### OSC
 

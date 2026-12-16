@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Point Vidéo user guide 2.9.3 · French AV</title>
+<title>Point Vidéo user guide 3.0.0 · French AV</title>
 
 <meta name="description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
 <meta property="og:title" content="Point Vidéo user guide">
@@ -34,26 +34,26 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 2.9.3 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.0.0 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
   <p class="lead">Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.</p>
   <div class="btns">
-    <a class="btn" href="../assets/manuels/Point-Video-2.9.3-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn" href="../assets/manuels/Point-Video-3.0.0-User-Guide.pdf" download>Download the PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Download Point Vidéo</a>
   </div>
 </div></header>
 <div class="wrap mbody">
-  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#essentiel">The essentials in 2 minutes</a></li><li><a href="#preparer">Preparing the show</a></li><li><a href="#cue">Cue settings</a></li><li><a href="#direct">Running the show</a></li><li><a href="#sorties">Outputs and picture</a></li><li><a href="#son">Sound</a></li><li><a href="#plateau">Stage display</a></li><li><a href="#pilotage">Remote control</a></li><li><a href="#atem">ATEM switcher</a></li><li><a href="#secours">Backup computer</a></li><li><a href="#perf">Performance and troubleshooting</a></li></ol></nav></aside>
+  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#essentiel">The essentials in 2 minutes</a></li><li><a href="#preparer">Preparing the show</a></li><li><a href="#cue">Cue settings</a></li><li><a href="#direct">Running the show</a></li><li><a href="#sorties">Outputs and picture</a></li><li><a href="#mapping">Video mapping (beta)</a></li><li><a href="#son">Sound</a></li><li><a href="#plateau">Stage display</a></li><li><a href="#pilotage">Remote control</a></li><li><a href="#atem">ATEM switcher</a></li><li><a href="#secours">Backup computer</a></li><li><a href="#perf">Performance and troubleshooting</a></li></ol></nav></aside>
   <article class="manual-text">
 <h2 id="demarrer">Getting started</h2>
 <h3>What you need</h3>
 <ul>
-<li><strong>Windows 10 or 11</strong> (64-bit), or a <strong>Mac</strong> with Apple Silicon (M1 to M4) or Intel, running macOS 12 or later.</li>
+<li><strong>Windows 10 or 11</strong> (64-bit), or a <strong>Mac</strong> with Apple Silicon (M1 to M5) or Intel, running macOS 12 or later.</li>
 <li>A control screen, and one or more output screens (projector, LED wall, TV…).</li>
 <li>For NDI network output: <strong>NDI Tools</strong> (free, ndi.video).</li>
 </ul>
 <h3>Installing on Windows</h3>
 <ol>
-<li>Run <strong>Installer Point Video 2.9.3.exe</strong> (in the Windows zip).</li>
+<li>Run <strong>Installer Point Video 3.0.0.exe</strong> (in the Windows zip).</li>
 <li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the software is not digitally signed.</li>
 <li>The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates <code>.pvshow</code> show files.</li>
 </ol>
@@ -61,7 +61,7 @@
 <h3>Installing on Mac</h3>
 <ol>
 <li>Pick the right version: Apple menu › About This Mac. “Chip” line = <strong>Apple Silicon</strong>; “Processor … Intel” = <strong>Intel</strong>.</li>
-<li>Unzip, then drag <strong>Point Vidéo</strong> into the Applications folder.</li>
+<li>Unzip, then drag <strong>Point Vidéo</strong> into the Applications folder (on disk the app is called “Point Video.app”; move an old “Point Vidéo” to the Trash, settings are kept).</li>
 <li>On first launch, macOS blocks the app once (it is not signed by Apple). Open System Settings › Privacy &amp; Security, then <strong>Open Anyway</strong> at the bottom of the page. On older macOS: right-click the app › Open.</li>
 <li>Accept the permission requests:
    - <strong>Screen Recording</strong>, to show the outputs' video in the main window (Master monitor). Restart Point Vidéo after allowing it.
@@ -214,6 +214,15 @@
 <li><strong>Master monitor</strong> (M key): each output's video in the main window.</li>
 </ul>
 <p>Settings › Advanced: resolution and refresh rate of the output screens (reverts automatically without confirmation), Master monitor frame rate.</p>
+<h2 id="mapping">Video mapping (beta)</h2>
+<p>Settings › Playout › <strong>Mapping (beta)</strong>, in advanced mode, then <strong>Open mapping settings</strong> (or the Mapping button at the top). One composition is spread over <strong>up to 4 projectors</strong>; the video is decoded only once and a single window covers all projectors, which stay perfectly in sync.</p>
+<ul>
+<li><strong>Wizard</strong>: number of projectors, layout (row, column, 2 × 2, independent), resolution and overlap → composition, zones, blends and screens are worked out for you.</li>
+<li>For each projector: screen, zone of the composition, rotation and mirrors, <strong>edge blending</strong> (curve, gamma, black level).</li>
+<li><strong>Grid warp</strong> (2 × 2 = keystone, up to 9 × 9 for curved surfaces), <strong>masks</strong>, test pattern and IDs. Everything applies live and is saved on the computer (mapping depends on the venue, not the show).</li>
+<li>Projectors must use the same refresh rate and display scale (100%); on Mac, “Displays have separate Spaces” must be off. Point Vidéo checks this at the top of the mapping settings and offers a fix.</li>
+<li>The control screen is never used as a projector. <strong>Ctrl+Shift+F12</strong> (Cmd+Shift+F12) hides or shows all outputs.</li>
+</ul>
 <h2 id="son">Sound</h2>
 <p>Settings › Sound: the output sound card. In advanced mode, <strong>stereo or mono</strong>, and <strong>which outputs of the card</strong> (e.g. outputs 3 and 4, or output 5 in mono), for cards with many outputs.</p>
 <blockquote>
@@ -230,8 +239,12 @@
 <h3>HTTP (Bitfocus Companion)</h3>
 <p>Turn the HTTP option on, then call (GET request):</p>
 <pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3
+/select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
+/live/toggle   /test/toggle   /bg/toggle   /state
 </code></pre>
-<p>On a Stream Deck: “Website” action with the “GET request in background” option.</p>
+<p>On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue is refused in live mode.</p>
+<h3>Companion module and Mirabox N4 Pro</h3>
+<p>The “Companion” folder of the zip contains the <strong>Point Vidéo</strong> module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Its presets for the <strong>Mirabox N4 Pro</strong> use the touch-strip knobs: pick the cue (press = GO), scrub within the cue (press = pause), pick a spot in the cue and go there, volume; and the keys for GO, pause, black and the cues with their names. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces.</p>
 <h3>OSC</h3>
 <p>For a lighting desk, QLab, TouchOSC…, on the chosen UDP port (8000 by default):</p>
 <pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3

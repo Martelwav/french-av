@@ -3,14 +3,14 @@ import re
 from pathlib import Path
 import markdown
 
-SITE = Path("/home/claude/site")
-SRC = Path("/home/claude/build/manuels")
+SITE = Path(__file__).resolve().parent.parent
+SRC = Path(__file__).resolve().parent / "manuels"
 
 MANUALS = [
     # (source, langue, page de sortie, page produit, pdf, page de l'autre langue)
-    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-2.9.3.pdf",      "en/manual-point-video.html"),
+    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-3.0.0.pdf",      "en/manual-point-video.html"),
     ("bal-fr.md", "fr", "manuel-bal.html",            "bal.html",         "Manuel-BAL-1.7.0.pdf",              "en/manual-bal.html"),
-    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-2.9.3-User-Guide.pdf",  "manuel-point-video.html"),
+    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-3.0.0-User-Guide.pdf",  "manuel-point-video.html"),
     ("bal-en.md", "en", "en/manual-bal.html",         "bal.html",         "BAL-1.7.0-User-Guide.pdf",          "manuel-bal.html"),
 ]
 

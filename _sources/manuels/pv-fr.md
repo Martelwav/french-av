@@ -1,7 +1,7 @@
 ---
 title: Manuel de Point Vidéo
 product: Point Vidéo
-version: 2.9.3
+version: 3.0.0
 lead: Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.
 ---
 
@@ -9,13 +9,13 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Ce qu'il faut
 
-- **Windows 10 ou 11** (64 bits), ou un **Mac** Apple Silicon (M1 à M4) ou Intel, sous macOS 12 ou plus récent.
+- **Windows 10 ou 11** (64 bits), ou un **Mac** Apple Silicon (M1 à M5) ou Intel, sous macOS 12 ou plus récent.
 - Un écran de régie, et un ou plusieurs écrans de sortie (vidéoprojecteur, écran LED, téléviseur…).
 - Pour la sortie réseau NDI : **NDI Tools** (gratuit, ndi.video).
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 2.9.3.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 3.0.0.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 
@@ -24,7 +24,7 @@ Pour désinstaller : Paramètres Windows › Applications, ou « Désinstaller P
 ### Installer sur Mac
 
 1. Choisissez la bonne version : menu Pomme › À propos de ce Mac. Ligne « Puce » = **Apple Silicon** ; « Processeur Intel » = **Intel**.
-2. Décompressez le zip, puis glissez **Point Vidéo** dans le dossier Applications.
+2. Décompressez le zip, puis glissez **Point Vidéo** dans le dossier Applications (sur le disque, l'appli s'appelle « Point Video.app » ; mettez une ancienne « Point Vidéo » à la corbeille, les réglages sont conservés).
 3. Au premier lancement, macOS bloque le logiciel une fois (il n'est pas signé par Apple). Ouvrez Réglages Système › Confidentialité et sécurité, puis **Ouvrir quand même** en bas de la page. Sur les anciens macOS : clic droit sur l'app › Ouvrir.
 4. Acceptez les demandes d'autorisation :
    - **Enregistrement de l'écran**, pour afficher la vidéo des sorties dans la fenêtre principale (retour Master). Relancez Point Vidéo après l'avoir acceptée.
@@ -168,6 +168,16 @@ Jusqu'à **4 sorties**. Pour chacune, dans Paramètres › Sorties : l'écran, l
 
 Paramètres › Avancé : résolution et fréquence des écrans de sortie (retour automatique sans confirmation), images par seconde du retour Master.
 
+## Mapping vidéo (bêta) {#mapping}
+
+Paramètres › Diffusion › **Mapping (bêta)**, en mode avancé, puis **Ouvrir les réglages du mapping** (ou le bouton Mapping en haut). Une composition est répartie sur **jusqu'à 4 projecteurs** ; la vidéo n'est décodée qu'une fois et une seule fenêtre couvre tous les projecteurs, qui restent parfaitement synchronisés.
+
+- **Assistant** : nombre de projecteurs, disposition (en ligne, en colonne, 2 × 2, indépendants), résolution et recouvrement → la composition, les zones, les fondus et les écrans sont calculés.
+- Pour chaque projecteur : écran, zone de la composition, rotation et miroirs, **fondus de recouvrement** (courbe, gamma, niveau du noir).
+- **Déformation** par grille (de 2 × 2 = trapèze jusqu'à 9 × 9 pour une surface bombée), **masques**, mire et repères. Tout s'applique en direct et reste enregistré sur l'ordinateur (le mapping dépend de la salle, pas du show).
+- Les projecteurs doivent avoir la même fréquence et la même échelle d'affichage (100 %) ; sur Mac, « Les écrans disposent d'espaces distincts » doit être désactivé. Point Vidéo le vérifie en haut des réglages du mapping et propose de corriger.
+- L'écran de la régie n'est jamais utilisé comme projecteur. **Ctrl+Maj+F12** (Cmd+Maj+F12) masque ou réaffiche toutes les sorties.
+
 ## Son {#son}
 
 Paramètres › Son : la carte son de sortie. En mode avancé, **stéréo ou mono**, et **sur quelles sorties de la carte** (ex. sorties 3 et 4, ou sortie 5 en mono), pour les cartes à nombreuses sorties.
@@ -196,9 +206,15 @@ Activez l'option HTTP, puis appelez (requête GET) :
 
 ```
 /go   /pause   /stop   /next   /prev   /cut   /cue/3
+/select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
+/live/toggle   /test/toggle   /bg/toggle   /state
 ```
 
-Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ».
+Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ». Avancer dans un cue est refusé en mode live.
+
+### Module Companion et Mirabox N4 Pro
+
+Le dossier « Companion » du zip contient le module **Point Vidéo** pour Companion 3.4 ou plus récent (Modules › Importer un module), à relier à l'adresse IP du PC Point Vidéo, port 7333. Il affiche le cue à l'antenne, le cue suivant et le temps restant. Ses préréglages pour le **Mirabox N4 Pro** utilisent les molettes de la barre tactile : choisir le cue (appui = GO), défiler dans le cue (appui = pause), choisir un endroit du cue et y aller, volume ; et les touches pour GO, pause, noir et les cues avec leur nom. Quitter le logiciel Mirabox et activer « Mirabox Stream Dock » dans Companion › Surfaces.
 
 ### OSC
 

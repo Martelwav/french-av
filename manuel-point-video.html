@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manuel de Point Vidéo 2.9.3 · French AV</title>
+<title>Manuel de Point Vidéo 3.0.0 · French AV</title>
 
 <meta name="description" content="Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.">
 <meta property="og:title" content="Manuel de Point Vidéo">
@@ -34,26 +34,26 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 2.9.3 · Mis à jour le 16 décembre 2026</div><h1>Manuel de Point Vidéo</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.0.0 · Mis à jour le 16 décembre 2026</div><h1>Manuel de Point Vidéo</h1></div></div>
   <p class="lead">Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.</p>
   <div class="btns">
-    <a class="btn" href="assets/manuels/Manuel-Point-Video-2.9.3.pdf" download>Télécharger le PDF</a>
+    <a class="btn" href="assets/manuels/Manuel-Point-Video-3.0.0.pdf" download>Télécharger le PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Télécharger Point Vidéo</a>
   </div>
 </div></header>
 <div class="wrap mbody">
-  <aside class="mtoc"><nav><div class="caption">Sommaire</div><ol><li><a href="#demarrer">Avant de commencer</a></li><li><a href="#essentiel">L'essentiel en 2 minutes</a></li><li><a href="#preparer">Préparer le show</a></li><li><a href="#cue">Réglages d'un cue</a></li><li><a href="#direct">En direct</a></li><li><a href="#sorties">Sorties et image</a></li><li><a href="#son">Son</a></li><li><a href="#plateau">Retour plateau</a></li><li><a href="#pilotage">Pilotage à distance</a></li><li><a href="#atem">Mélangeur ATEM</a></li><li><a href="#secours">PC de secours</a></li><li><a href="#perf">Performances et dépannage</a></li></ol></nav></aside>
+  <aside class="mtoc"><nav><div class="caption">Sommaire</div><ol><li><a href="#demarrer">Avant de commencer</a></li><li><a href="#essentiel">L'essentiel en 2 minutes</a></li><li><a href="#preparer">Préparer le show</a></li><li><a href="#cue">Réglages d'un cue</a></li><li><a href="#direct">En direct</a></li><li><a href="#sorties">Sorties et image</a></li><li><a href="#mapping">Mapping vidéo (bêta)</a></li><li><a href="#son">Son</a></li><li><a href="#plateau">Retour plateau</a></li><li><a href="#pilotage">Pilotage à distance</a></li><li><a href="#atem">Mélangeur ATEM</a></li><li><a href="#secours">PC de secours</a></li><li><a href="#perf">Performances et dépannage</a></li></ol></nav></aside>
   <article class="manual-text">
 <h2 id="demarrer">Avant de commencer</h2>
 <h3>Ce qu'il faut</h3>
 <ul>
-<li><strong>Windows 10 ou 11</strong> (64 bits), ou un <strong>Mac</strong> Apple Silicon (M1 à M4) ou Intel, sous macOS 12 ou plus récent.</li>
+<li><strong>Windows 10 ou 11</strong> (64 bits), ou un <strong>Mac</strong> Apple Silicon (M1 à M5) ou Intel, sous macOS 12 ou plus récent.</li>
 <li>Un écran de régie, et un ou plusieurs écrans de sortie (vidéoprojecteur, écran LED, téléviseur…).</li>
 <li>Pour la sortie réseau NDI : <strong>NDI Tools</strong> (gratuit, ndi.video).</li>
 </ul>
 <h3>Installer sous Windows</h3>
 <ol>
-<li>Lancez <strong>Installer Point Video 2.9.3.exe</strong> (dans le zip Windows).</li>
+<li>Lancez <strong>Installer Point Video 3.0.0.exe</strong> (dans le zip Windows).</li>
 <li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>. Ce message vient du fait que le logiciel n'est pas signé numériquement.</li>
 <li>L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show <code>.pvshow</code>.</li>
 </ol>
@@ -61,7 +61,7 @@
 <h3>Installer sur Mac</h3>
 <ol>
 <li>Choisissez la bonne version : menu Pomme › À propos de ce Mac. Ligne « Puce » = <strong>Apple Silicon</strong> ; « Processeur Intel » = <strong>Intel</strong>.</li>
-<li>Décompressez le zip, puis glissez <strong>Point Vidéo</strong> dans le dossier Applications.</li>
+<li>Décompressez le zip, puis glissez <strong>Point Vidéo</strong> dans le dossier Applications (sur le disque, l'appli s'appelle « Point Video.app » ; mettez une ancienne « Point Vidéo » à la corbeille, les réglages sont conservés).</li>
 <li>Au premier lancement, macOS bloque le logiciel une fois (il n'est pas signé par Apple). Ouvrez Réglages Système › Confidentialité et sécurité, puis <strong>Ouvrir quand même</strong> en bas de la page. Sur les anciens macOS : clic droit sur l'app › Ouvrir.</li>
 <li>Acceptez les demandes d'autorisation :
    - <strong>Enregistrement de l'écran</strong>, pour afficher la vidéo des sorties dans la fenêtre principale (retour Master). Relancez Point Vidéo après l'avoir acceptée.
@@ -214,6 +214,15 @@
 <li><strong>Retour Master</strong> (touche M) : la vidéo de chaque sortie dans la fenêtre principale.</li>
 </ul>
 <p>Paramètres › Avancé : résolution et fréquence des écrans de sortie (retour automatique sans confirmation), images par seconde du retour Master.</p>
+<h2 id="mapping">Mapping vidéo (bêta)</h2>
+<p>Paramètres › Diffusion › <strong>Mapping (bêta)</strong>, en mode avancé, puis <strong>Ouvrir les réglages du mapping</strong> (ou le bouton Mapping en haut). Une composition est répartie sur <strong>jusqu'à 4 projecteurs</strong> ; la vidéo n'est décodée qu'une fois et une seule fenêtre couvre tous les projecteurs, qui restent parfaitement synchronisés.</p>
+<ul>
+<li><strong>Assistant</strong> : nombre de projecteurs, disposition (en ligne, en colonne, 2 × 2, indépendants), résolution et recouvrement → la composition, les zones, les fondus et les écrans sont calculés.</li>
+<li>Pour chaque projecteur : écran, zone de la composition, rotation et miroirs, <strong>fondus de recouvrement</strong> (courbe, gamma, niveau du noir).</li>
+<li><strong>Déformation</strong> par grille (de 2 × 2 = trapèze jusqu'à 9 × 9 pour une surface bombée), <strong>masques</strong>, mire et repères. Tout s'applique en direct et reste enregistré sur l'ordinateur (le mapping dépend de la salle, pas du show).</li>
+<li>Les projecteurs doivent avoir la même fréquence et la même échelle d'affichage (100 %) ; sur Mac, « Les écrans disposent d'espaces distincts » doit être désactivé. Point Vidéo le vérifie en haut des réglages du mapping et propose de corriger.</li>
+<li>L'écran de la régie n'est jamais utilisé comme projecteur. <strong>Ctrl+Maj+F12</strong> (Cmd+Maj+F12) masque ou réaffiche toutes les sorties.</li>
+</ul>
 <h2 id="son">Son</h2>
 <p>Paramètres › Son : la carte son de sortie. En mode avancé, <strong>stéréo ou mono</strong>, et <strong>sur quelles sorties de la carte</strong> (ex. sorties 3 et 4, ou sortie 5 en mono), pour les cartes à nombreuses sorties.</p>
 <blockquote>
@@ -230,8 +239,12 @@
 <h3>HTTP (Bitfocus Companion)</h3>
 <p>Activez l'option HTTP, puis appelez (requête GET) :</p>
 <pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3
+/select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
+/live/toggle   /test/toggle   /bg/toggle   /state
 </code></pre>
-<p>Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ».</p>
+<p>Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ». Avancer dans un cue est refusé en mode live.</p>
+<h3>Module Companion et Mirabox N4 Pro</h3>
+<p>Le dossier « Companion » du zip contient le module <strong>Point Vidéo</strong> pour Companion 3.4 ou plus récent (Modules › Importer un module), à relier à l'adresse IP du PC Point Vidéo, port 7333. Il affiche le cue à l'antenne, le cue suivant et le temps restant. Ses préréglages pour le <strong>Mirabox N4 Pro</strong> utilisent les molettes de la barre tactile : choisir le cue (appui = GO), défiler dans le cue (appui = pause), choisir un endroit du cue et y aller, volume ; et les touches pour GO, pause, noir et les cues avec leur nom. Quitter le logiciel Mirabox et activer « Mirabox Stream Dock » dans Companion › Surfaces.</p>
 <h3>OSC</h3>
 <p>Pour une console lumière, QLab, TouchOSC…, sur le port UDP choisi (8000 par défaut) :</p>
 <pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
