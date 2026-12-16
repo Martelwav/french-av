@@ -199,6 +199,16 @@ BAL_BRIDGE = """<div class="bridge" data-anim="bridge">
   <div class="dev"><span class="led"></span><b>Carte son B</b><small>Sorties · 44 100 Hz</small><div class="tc">44.100 kHz</div></div>
 </div>"""
 
+def appshot(src, alt):
+    return f'<div class="appshot"><img src="assets/captures/{src}" alt="{alt}" loading="lazy"></div>'
+
+def appvid(name, alt):
+    return (f'<div class="appshot"><video autoplay muted loop playsinline preload="metadata" poster="assets/captures/{name}.jpg" aria-label="{alt}">'
+            f'<source src="assets/captures/{name}.mp4" type="video/mp4"></video></div>')
+
+VID_PV = appvid("pv-regie", "La régie de Point Vidéo en direct")
+VID_BAL = appvid("bal-live", "BAL en direct : racks, snapshots et lecteur")
+
 def ic(path):
     return f'<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{path}</svg></div>'
 
@@ -242,11 +252,11 @@ index = head("FAV · French AV · Point Vidéo & BAL, logiciels de régie gratui
   <p class="lead rv">Deux logiciels pensés par des techniciens du spectacle et de l'événementiel : <b style="color:var(--text)">Point Vidéo</b> pour envoyer vos vidéos à l'écran, <b style="color:var(--text)">BAL</b> pour faire tourner vos plugins audio sur scène.</p>
   <div class="products">
     <a class="pcard pv rv" href="point-video.html">
-      <div class="stage"><div class="fit">{PV_MAIN}</div></div>
+      <div class="stage">{VID_PV}</div>
       <div class="pbody"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><h2>Point Vidéo</h2><p>Lecture vidéo de régie pour conférences, concerts et événements.</p><span class="chip" data-ver="pv" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
     </a>
     <a class="pcard bal rv" href="bal.html">
-      <div class="stage"><div class="fit">{BAL_RACK}</div></div>
+      <div class="stage">{VID_BAL}</div>
       <div class="pbody"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><div><h2>BAL · La Boîte A Live</h2><p>Hôte de plugins audio et lecteur de sons pour le spectacle vivant.</p><span class="chip" data-ver="bal" style="display:inline-block;margin-top:10px">Version</span><div class="more">Découvrir</div></div></div>
     </a>
   </div>
@@ -287,7 +297,7 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
     <div class="chips rv"><span class="chip" data-ver="pv">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">Français · English</span><span class="chip">Open source · GPLv3</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Télécharger Point Vidéo</a><a class="btn ghost" href="#fonctions">Voir les fonctions</a></div>
   </div>
-  <figure class="shot rv">{PV_MAIN}<figcaption>La fenêtre principale : cue suivant en bleu, cue à l'antenne en orange, temps restant et GO.</figcaption></figure>
+  <figure class="shot rv">{VID_PV}<figcaption>La vraie régie de Point Vidéo : GO, fondus, retour Master et vue pads.</figcaption></figure>
 </div></header>
 
 <section class="alt" id="fonctions"><div class="wrap">
@@ -300,13 +310,13 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
         '<div class="stat"><b>2</b><span>langues : français et anglais</span></div></div>')}
   {show("Vue pads", "Des grosses touches pour le direct.", "Passez de la liste aux pads pour lancer jingles, logos et comptes à rebours à la volée, au clavier (1 à 0), au Stream Deck ou en MIDI.",
         ["Couleur et touche personnalisée par cue", "Compte à rebours sur l'image de fond", "Séparateurs pour découper un long show"],
-        PV_PADS, "Vue pads : chaque pad montre sa progression.", rev=True)}
+        appshot("pv-pads.jpg", "Vue pads de Point Vidéo"), "Vue pads, avec le retour Master en haut à gauche.", rev=True)}
   {show("Retour plateau", "L'intervenant sait où il en est.", "Un écran pour la scène : temps restant géant, heure, et messages de la régie qui peuvent clignoter pour attirer l'œil.",
         ["Temps restant lisible de loin", "Messages tapés depuis la régie", "Orange puis rouge à l'approche de la fin"],
-        PV_STAGE, "Retour plateau, tel que le voit l'intervenant.")}
+        appshot("pv-stage.jpg", "Retour plateau de Point Vidéo"), "Retour plateau, tel que le voit l'intervenant.")}
   {show("Sorties et image", "Plusieurs écrans, un seul show.", "Jusqu'à quatre sorties, chacune avec son image de fond, son cadrage et sa correction de trapèze pour un vidéoprojecteur de biais.",
-        ["Miroir ou éclaté (médias différents par écran)", "Sortie réseau NDI", "Mire de calage, retour Master dans la fenêtre principale"],
-        PV_OUTS, "Quatre sorties, dont une avec correction de trapèze (4 coins).", rev=True)}
+        ["Miroir, éclaté (médias différents par écran) ou mapping (bêta) sur jusqu'à 4 projecteurs", "Sortie réseau NDI", "Mire de calage, retour Master dans la fenêtre principale"],
+        appshot("pv-sorties.jpg", "Paramètres de diffusion de Point Vidéo"), "Paramètres › Diffusion : miroir, éclaté ou mapping.", rev=True)}
 </div></section>
 
 <section><div class="wrap">
@@ -342,7 +352,7 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
     <div class="chips rv"><span class="chip" data-ver="bal">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">Français · English</span><span class="chip">VST3 &amp; AU</span><span class="chip">Open source</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Télécharger BAL</a><a class="btn ghost" href="#telecharger">Code source</a></div>
   </div>
-  <figure class="shot rv">{BAL_RACK}<figcaption>Un rack d'effets : quand le plugin tiers plante, il est isolé et le son continue.</figcaption></figure>
+  <figure class="shot rv">{VID_BAL}<figcaption>La vraie interface de BAL : racks, automations, snapshots et lecteur.</figcaption></figure>
 </div></header>
 
 <section class="alt"><div class="wrap">
@@ -356,13 +366,13 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
         + "</div>", "La banque BAL : 10 plugins inclus.")}
   {show("Lecteur audio", "Une cue list et 16 pads, comme en régie son.", "Lancez musiques, ambiances et effets sur les sorties de votre choix. Chaque son a son volume, ses fondus, sa boucle et son enchaînement.",
         ["GO à la barre d'espace", "Forme d'onde avec points d'entrée et de sortie", "Pads en bascule, one-shot ou relance", "Fenêtre séparée pour un second écran"],
-        BAL_PLAYER, "La cue list, l'inspecteur et les pads.", rev=True)}
+        appshot("bal-player.jpg", "Lecteur audio de BAL"), "La cue list, l'inspecteur et les pads.", rev=True)}
   {show("Sous contrôle", "La latence et le processeur, à l'œil.", "Latence de chaque chaîne et du trajet entrée → sortie, charge du processeur par plugin, par chaîne et au total : vous savez toujours où vous en êtes.",
         ["Onglet Performances dédié", "Indicateurs permanents en bas de la fenêtre", "Compensation de latence au choix"],
-        BAL_PERF, "L'onglet Performances.")}
+        appshot("bal-perf.jpg", "Onglet Performances de BAL"), "L'onglet Performances, carte son à 64 échantillons.")}
   {show("Multipiste", "La balance virtuelle, sans les musiciens.", "Enregistrez jusqu'à 64 pistes pendant la balance ou le concert, puis renvoyez-les vers la console comme si le groupe jouait : la balance se fait au calme, sans les musiciens.",
         ["1 à 64 pistes en WAV 24 ou 32 bits", "Nom de chaque piste inscrit dans le fichier", "Relecture vers la console, boucle et marqueurs"],
-        '<div class="win"><div class="win-bar"><i></i><i></i><i></i><b>Multipiste – La Boîte A Live</b><em>capture réelle</em></div><img src="assets/manuels/bal-multipiste.jpg" alt="Onglet Multipiste de BAL" loading="lazy" style="width:100%;display:block"></div>', "L'onglet Multipiste (capture de BAL 1.5).", rev=True)}
+        appshot("bal-multi.jpg", "Onglet Multipiste de BAL"), "L'onglet Multipiste.", rev=True)}
   {show("Multi-cartes son", "Deux cartes son, zéro clic.", "Utilisez plusieurs cartes son en même temps. Leurs horloges ne sont jamais parfaitement identiques : BAL corrige la dérive en continu, sans clic ni décrochage, même entre 44,1 et 48 kHz.",
         ["ASIO, WASAPI, CoreAudio", "Un moteur par carte son", "Corrections de quelques ppm, inaudibles"],
         BAL_BRIDGE, "Un pont d'horloge entre deux cartes son.")}

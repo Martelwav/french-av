@@ -40,28 +40,7 @@
     <div class="chips rv"><span class="chip" data-ver="pv">Version</span><span class="chip">Windows &amp; Mac</span><span class="chip">English · Français</span><span class="chip">Open source · GPLv3</span></div>
     <div class="btns rv" style="margin-top:28px"><a class="btn" href="#telecharger">Download Point Vidéo</a><a class="btn ghost" href="#fonctions">See the features</a></div>
   </div>
-  <figure class="shot rv"><div class="win" data-anim="pv-main">
-  <div class="win-bar"><i></i><i></i><i></i><b>Gala concert.pvshow – Point Vidéo</b><em>made by French AV 🇫🇷</em></div>
-  <div class="body">
-    <div class="pv-head"><img class="appicon xs" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><span class="lbl">Show · 6 cues</span>
-      <div class="pv-seg"><span class="on">List</span><span>Pads</span></div></div>
-    <div class="pv-ui">
-      <div class="pv-list"></div>
-      <div>
-        <div class="pv-mons">
-          <div class="pv-mon pvw"><span class="lbl">Next</span><div class="scr"></div></div>
-          <div class="pv-mon pgm"><span class="lbl" style="color:#e5484d">● On air</span><div class="scr"></div></div>
-        </div>
-        <div class="pv-remain"><div><span class="lbl">Time remaining</span><div class="tc">00:00</div></div><div class="vu" style="height:40px"><div class="bar" style="--h:40px"></div><div class="bar" style="--h:40px"></div></div></div>
-        <div class="pv-prog"><div></div></div>
-        <div class="pv-note">Note: <span>…</span></div>
-        <div class="pv-transport"><span class="k">◀</span><span class="k">▶</span><div class="pv-go">GO</div><span class="k">❚❚</span><span class="k">■</span></div>
-      </div>
-    </div>
-    <div class="pv-foot"><span>Output 1 · 1920×1080 · 50 Hz</span><span>CPU 12 %</span><span style="margin-left:auto">Audio</span>
-      <div class="vu"><div class="bar"></div><div class="bar"></div></div></div>
-  </div>
-</div><figcaption>The main window: next cue in blue, on-air cue in orange, time remaining and GO.</figcaption></figure>
+  <figure class="shot rv"><div class="appshot"><video autoplay muted loop playsinline preload="metadata" poster="assets/captures/pv-regie.jpg" aria-label="Point Vidéo's control window, live"><source src="../assets/captures/pv-regie.mp4" type="video/mp4"></video></div><figcaption>The real Point Vidéo control window: GO, fades, Master monitor and pads view.</figcaption></figure>
 </div></header>
 
 <section class="alt" id="fonctions"><div class="wrap">
@@ -71,28 +50,15 @@
 </div>
   <div class="show rev">
   <div class="txt rv"><div class="caption accent">Pads view</div><h3>Big buttons for live use.</h3><p>Switch from the list to pads to fire jingles, logos and countdowns on the fly, from the keyboard (1 to 0), a Stream Deck or MIDI.</p><ul><li>Custom colour and key per cue</li><li>Countdown over the background image</li><li>Separators to split a long show</li></ul></div>
-  <figure class="shot rv"><div class="win">
-  <div class="win-bar"><i></i><i></i><i></i><b>Pads view – Point Vidéo</b><em></em></div>
-  <div class="body"><div class="pads" data-anim="pv-pads"></div>
-    <div class="pv-foot"><span>Keys 1 to 0 · Stream Deck · MIDI</span></div></div>
-</div><figcaption>Pads view: each pad shows its progress.</figcaption></figure>
+  <figure class="shot rv"><div class="appshot"><img src="../assets/captures/pv-pads.jpg" alt="Point Vidéo pads view" loading="lazy"></div><figcaption>Pads view, with the Master monitor at the top left.</figcaption></figure>
 </div>
   <div class="show">
   <div class="txt rv"><div class="caption accent">Stage display</div><h3>The speaker always knows where they stand.</h3><p>A screen for the stage: giant time remaining, clock, and messages from the control room that can flash to catch the eye.</p><ul><li>Time remaining readable from afar</li><li>Messages typed from the control room</li><li>Orange, then red as the end approaches</li></ul></div>
-  <figure class="shot rv"><div class="stage-ret" data-anim="stage">
-  <div class="top"><span>Speaker · Room A</span><span class="clock">--:--</span></div>
-  <div class="big tc">07:12</div>
-  <div class="msg">…</div>
-</div><figcaption>Stage display, as the speaker sees it.</figcaption></figure>
+  <figure class="shot rv"><div class="appshot"><img src="../assets/captures/pv-stage.jpg" alt="Point Vidéo stage display" loading="lazy"></div><figcaption>Stage display, as the speaker sees it.</figcaption></figure>
 </div>
   <div class="show rev">
-  <div class="txt rv"><div class="caption accent">Outputs and picture</div><h3>Several screens, one show.</h3><p>Up to four outputs, each with its own background image, framing and keystone correction for an off-axis projector.</p><ul><li>Mirrored or independent (different media per screen)</li><li>NDI network output</li><li>Test pattern, Master preview in the main window</li></ul></div>
-  <figure class="shot rv"><div class="outs">
-  <div class="out"><div class="h"><b>Output 1 · Centre screen</b><span>● NDI</span></div><div class="scr"><div class="scene s1"><div class="drift"></div></div></div></div>
-  <div class="out"><div class="h"><b>Output 2 · Projector</b><span>● KEYSTONE</span></div><div class="scr ks"><div class="scene s0"><div class="drift"></div></div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,0 100,0 100,100 0,100"/></svg></div></div>
-  <div class="out"><div class="h"><b>Output 3 · Delay screen</b><span>● MIRROR</span></div><div class="scr"><div class="scene s1"><div class="drift"></div></div></div></div>
-  <div class="out"><div class="h"><b>Output 4 · Return</b><span>● BACKGROUND</span></div><div class="scr"><div class="scene s3"></div></div></div>
-</div><figcaption>Four outputs, one with keystone correction (4 corners).</figcaption></figure>
+  <div class="txt rv"><div class="caption accent">Outputs and picture</div><h3>Several screens, one show.</h3><p>Up to four outputs, each with its own background image, framing and keystone correction for an off-axis projector.</p><ul><li>Mirror, split (different media per screen) or mapping (beta) across up to 4 projectors</li><li>NDI network output</li><li>Test pattern, Master preview in the main window</li></ul></div>
+  <figure class="shot rv"><div class="appshot"><img src="../assets/captures/pv-sorties.jpg" alt="Point Vidéo playout settings" loading="lazy"></div><figcaption>Settings › Playout: mirror, split or mapping.</figcaption></figure>
 </div>
 </div></section>
 
