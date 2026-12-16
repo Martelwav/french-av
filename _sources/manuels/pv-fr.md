@@ -15,7 +15,7 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 3.0.0.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 3.0.1.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 

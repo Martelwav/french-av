@@ -15,7 +15,7 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 3.0.0.exe** (in the Windows zip).
+1. Run **Installer Point Video 3.0.1.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
