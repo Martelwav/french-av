@@ -156,6 +156,49 @@ T = {
  ": the software is not signed. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.",
 ": décompressez le zip, puis glissez Point Vidéo dans Applications. Au premier lancement, ouvrez Réglages Système › Confidentialité et sécurité › « Ouvrir quand même ». Choisissez la version Apple Silicon (M1 à M4) ou Intel selon votre Mac.":
  ": unzip, then drag Point Vidéo into Applications. On first launch, open System Settings › Privacy & Security › “Open Anyway”. Pick the Apple Silicon (M1 to M4) or Intel version to match your Mac.",
+# --- à propos
+"À propos": "About",
+"À propos · FAV · French AV": "About · FAV · French AV",
+"FAV · French AV : des techniciens de l'audiovisuel qui créent des logiciels de régie gratuits et open source, et les partagent avec tout le monde.":
+ "FAV · French AV: audiovisual technicians who build free, open-source show-control software and share it with everyone.",
+"Des techniciens,": "By technicians,",
+"pour les techniciens.": "for technicians.",
+"Issus du monde de l'audiovisuel et de tous horizons, nous sommes des techniciens qui voulons nous faciliter la vie en régie, et partager nos outils avec tout le monde, le plus simplement du monde.":
+ "We come from the audiovisual world and from all walks of life: technicians who want to make life easier in the control room, and share our tools with everyone, as simply as possible.",
+"Le projet": "The project",
+"Un outil nous manque ? On le construit.": "Missing a tool? We build it.",
+"Son, vidéo, lumière, plateau, événementiel : sur le terrain, on passe notre temps à jongler avec des logiciels trop chers, trop compliqués ou pas pensés pour le direct. Alors nous avons commencé à créer les nôtres, ceux dont nous avions besoin le jour J.":
+ "Sound, video, lighting, stage, events: in the field, we spend our time juggling software that is too expensive, too complicated or not built for live use. So we started making our own, the ones we needed on show day.",
+"Puisqu'ils nous rendent service, autant qu'ils servent à tout le monde. Nos logiciels sont": "Since they help us, they might as well help everyone. Our software is",
+"gratuits": "free",
+", sans compte ni abonnement, et leur code est": ", with no account or subscription, and the code is",
+"ouvert": "open",
+": chacun peut les utiliser, les vérifier et les améliorer.": ": anyone can use it, check it and improve it.",
+"Gratuit pour tous": "Free for everyone",
+"Pas de licence, pas d'abonnement, pas de compte à créer. On télécharge, on installe, on travaille.": "No licence, no subscription, no account to create. Download, install, get to work.",
+"Open source": "Open source",
+"Le code de chaque logiciel est public sur GitHub. Il reste libre, et chacun peut proposer des améliorations.": "Every program's code is public on GitHub. It stays free, and anyone can suggest improvements.",
+"Pensé pour le direct": "Built for live use",
+"Des interfaces lisibles dans le noir d'une régie, et la sécurité avant tout : rien ne doit lâcher pendant le show.": "Interfaces you can read in a dark control room, and safety first: nothing should fail during the show.",
+"La communauté": "The community",
+"Plus vous serez nombreux, plus nos logiciels seront forts": "The more of you there are, the stronger our software gets",
+"Chaque utilisateur, chaque bug signalé et chaque idée rendent les outils plus solides pour tout le monde. Voici comment nous aider :": "Every user, every bug report and every idea makes the tools more solid for everyone. Here is how to help:",
+"Utilisez-les": "Use them",
+"Téléchargez Point Vidéo et BAL, et emmenez-les sur vos prestations.": "Download Point Vidéo and BAL, and take them to your gigs.",
+"Signalez un bug": "Report a bug",
+"Quelque chose ne marche pas comme prévu ? Dites-le-nous.": "Something not working as expected? Tell us.",
+"Proposez une idée": "Suggest an idea",
+"Une fonction qui vous manque en régie ? On l'écoute.": "A feature you miss in the control room? We're listening.",
+"Partagez": "Share",
+"Suivez @fav_french.av et parlez-en autour de vous.": "Follow @fav_french.av and spread the word.",
+"Contribuez au code": "Contribute code",
+"Développeur ? Les dépôts GitHub sont ouverts aux contributions.": "Developer? The GitHub repositories are open to contributions.",
+"Fabriqué avec": "Made with",
+"Nos logiciels sont imaginés et testés par French AV, et développés avec Claude, l'intelligence artificielle d'Anthropic. Nous apportons le terrain, les besoins et les retours ; Claude écrit le code avec nous.":
+ "Our software is imagined and tested by French AV, and developed with Claude, Anthropic's AI. We bring the field experience, the needs and the feedback; Claude writes the code with us.",
+"Bien sûr, c'est français.": "Of course, it's French.",
+"Oui oui, baguette ! 🥖": "Oui oui, baguette! 🥖",
+"Conçus en France, en français d'abord, et traduits en anglais pour partager au-delà des frontières.": "Designed in France, in French first, and translated into English to share beyond borders.",
 # --- manuels
 "Lire en ligne": "Read online",
 "Télécharger le PDF": "Download the PDF",
@@ -253,7 +296,7 @@ def tr_attr(m):
         return f'{name}="{esc(T[v2])}"'
     return m.group(0)
 
-PAGES = {"index.html": "index.html", "point-video.html": "point-video.html", "bal.html": "bal.html"}
+PAGES = {"index.html": "index.html", "point-video.html": "point-video.html", "bal.html": "bal.html", "a-propos.html": "a-propos.html"}
 for name in PAGES:
     h = (SITE / name).read_text(encoding="utf-8")
     # chemins des ressources
@@ -262,6 +305,8 @@ for name in PAGES:
     # texte et attributs
     h = re.sub(r">([^<>]+)<", tr_text, h)
     h = re.sub(r'\b(alt|aria-label|content|title)="([^"]*)"', tr_attr, h)
+    # ponctuation anglaise après un mot en gras
+    h = h.replace("</b> : ", "</b>: ")
     # liens vers les manuels anglais
     h = h.replace('href="manuel-point-video.html"', 'href="manual-point-video.html"').replace('href="manuel-bal.html"', 'href="manual-bal.html"')
     h = h.replace('Manuel-Point-Video-2.9.2.pdf', 'Point-Video-2.9.2-User-Guide.pdf').replace('Manuel-BAL-1.6.0.pdf', 'BAL-1.6.0-User-Guide.pdf')

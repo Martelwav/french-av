@@ -495,3 +495,28 @@ body.bal .hero::before{background:radial-gradient(760px 400px at 20% 8%,rgba(63,
 body.bal nav.top .links a.cta{background:linear-gradient(90deg,var(--neon-c),var(--neon-b) 50%,var(--neon-v));color:#0b0d16}
 .bal-rack.on{border-color:#8f86ff;background:rgba(106,140,255,.12)}
 .baldl .btn:not(.ghost):not(.off){background:linear-gradient(90deg,var(--neon-c),var(--neon-b) 50%,var(--neon-v));color:#0b0d16}
+
+/* ---------- À propos ---------- */
+.story{max-width:760px}
+.story h2{font-size:clamp(34px,4.4vw,52px);margin-top:10px}
+.story p{color:#d6dbe5;font-size:19px;margin-top:16px}
+.story b{color:var(--text)}
+.helps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:40px}
+.help{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),rgba(27,32,48,.5));text-decoration:none;cursor:pointer;transition:transform .2s,border-color .2s}
+.help:hover{transform:translateY(-3px);border-color:var(--accent)}
+.help b{font-family:"Barlow Condensed",sans-serif;font-size:24px;color:var(--accent)}
+.help span{color:var(--dim);font-size:15.5px}
+.made-with h2{font-size:clamp(38px,5vw,60px);margin-top:10px}
+.made-with .x{color:var(--mute);font-weight:600}
+.made-with .claude{color:#d97757}
+.made-with p{color:#d6dbe5;font-size:19px;max-width:64ch;margin-top:16px}
+.baguette-sec{padding:72px 0}
+.baguette{display:flex;align-items:center;gap:36px;padding:40px 44px;border-radius:24px;border:1px solid var(--line2);background:radial-gradient(500px 220px at 0% 50%,rgba(31,85,224,.18),transparent 70%),radial-gradient(500px 220px at 100% 50%,rgba(228,26,74,.16),transparent 70%),var(--panel)}
+.baguette .flag{display:flex;flex:none;width:120px;height:80px;border-radius:10px;overflow:hidden;box-shadow:0 16px 36px -16px rgba(0,0,0,.8);transform:rotate(-4deg)}
+.baguette .flag i{flex:1}
+.baguette .flag i:nth-child(1){background:#1f55e0}.baguette .flag i:nth-child(2){background:#f4f5f8}.baguette .flag i:nth-child(3){background:#e41a4a}
+.baguette h2{font-size:clamp(32px,4vw,48px)}
+.baguette .oui{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,40px);color:var(--fav-blue2);margin-top:4px}
+.baguette p:last-child{color:var(--dim);margin-top:10px}
+@media (max-width:1100px){.helps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.helps{grid-template-columns:minmax(0,1fr)}.baguette{flex-direction:column;align-items:flex-start;padding:28px 22px}}

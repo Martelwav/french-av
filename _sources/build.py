@@ -30,13 +30,14 @@ def head(title, desc, body_cls):
 def nav(active):
     def a(href, label, key):
         return f'<a href="{href}"{" class=\"on\"" if key == active else ""}>{label}</a>'
-    cta = {"home": "#telecharger", "pv": "#telecharger", "bal": "#telecharger"}[active]
+    cta = {"home": "#telecharger", "pv": "#telecharger", "bal": "#telecharger", "about": "index.html#telecharger"}[active]
     return f"""<nav class="top"><div class="wrap">
   <a class="brand" href="index.html" aria-label="FAV · French AV, accueil"><img src="assets/brand/fav-mark-240.png" alt="FAV" width="60" height="25"><span>French AV</span></a>
   <div class="links">
     {a("index.html", "Accueil", "home")}
     {a("point-video.html", "Point Vidéo", "pv")}
     {a("bal.html", "BAL", "bal")}
+    {a("a-propos.html", "À propos", "about")}
     <a class="ig" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener" aria-label="Instagram @fav_french.av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
     <a class="cta" href="{cta}">Télécharger</a>
   </div>
@@ -67,7 +68,7 @@ FOOT = """<footer><div class="wrap">
   <a class="flogo" href="index.html"><img src="assets/brand/fav-logo-640.png" alt="FAV · French AV" width="160" height="92"></a>
   <span class="made">made by French AV 🇫🇷 <span class="x">x</span> <span class="claude">Claude</span></span>
   <a class="igl" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>@fav_french.av</span></a>
-  <nav><a href="index.html">Accueil</a><a href="point-video.html">Point Vidéo</a><a href="bal.html">BAL</a><a href="#remarques">Remarques</a><a data-gh href="#">GitHub</a></nav>
+  <nav><a href="index.html">Accueil</a><a href="point-video.html">Point Vidéo</a><a href="bal.html">BAL</a><a href="a-propos.html">À propos</a><a href="#remarques">Remarques</a><a data-gh href="#">GitHub</a></nav>
 </div></footer>
 <script src="assets/site.js"></script>
 </body>
@@ -380,6 +381,64 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
 
 FAVICON_UNUSED = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="14" fill="#1b2030" stroke="#3d465d" stroke-width="2"/><text x="32" y="43" text-anchor="middle" font-family="Arial Narrow,Arial,sans-serif" font-weight="700" font-size="28" fill="#f5a623">FAV</text></svg>"""
 
+# ---------------------------------------------------------------- À propos
+about = head("À propos · FAV · French AV",
+             "FAV · French AV : des techniciens de l'audiovisuel qui créent des logiciels de régie gratuits et open source, et les partagent avec tout le monde.", "home about") + nav("about") + f"""
+<header class="hero"><div class="wrap">
+  <img class="hero-logo rv" src="assets/brand/fav-logo-640.png" alt="FAV · French AV" width="320" height="184">
+  <div class="caption rv">À propos</div>
+  <h1 class="rv">Des techniciens,<br><span class="accent">pour les techniciens.</span></h1>
+  <p class="lead rv">Issus du monde de l'audiovisuel et de tous horizons, nous sommes des techniciens qui voulons nous faciliter la vie en régie, et partager nos outils avec tout le monde, le plus simplement du monde.</p>
+</div></header>
+
+<section class="alt"><div class="wrap">
+  <div class="story rv">
+    <div class="caption accent">Le projet</div>
+    <h2>Un outil nous manque ? On le construit.</h2>
+    <p>Son, vidéo, lumière, plateau, événementiel : sur le terrain, on passe notre temps à jongler avec des logiciels trop chers, trop compliqués ou pas pensés pour le direct. Alors nous avons commencé à créer les nôtres, ceux dont nous avions besoin le jour J.</p>
+    <p>Puisqu'ils nous rendent service, autant qu'ils servent à tout le monde. Nos logiciels sont <b>gratuits</b>, sans compte ni abonnement, et leur code est <b>ouvert</b> : chacun peut les utiliser, les vérifier et les améliorer.</p>
+  </div>
+  <div class="grid">
+    {feat("globe", "Gratuit pour tous", "Pas de licence, pas d'abonnement, pas de compte à créer. On télécharge, on installe, on travaille.")}
+    {feat("plug", "Open source", "Le code de chaque logiciel est public sur GitHub. Il reste libre, et chacun peut proposer des améliorations.")}
+    {feat("shield", "Pensé pour le direct", "Des interfaces lisibles dans le noir d'une régie, et la sécurité avant tout : rien ne doit lâcher pendant le show.")}
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head rv"><div class="caption">La communauté</div><h2>Plus vous serez nombreux, plus nos logiciels seront forts</h2>
+    <p>Chaque utilisateur, chaque bug signalé et chaque idée rendent les outils plus solides pour tout le monde. Voici comment nous aider :</p></div>
+  <div class="helps">
+    <a class="help rv" href="index.html#telecharger"><b>Utilisez-les</b><span>Téléchargez Point Vidéo et BAL, et emmenez-les sur vos prestations.</span></a>
+    <a class="help rv" data-issue="bug"><b>Signalez un bug</b><span>Quelque chose ne marche pas comme prévu ? Dites-le-nous.</span></a>
+    <a class="help rv" data-issue="suggestion"><b>Proposez une idée</b><span>Une fonction qui vous manque en régie ? On l'écoute.</span></a>
+    <a class="help rv" href="https://www.instagram.com/fav_french.av/" target="_blank" rel="noopener"><b>Partagez</b><span>Suivez @fav_french.av et parlez-en autour de vous.</span></a>
+    <a class="help rv" data-gh href="#"><b>Contribuez au code</b><span>Développeur ? Les dépôts GitHub sont ouverts aux contributions.</span></a>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="made-with rv">
+    <div>
+      <div class="caption accent">Fabriqué avec</div>
+      <h2>French AV <span class="x">x</span> <span class="claude">Claude</span></h2>
+      <p>Nos logiciels sont imaginés et testés par French AV, et développés avec Claude, l'intelligence artificielle d'Anthropic. Nous apportons le terrain, les besoins et les retours ; Claude écrit le code avec nous.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="baguette-sec"><div class="wrap">
+  <div class="baguette rv">
+    <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div>
+      <h2>Bien sûr, c'est français.</h2>
+      <p class="oui">Oui oui, baguette ! 🥖</p>
+      <p>Conçus en France, en français d'abord, et traduits en anglais pour partager au-delà des frontières.</p>
+    </div>
+  </div>
+</div></section>
+""" + remarks() + FOOT
+(OUT / "a-propos.html").write_text(about, encoding="utf-8")
 (OUT / "index.html").write_text(index, encoding="utf-8")
 (OUT / "point-video.html").write_text(pv, encoding="utf-8")
 (OUT / "bal.html").write_text(bal, encoding="utf-8")
