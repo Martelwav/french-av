@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manuel de BAL · La Boîte A Live 1.6.0 · French AV</title>
+<title>Manuel de BAL · La Boîte A Live 1.7.0 · French AV</title>
 
-<meta name="description" content="Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.">
+<meta name="description" content="Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, télécommande sur téléphone, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.">
 <meta property="og:title" content="Manuel de BAL · La Boîte A Live">
-<meta property="og:description" content="Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.">
+<meta property="og:description" content="Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, télécommande sur téléphone, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.">
 <meta name="theme-color" content="#0e1118">
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/brand/favicon-64.png" sizes="64x64" type="image/png">
@@ -34,15 +34,15 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><div><div class="caption">Version 1.6.0 · Mis à jour le 16 décembre 2026</div><h1>Manuel de BAL · La Boîte A Live</h1></div></div>
-  <p class="lead">Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.</p>
+  <div class="mtitle"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><div><div class="caption">Version 1.7.0 · Mis à jour le 16 décembre 2026</div><h1>Manuel de BAL · La Boîte A Live</h1></div></div>
+  <p class="lead">Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, télécommande sur téléphone, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.</p>
   <div class="btns">
-    <a class="btn" href="assets/manuels/Manuel-BAL-1.6.0.pdf" download>Télécharger le PDF</a>
+    <a class="btn" href="assets/manuels/Manuel-BAL-1.7.0.pdf" download>Télécharger le PDF</a>
     <a class="btn ghost" href="bal.html#telecharger">Télécharger BAL</a>
   </div>
 </div></header>
 <div class="wrap mbody">
-  <aside class="mtoc"><nav><div class="caption">Sommaire</div><ol><li><a href="#demarrer">Avant de commencer</a></li><li><a href="#prise-en-main">Prise en main</a></li><li><a href="#racks">Racks et plugins</a></li><li><a href="#banque">La banque de plugins BAL</a></li><li><a href="#live">Mode LIVE</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#midi-osc">Pilotage MIDI et OSC</a></li><li><a href="#timecode">Timecode, automations et cues</a></li><li><a href="#lecteur">Lecteur audio : cue list et pads</a></li><li><a href="#multipiste">Multipiste : balance virtuelle</a></li><li><a href="#cartes">Plusieurs cartes son</a></li><li><a href="#perf">Performances et surveillance</a></li><li><a href="#affichage">Affichage et raccourcis</a></li><li><a href="#limites">Limites connues</a></li></ol></nav></aside>
+  <aside class="mtoc"><nav><div class="caption">Sommaire</div><ol><li><a href="#demarrer">Avant de commencer</a></li><li><a href="#prise-en-main">Prise en main</a></li><li><a href="#racks">Racks et plugins</a></li><li><a href="#banque">La banque de plugins BAL</a></li><li><a href="#live">Mode LIVE</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#midi-osc">Pilotage MIDI et OSC</a></li><li><a href="#timecode">Timecode, automations et cues</a></li><li><a href="#lecteur">Lecteur audio : cue list et pads</a></li><li><a href="#telecommande">Télécommande sur téléphone ou tablette</a></li><li><a href="#multipiste">Multipiste : balance virtuelle</a></li><li><a href="#cartes">Plusieurs cartes son</a></li><li><a href="#perf">Performances et surveillance</a></li><li><a href="#affichage">Affichage et raccourcis</a></li><li><a href="#limites">Limites connues</a></li></ol></nav></aside>
   <article class="manual-text">
 <h2 id="demarrer">Avant de commencer</h2>
 <h3>Ce qu'il faut</h3>
@@ -53,7 +53,7 @@
 </ul>
 <h3>Installer sous Windows</h3>
 <ol>
-<li>Lancez <strong>Installer BAL 1.6.0.exe</strong>. Aucun droit administrateur n'est nécessaire, et ASIO est inclus.</li>
+<li>Lancez <strong>Installer BAL 1.7.0.exe</strong>. Aucun droit administrateur n'est nécessaire, et ASIO est inclus.</li>
 <li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong> (le logiciel n'est pas signé numériquement).</li>
 </ol>
 <h3>Installer sur Mac</h3>
@@ -65,7 +65,17 @@
 <h3>Langue</h3>
 <p>BAL est en <strong>français</strong> ou en <strong>anglais</strong> : bouton <strong>EN · English</strong> en bas à droite, ou Réglages › Affichage › Langue. Le changement est immédiat, sans redémarrer ni couper le son.</p>
 <h3>Session de démonstration</h3>
-<p>Une session d'exemple (racks, snapshots, cue list, pads et sons) est fournie : sous Windows dans <code>Documents\BAL\Exemples\Demo_Concert.bal</code>, sur Mac dans l'archive. La dernière session est rouverte au démarrage, et une copie de secours est écrite chaque minute.</p>
+<p>Une session d'exemple (racks, snapshots, cue list, pads et sons) est fournie : sous Windows dans <code>Documents\BAL\Exemples\Demo_Concert.bal</code>, sur Mac dans l'archive.</p>
+<h3>Sauvegarde et reprise automatique</h3>
+<p>BAL redémarre <strong>exactement là où il en était</strong> : racks, réglages des plugins, mutes, snapshot en cours, cue en attente, onglet et rack affichés. C'est vrai même après un plantage ou une coupure de courant, modifications non enregistrées comprises.</p>
+<ul>
+<li>La sauvegarde automatique se fait 3 s après chaque changement et toutes les 30 s. Elle n'écrase jamais votre fichier <code>.bal</code> : seule la commande <strong>Enregistrer</strong> le fait.</li>
+<li>Rien ne se relance tout seul au redémarrage : le lecteur, l'horloge et le multipiste restent à l'arrêt.</li>
+<li>Si vous quittez en choisissant « Ne pas enregistrer », BAL rouvre la dernière version enregistrée.</li>
+<li><strong>Menu › Revenir à la version enregistrée</strong> annule les modifications en cours ; <strong>Menu › Récupérer la sauvegarde automatique…</strong> rouvre la dernière sauvegarde automatique ou la précédente.</li>
+</ul>
+<h3>Préparer sans carte son</h3>
+<p>On peut préparer une session chez soi, sans la carte son du concert. BAL passe en <strong>mode préparation (sans carte son)</strong> : tout reste modifiable et le routage prévu est conservé. À l'arrivée sur place, si des entrées ou des sorties manquent sur la carte branchée, un bandeau les liste avec les racks qui les utilisent.</p>
 <blockquote>
 <p><strong>Avant tout usage en spectacle :</strong> BAL est jeune. Faites une répétition technique complète avec votre matériel.</p>
 </blockquote>
@@ -186,6 +196,7 @@
 <ul>
 <li><strong>Stocker</strong> (Ctrl/Cmd+T), <strong>Mettre à jour</strong>, <strong>Rappeler</strong>, <strong>Renommer</strong>, réordonner.</li>
 <li>Rappel avec ou sans l'<strong>état complet des plugins</strong> (case à cocher).</li>
+<li>Chaque snapshot peut porter une <strong>note</strong> (« Passer en voix lead 2 »), affichée en gros au rappel.</li>
 <li>Navigation <strong>PRÉC. / SUIV.</strong> (← / →, Page↑ / Page↓). Clic droit sur ces boutons pour les assigner à un pédalier MIDI.</li>
 <li>Un <strong>Program Change</strong> MIDI n rappelle le snapshot n ; aussi par OSC et par cues timecode.</li>
 </ul>
@@ -229,6 +240,7 @@
 <li><strong>GO</strong> (barre d'espace) lance le cue en attente, puis passe au suivant. <strong>STOP TOUT</strong> (Échap) arrête tout avec un fondu d'1 s.</li>
 <li>Chaque cue a sa <strong>sortie</strong> (paire stéréo ou sortie mono, sur le moteur de votre choix), son volume, ses fondus d'entrée et de sortie, sa boucle et son enchaînement : <strong>auto-continue</strong> (part avec le suivant) ou <strong>auto-follow</strong> (le suivant part à la fin).</li>
 <li>Un cue peut aussi rappeler un snapshot au GO, et a sa couleur.</li>
+<li>Chaque cue peut porter une <strong>note</strong> (« Attendre le top régie »), affichée en gros quand il est en attente et au GO. La ligne « Ensuite » rappelle le cue suivant.</li>
 <li>Départ instantané : le début de chaque son est gardé en mémoire.</li>
 </ul>
 <h3>Inspecteur</h3>
@@ -241,6 +253,25 @@
 <h3>16 pads</h3>
 <p>Clic pour jouer ; clic droit › <strong>Réglages du pad</strong>. Trois modes : <strong>bascule</strong> (appui = lecture / stop), <strong>one-shot</strong> ou <strong>relance</strong>. Chaque pad a son learn MIDI / OSC, pratique avec les pads d'un contrôleur.</p>
 <p><strong>Fenêtre séparée</strong> ouvre le lecteur dans sa propre fenêtre (sur un 2e écran) ; fermez-la pour le rattacher.</p>
+<h3>Cue list en tableur</h3>
+<p>Le bouton <strong>CSV</strong> du lecteur exporte et importe la cue list au format tableur (Excel, LibreOffice, Google Sheets) :</p>
+<ul>
+<li><strong>Exporter la cue list (CSV)</strong> ;</li>
+<li><strong>Importer : remplacer la cue list</strong>, ou <strong>Importer : ajouter à la fin</strong> ;</li>
+<li><strong>Créer un modèle vide à remplir</strong>, pour préparer la cue list dans un tableur et l'importer ensuite.</li>
+</ul>
+<p>Le fichier doit avoir au moins une colonne Nom ou Fichier.</p>
+<h2 id="telecommande">Télécommande sur téléphone ou tablette</h2>
+<p>Un téléphone ou une tablette sur le même Wi-Fi pilote BAL depuis son navigateur, sans application à installer.</p>
+<ol>
+<li><strong>Menu › Télécommande (téléphone / tablette)…</strong>, puis <strong>Activer la télécommande (téléphone / tablette)</strong>.</li>
+<li>Sur le téléphone, ouvrez l'adresse affichée (par défaut sur le port 8080), ou scannez le <strong>QR code</strong> avec l'appareil photo.</li>
+<li>Astuce : « Ajouter à l'écran d'accueil » en fait une vraie appli plein écran.</li>
+</ol>
+<p>Quatre pages : <strong>Lecteur</strong> (GO, STOP, cue list), <strong>Pads</strong>, <strong>Snapshots</strong> et <strong>Racks</strong> (MUTE). Les notes des cues et des snapshots s'affichent en gros. La fenêtre de BAL indique les appareils connectés.</p>
+<blockquote>
+<p><strong>Sécurité :</strong> la télécommande n'est accessible que sur le réseau local. Sur un réseau partagé (public, festival), mettez un <strong>code PIN</strong>. Rouvrir le son d'un rack depuis la télécommande demande une confirmation.</p>
+</blockquote>
 <h2 id="multipiste">Multipiste : balance virtuelle</h2>
 <figure><img src="assets/manuels/bal-multipiste.jpg" alt="L'onglet Multipiste (BAL 1.5)" loading="lazy"><figcaption>L'onglet Multipiste (BAL 1.5)</figcaption></figure>
 <p>Onglet <strong>Multipiste</strong> (Ctrl/Cmd+3) : enregistrez le groupe pendant la balance ou le concert, puis renvoyez les pistes vers la console pour faire la balance sans les musiciens.</p>

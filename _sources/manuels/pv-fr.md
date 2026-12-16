@@ -1,7 +1,7 @@
 ---
 title: Manuel de Point Vidéo
 product: Point Vidéo
-version: 2.9.2
+version: 2.9.3
 lead: Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.
 ---
 
@@ -9,13 +9,13 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Ce qu'il faut
 
-- **Windows 10 ou 11** (64 bits), ou un **Mac** Apple Silicon (M1 à M4) ou Intel.
+- **Windows 10 ou 11** (64 bits), ou un **Mac** Apple Silicon (M1 à M4) ou Intel, sous macOS 12 ou plus récent.
 - Un écran de régie, et un ou plusieurs écrans de sortie (vidéoprojecteur, écran LED, téléviseur…).
 - Pour la sortie réseau NDI : **NDI Tools** (gratuit, ndi.video).
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 2.9.2.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 2.9.3.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 
@@ -243,7 +243,7 @@ La vidéo à l'antenne est toujours prioritaire sur la fenêtre de régie, l'ape
 | Miroir sur N sorties | chaque sortie décode : charge × N |
 
 - Pendant qu'une vidéo joue, le cue suivant n'est pas préchargé (ouvrir un décodeur pourrait faire saccader l'image à l'antenne) : il se précharge dès que la sortie est libre. Sinon, il démarre environ 0,2 s après le GO. Une option dans Paramètres › Avancé permet de précharger quand même.
-- L'aperçu montre une image fixe avec une barre pour se déplacer ; **Lire l'aperçu** charge la vraie vidéo à la demande.
+- L'aperçu montre une image fixe avec une barre pour se déplacer ; **Lire l'aperçu** charge la vraie vidéo à la demande. L'aperçu est toujours muet : seul le cue à l'antenne s'entend.
 
 ### Avant un premier show
 

@@ -1,8 +1,8 @@
 ---
 title: BAL · La Boîte A Live user guide
 product: BAL
-version: 1.6.0
-lead: Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.
+version: 1.7.0
+lead: Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, phone remote, sound player, multitrack recording. This guide covers installation, getting started and every feature.
 ---
 
 ## Getting started {#demarrer}
@@ -17,7 +17,7 @@ lead: Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / ti
 
 ### Installing on Windows
 
-1. Run **Installer BAL 1.6.0.exe**. No administrator rights are needed, and ASIO is included.
+1. Run **Installer BAL 1.7.0.exe**. No administrator rights are needed, and ASIO is included.
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway** (the software is not digitally signed).
 
 ### Installing on Mac
@@ -28,7 +28,20 @@ lead: Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / ti
 
 ### Demo session
 
-An example session (racks, snapshots, cue list, pads and sounds) is included: on Windows in `Documents\BAL\Exemples\Demo_Concert.bal`, on Mac in the archive. The last session reopens at launch, and a backup copy is written every minute.
+An example session (racks, snapshots, cue list, pads and sounds) is included: on Windows in `Documents\BAL\Exemples\Demo_Concert.bal`, on Mac in the archive.
+
+### Auto-save and automatic resume
+
+BAL restarts **exactly where it was**: racks, plugin settings, mutes, current snapshot, standby cue, displayed tab and rack. This holds even after a crash or a power cut, unsaved changes included.
+
+- Auto-save runs 3 s after every change and every 30 s. It never overwrites your `.bal` file: only the **Save** command does.
+- Nothing restarts by itself: the player, the clock and the multitrack stay stopped.
+- If you quit choosing “Don't save”, BAL reopens the last saved version.
+- **Menu › Revert to saved version** discards the current changes; **Menu › Recover autosave…** reopens the latest auto-save or the one before.
+
+### Preparing without an audio interface
+
+You can prepare a session at home, without the show's audio interface. BAL switches to **preparation mode (no sound card)**: everything stays editable and the planned routing is kept. On site, if inputs or outputs are missing on the connected interface, a banner lists them with the racks that use them.
 
 > **Before any live use:** BAL is young. Run a full technical rehearsal with your own equipment.
 
@@ -131,6 +144,7 @@ A snapshot stores the state of the racks and plugins.
 
 - **Store** (Ctrl/Cmd+T), **Update**, **Recall**, **Rename**, reorder.
 - Recall with or without the **full plugin state** (checkbox).
+- Each snapshot can carry a **note** (“Switch to lead vocal 2”), shown large on recall.
 - **PREV / NEXT** navigation (← / →, Page↑ / Page↓). Right-click these buttons to assign them to a MIDI footswitch.
 - A MIDI **Program Change** n recalls snapshot n; also via OSC and timecode cues.
 
@@ -193,6 +207,7 @@ The operator always keeps control of a setting they touch. Selection tool (or Sh
 - **GO** (space bar) plays the standby cue, then moves to the next one. **STOP ALL** (Esc) stops everything with a 1 s fade.
 - Each cue has its **output** (stereo pair or mono output, on the engine of your choice), volume, fade in and out, loop and follow action: **auto-continue** (starts with the next one) or **auto-follow** (the next one starts at the end).
 - A cue can also recall a snapshot on GO, and has its own colour.
+- Each cue can carry a **note** (“Wait for the stage manager's cue”), shown large when it is in standby and on GO. The “Next” line shows the following cue.
 - Instant start: the beginning of every sound is kept in memory.
 
 ### Inspector
@@ -208,6 +223,28 @@ A click on a cue opens it in the inspector; double-click or Enter puts it in sta
 Click to play; right-click › **Pad settings**. Three modes: **toggle** (press = play / stop), **one-shot** or **retrigger**. Each pad has its own MIDI / OSC learn, handy with a controller's pads.
 
 **Separate window** opens the player in its own window (on a second screen); close it to dock it again.
+
+### Cue list as a spreadsheet
+
+The player's **CSV** button exports and imports the cue list as a spreadsheet (Excel, LibreOffice, Google Sheets):
+
+- **Export the cue list (CSV)**;
+- **Import: replace the cue list**, or **Import: append at the end**;
+- **Create an empty template to fill in**, to prepare the cue list in a spreadsheet and import it afterwards.
+
+The file needs at least a Name or File column.
+
+## Phone or tablet remote {#telecommande}
+
+A phone or tablet on the same Wi-Fi controls BAL from its browser, with no app to install.
+
+1. **Menu › Remote (phone / tablet)…**, then **Enable the remote (phone / tablet)**.
+2. On the phone, open the address shown (port 8080 by default), or scan the **QR code** with the camera.
+3. Tip: “Add to Home Screen” turns it into a real full-screen app.
+
+Four pages: **Player** (GO, STOP, cue list), **Pads**, **Snapshots** and **Racks** (MUTE). Cue and snapshot notes are shown large. BAL's window shows the connected devices.
+
+> **Security:** the remote is only reachable on the local network. On a shared network (public, festival), set a **PIN code**. Unmuting a rack from the remote asks for confirmation.
 
 ## Multitrack: virtual sound check {#multipiste}
 

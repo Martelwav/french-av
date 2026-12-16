@@ -8,10 +8,10 @@ SRC = Path("/home/claude/build/manuels")
 
 MANUALS = [
     # (source, langue, page de sortie, page produit, pdf, page de l'autre langue)
-    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-2.9.2.pdf",      "en/manual-point-video.html"),
-    ("bal-fr.md", "fr", "manuel-bal.html",            "bal.html",         "Manuel-BAL-1.6.0.pdf",              "en/manual-bal.html"),
-    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-2.9.2-User-Guide.pdf",  "manuel-point-video.html"),
-    ("bal-en.md", "en", "en/manual-bal.html",         "bal.html",         "BAL-1.6.0-User-Guide.pdf",          "manuel-bal.html"),
+    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-2.9.3.pdf",      "en/manual-point-video.html"),
+    ("bal-fr.md", "fr", "manuel-bal.html",            "bal.html",         "Manuel-BAL-1.7.0.pdf",              "en/manual-bal.html"),
+    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-2.9.3-User-Guide.pdf",  "manuel-point-video.html"),
+    ("bal-en.md", "en", "en/manual-bal.html",         "bal.html",         "BAL-1.7.0-User-Guide.pdf",          "manuel-bal.html"),
 ]
 
 L = {

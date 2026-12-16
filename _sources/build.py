@@ -267,12 +267,12 @@ index = head("FAV · French AV · Point Vidéo & BAL, logiciels de régie gratui
   <div class="dl rv" style="margin-top:36px;--accent:var(--amber)">
     <div class="top"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><h2>Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
     <div class="btns" data-downloads="pv"></div>
-    {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.2.pdf", "Point Vidéo")}
+    {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.3.pdf", "Point Vidéo")}
   </div>
   <div class="dl rv baldl" style="margin-top:20px;--accent:#8f86ff">
     <div class="top"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><h2>BAL · La Boîte A Live</h2><span class="ver" data-ver="bal"></span></div>
     <div class="btns" data-downloads="bal"></div>
-    {mlinks("manuel-bal.html", "Manuel-BAL-1.6.0.pdf", "BAL")}
+    {mlinks("manuel-bal.html", "Manuel-BAL-1.7.0.pdf", "BAL")}
   </div>
 </div></section>
 """ + remarks() + FOOT
@@ -325,7 +325,7 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
   <div class="dl rv">
     <div class="top"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><h2>Télécharger Point Vidéo</h2><span class="ver" data-ver="pv"></span></div>
     <div class="btns" data-downloads="pv"></div>
-    {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.2.pdf", "Point Vidéo")}
+    {mlinks("manuel-point-video.html", "Manuel-Point-Video-2.9.3.pdf", "Point Vidéo")}
     <p class="note">Gratuit et open source (licence GPLv3). Installation sans droits administrateur. Le zip Windows contient aussi le mode d'emploi (FR/EN) et les icônes Stream Deck. La sortie NDI utilise NDI Tools, à installer séparément.</p>
     {FIRST_RUN_PV}
   </div>
@@ -372,7 +372,7 @@ bal = head("BAL · La Boîte A Live · hôte de plugins pour le live · French A
   <div class="dl rv">
     <div class="top"><img class="appicon m" src="assets/brand/bal-icon-128.png" alt="BAL"><h2>Télécharger BAL</h2><span class="ver" data-ver="bal"></span></div>
     <div class="btns" data-downloads="bal"></div>
-    {mlinks("manuel-bal.html", "Manuel-BAL-1.6.0.pdf", "BAL")}
+    {mlinks("manuel-bal.html", "Manuel-BAL-1.7.0.pdf", "BAL")}
     <p class="note">Gratuit et open source (licence AGPLv3). Installation sans droits administrateur. Une session de démo est fournie. Pas de VST2. Interface en français ou en anglais.</p>
     {FIRST_RUN_BAL}
   </div>

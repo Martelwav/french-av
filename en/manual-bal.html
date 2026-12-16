@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BAL · La Boîte A Live user guide 1.6.0 · French AV</title>
+<title>BAL · La Boîte A Live user guide 1.7.0 · French AV</title>
 
-<meta name="description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
+<meta name="description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, phone remote, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
 <meta property="og:title" content="BAL · La Boîte A Live user guide">
-<meta property="og:description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
+<meta property="og:description" content="Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, phone remote, sound player, multitrack recording. This guide covers installation, getting started and every feature.">
 <meta name="theme-color" content="#0e1118">
 <link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../assets/brand/favicon-64.png" sizes="64x64" type="image/png">
@@ -34,15 +34,15 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="../assets/brand/bal-icon-128.png" alt="BAL"><div><div class="caption">Version 1.6.0 · Updated 16 December 2026</div><h1>BAL · La Boîte A Live user guide</h1></div></div>
-  <p class="lead">Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, sound player, multitrack recording. This guide covers installation, getting started and every feature.</p>
+  <div class="mtitle"><img class="appicon m" src="../assets/brand/bal-icon-128.png" alt="BAL"><div><div class="caption">Version 1.7.0 · Updated 16 December 2026</div><h1>BAL · La Boîte A Live user guide</h1></div></div>
+  <p class="lead">Audio plugin host for live shows: effect racks, snapshots, MIDI / OSC / timecode control, phone remote, sound player, multitrack recording. This guide covers installation, getting started and every feature.</p>
   <div class="btns">
-    <a class="btn" href="../assets/manuels/BAL-1.6.0-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn" href="../assets/manuels/BAL-1.7.0-User-Guide.pdf" download>Download the PDF</a>
     <a class="btn ghost" href="bal.html#telecharger">Download BAL</a>
   </div>
 </div></header>
 <div class="wrap mbody">
-  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#prise-en-main">First steps</a></li><li><a href="#racks">Racks and plugins</a></li><li><a href="#banque">The BAL plugin bank</a></li><li><a href="#live">LIVE mode</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#midi-osc">MIDI and OSC control</a></li><li><a href="#timecode">Timecode, automation and cues</a></li><li><a href="#lecteur">Audio player: cue list and pads</a></li><li><a href="#multipiste">Multitrack: virtual sound check</a></li><li><a href="#cartes">Several audio interfaces</a></li><li><a href="#perf">Performance and monitoring</a></li><li><a href="#affichage">Display and shortcuts</a></li><li><a href="#limites">Known limitations</a></li></ol></nav></aside>
+  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#prise-en-main">First steps</a></li><li><a href="#racks">Racks and plugins</a></li><li><a href="#banque">The BAL plugin bank</a></li><li><a href="#live">LIVE mode</a></li><li><a href="#snapshots">Snapshots</a></li><li><a href="#midi-osc">MIDI and OSC control</a></li><li><a href="#timecode">Timecode, automation and cues</a></li><li><a href="#lecteur">Audio player: cue list and pads</a></li><li><a href="#telecommande">Phone or tablet remote</a></li><li><a href="#multipiste">Multitrack: virtual sound check</a></li><li><a href="#cartes">Several audio interfaces</a></li><li><a href="#perf">Performance and monitoring</a></li><li><a href="#affichage">Display and shortcuts</a></li><li><a href="#limites">Known limitations</a></li></ol></nav></aside>
   <article class="manual-text">
 <h2 id="demarrer">Getting started</h2>
 <blockquote>
@@ -56,7 +56,7 @@
 </ul>
 <h3>Installing on Windows</h3>
 <ol>
-<li>Run <strong>Installer BAL 1.6.0.exe</strong>. No administrator rights are needed, and ASIO is included.</li>
+<li>Run <strong>Installer BAL 1.7.0.exe</strong>. No administrator rights are needed, and ASIO is included.</li>
 <li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong> (the software is not digitally signed).</li>
 </ol>
 <h3>Installing on Mac</h3>
@@ -66,7 +66,17 @@
 <li>Allow <strong>microphone access</strong>: macOS asks for it for all audio inputs.</li>
 </ol>
 <h3>Demo session</h3>
-<p>An example session (racks, snapshots, cue list, pads and sounds) is included: on Windows in <code>Documents\BAL\Exemples\Demo_Concert.bal</code>, on Mac in the archive. The last session reopens at launch, and a backup copy is written every minute.</p>
+<p>An example session (racks, snapshots, cue list, pads and sounds) is included: on Windows in <code>Documents\BAL\Exemples\Demo_Concert.bal</code>, on Mac in the archive.</p>
+<h3>Auto-save and automatic resume</h3>
+<p>BAL restarts <strong>exactly where it was</strong>: racks, plugin settings, mutes, current snapshot, standby cue, displayed tab and rack. This holds even after a crash or a power cut, unsaved changes included.</p>
+<ul>
+<li>Auto-save runs 3 s after every change and every 30 s. It never overwrites your <code>.bal</code> file: only the <strong>Save</strong> command does.</li>
+<li>Nothing restarts by itself: the player, the clock and the multitrack stay stopped.</li>
+<li>If you quit choosing “Don't save”, BAL reopens the last saved version.</li>
+<li><strong>Menu › Revert to saved version</strong> discards the current changes; <strong>Menu › Recover autosave…</strong> reopens the latest auto-save or the one before.</li>
+</ul>
+<h3>Preparing without an audio interface</h3>
+<p>You can prepare a session at home, without the show's audio interface. BAL switches to <strong>preparation mode (no sound card)</strong>: everything stays editable and the planned routing is kept. On site, if inputs or outputs are missing on the connected interface, a banner lists them with the racks that use them.</p>
 <blockquote>
 <p><strong>Before any live use:</strong> BAL is young. Run a full technical rehearsal with your own equipment.</p>
 </blockquote>
@@ -187,6 +197,7 @@
 <ul>
 <li><strong>Store</strong> (Ctrl/Cmd+T), <strong>Update</strong>, <strong>Recall</strong>, <strong>Rename</strong>, reorder.</li>
 <li>Recall with or without the <strong>full plugin state</strong> (checkbox).</li>
+<li>Each snapshot can carry a <strong>note</strong> (“Switch to lead vocal 2”), shown large on recall.</li>
 <li><strong>PREV / NEXT</strong> navigation (← / →, Page↑ / Page↓). Right-click these buttons to assign them to a MIDI footswitch.</li>
 <li>A MIDI <strong>Program Change</strong> n recalls snapshot n; also via OSC and timecode cues.</li>
 </ul>
@@ -230,6 +241,7 @@
 <li><strong>GO</strong> (space bar) plays the standby cue, then moves to the next one. <strong>STOP ALL</strong> (Esc) stops everything with a 1 s fade.</li>
 <li>Each cue has its <strong>output</strong> (stereo pair or mono output, on the engine of your choice), volume, fade in and out, loop and follow action: <strong>auto-continue</strong> (starts with the next one) or <strong>auto-follow</strong> (the next one starts at the end).</li>
 <li>A cue can also recall a snapshot on GO, and has its own colour.</li>
+<li>Each cue can carry a <strong>note</strong> (“Wait for the stage manager's cue”), shown large when it is in standby and on GO. The “Next” line shows the following cue.</li>
 <li>Instant start: the beginning of every sound is kept in memory.</li>
 </ul>
 <h3>Inspector</h3>
@@ -242,6 +254,25 @@
 <h3>16 pads</h3>
 <p>Click to play; right-click › <strong>Pad settings</strong>. Three modes: <strong>toggle</strong> (press = play / stop), <strong>one-shot</strong> or <strong>retrigger</strong>. Each pad has its own MIDI / OSC learn, handy with a controller's pads.</p>
 <p><strong>Separate window</strong> opens the player in its own window (on a second screen); close it to dock it again.</p>
+<h3>Cue list as a spreadsheet</h3>
+<p>The player's <strong>CSV</strong> button exports and imports the cue list as a spreadsheet (Excel, LibreOffice, Google Sheets):</p>
+<ul>
+<li><strong>Export the cue list (CSV)</strong>;</li>
+<li><strong>Import: replace the cue list</strong>, or <strong>Import: append at the end</strong>;</li>
+<li><strong>Create an empty template to fill in</strong>, to prepare the cue list in a spreadsheet and import it afterwards.</li>
+</ul>
+<p>The file needs at least a Name or File column.</p>
+<h2 id="telecommande">Phone or tablet remote</h2>
+<p>A phone or tablet on the same Wi-Fi controls BAL from its browser, with no app to install.</p>
+<ol>
+<li><strong>Menu › Remote (phone / tablet)…</strong>, then <strong>Enable the remote (phone / tablet)</strong>.</li>
+<li>On the phone, open the address shown (port 8080 by default), or scan the <strong>QR code</strong> with the camera.</li>
+<li>Tip: “Add to Home Screen” turns it into a real full-screen app.</li>
+</ol>
+<p>Four pages: <strong>Player</strong> (GO, STOP, cue list), <strong>Pads</strong>, <strong>Snapshots</strong> and <strong>Racks</strong> (MUTE). Cue and snapshot notes are shown large. BAL's window shows the connected devices.</p>
+<blockquote>
+<p><strong>Security:</strong> the remote is only reachable on the local network. On a shared network (public, festival), set a <strong>PIN code</strong>. Unmuting a rack from the remote asks for confirmation.</p>
+</blockquote>
 <h2 id="multipiste">Multitrack: virtual sound check</h2>
 <figure><img src="../assets/manuels/bal-multipiste.jpg" alt="The Multitrack tab (BAL 1.5, French interface)" loading="lazy"><figcaption>The Multitrack tab (BAL 1.5, French interface)</figcaption></figure>
 <p><strong>Multitrack</strong> tab (Ctrl/Cmd+3): record the band during sound check or the show, then send the tracks back to the console to do the sound check without the musicians.</p>

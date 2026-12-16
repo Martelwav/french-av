@@ -1,8 +1,8 @@
 ---
 title: Manuel de BAL · La Boîte A Live
 product: BAL
-version: 1.6.0
-lead: Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.
+version: 1.7.0
+lead: Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshots, pilotage MIDI / OSC / timecode, télécommande sur téléphone, lecteur de sons, enregistrement multipiste. Ce manuel couvre l'installation, la prise en main et toutes les fonctions.
 ---
 
 ## Avant de commencer {#demarrer}
@@ -15,7 +15,7 @@ lead: Hôte de plugins audio pour le spectacle vivant : racks d'effets, snapshot
 
 ### Installer sous Windows
 
-1. Lancez **Installer BAL 1.6.0.exe**. Aucun droit administrateur n'est nécessaire, et ASIO est inclus.
+1. Lancez **Installer BAL 1.7.0.exe**. Aucun droit administrateur n'est nécessaire, et ASIO est inclus.
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même** (le logiciel n'est pas signé numériquement).
 
 ### Installer sur Mac
@@ -30,7 +30,20 @@ BAL est en **français** ou en **anglais** : bouton **EN · English** en bas à 
 
 ### Session de démonstration
 
-Une session d'exemple (racks, snapshots, cue list, pads et sons) est fournie : sous Windows dans `Documents\BAL\Exemples\Demo_Concert.bal`, sur Mac dans l'archive. La dernière session est rouverte au démarrage, et une copie de secours est écrite chaque minute.
+Une session d'exemple (racks, snapshots, cue list, pads et sons) est fournie : sous Windows dans `Documents\BAL\Exemples\Demo_Concert.bal`, sur Mac dans l'archive.
+
+### Sauvegarde et reprise automatique
+
+BAL redémarre **exactement là où il en était** : racks, réglages des plugins, mutes, snapshot en cours, cue en attente, onglet et rack affichés. C'est vrai même après un plantage ou une coupure de courant, modifications non enregistrées comprises.
+
+- La sauvegarde automatique se fait 3 s après chaque changement et toutes les 30 s. Elle n'écrase jamais votre fichier `.bal` : seule la commande **Enregistrer** le fait.
+- Rien ne se relance tout seul au redémarrage : le lecteur, l'horloge et le multipiste restent à l'arrêt.
+- Si vous quittez en choisissant « Ne pas enregistrer », BAL rouvre la dernière version enregistrée.
+- **Menu › Revenir à la version enregistrée** annule les modifications en cours ; **Menu › Récupérer la sauvegarde automatique…** rouvre la dernière sauvegarde automatique ou la précédente.
+
+### Préparer sans carte son
+
+On peut préparer une session chez soi, sans la carte son du concert. BAL passe en **mode préparation (sans carte son)** : tout reste modifiable et le routage prévu est conservé. À l'arrivée sur place, si des entrées ou des sorties manquent sur la carte branchée, un bandeau les liste avec les racks qui les utilisent.
 
 > **Avant tout usage en spectacle :** BAL est jeune. Faites une répétition technique complète avec votre matériel.
 
@@ -133,6 +146,7 @@ Un snapshot mémorise l'état des racks et des plugins.
 
 - **Stocker** (Ctrl/Cmd+T), **Mettre à jour**, **Rappeler**, **Renommer**, réordonner.
 - Rappel avec ou sans l'**état complet des plugins** (case à cocher).
+- Chaque snapshot peut porter une **note** (« Passer en voix lead 2 »), affichée en gros au rappel.
 - Navigation **PRÉC. / SUIV.** (← / →, Page↑ / Page↓). Clic droit sur ces boutons pour les assigner à un pédalier MIDI.
 - Un **Program Change** MIDI n rappelle le snapshot n ; aussi par OSC et par cues timecode.
 
@@ -195,6 +209,7 @@ Onglet **Lecteur audio** (Ctrl/Cmd+2). **Ajouter des sons**, ou glissez vos fich
 - **GO** (barre d'espace) lance le cue en attente, puis passe au suivant. **STOP TOUT** (Échap) arrête tout avec un fondu d'1 s.
 - Chaque cue a sa **sortie** (paire stéréo ou sortie mono, sur le moteur de votre choix), son volume, ses fondus d'entrée et de sortie, sa boucle et son enchaînement : **auto-continue** (part avec le suivant) ou **auto-follow** (le suivant part à la fin).
 - Un cue peut aussi rappeler un snapshot au GO, et a sa couleur.
+- Chaque cue peut porter une **note** (« Attendre le top régie »), affichée en gros quand il est en attente et au GO. La ligne « Ensuite » rappelle le cue suivant.
 - Départ instantané : le début de chaque son est gardé en mémoire.
 
 ### Inspecteur
@@ -210,6 +225,28 @@ Un clic sur un cue l'ouvre dans l'inspecteur ; double-clic ou Entrée le met en 
 Clic pour jouer ; clic droit › **Réglages du pad**. Trois modes : **bascule** (appui = lecture / stop), **one-shot** ou **relance**. Chaque pad a son learn MIDI / OSC, pratique avec les pads d'un contrôleur.
 
 **Fenêtre séparée** ouvre le lecteur dans sa propre fenêtre (sur un 2e écran) ; fermez-la pour le rattacher.
+
+### Cue list en tableur
+
+Le bouton **CSV** du lecteur exporte et importe la cue list au format tableur (Excel, LibreOffice, Google Sheets) :
+
+- **Exporter la cue list (CSV)** ;
+- **Importer : remplacer la cue list**, ou **Importer : ajouter à la fin** ;
+- **Créer un modèle vide à remplir**, pour préparer la cue list dans un tableur et l'importer ensuite.
+
+Le fichier doit avoir au moins une colonne Nom ou Fichier.
+
+## Télécommande sur téléphone ou tablette {#telecommande}
+
+Un téléphone ou une tablette sur le même Wi-Fi pilote BAL depuis son navigateur, sans application à installer.
+
+1. **Menu › Télécommande (téléphone / tablette)…**, puis **Activer la télécommande (téléphone / tablette)**.
+2. Sur le téléphone, ouvrez l'adresse affichée (par défaut sur le port 8080), ou scannez le **QR code** avec l'appareil photo.
+3. Astuce : « Ajouter à l'écran d'accueil » en fait une vraie appli plein écran.
+
+Quatre pages : **Lecteur** (GO, STOP, cue list), **Pads**, **Snapshots** et **Racks** (MUTE). Les notes des cues et des snapshots s'affichent en gros. La fenêtre de BAL indique les appareils connectés.
+
+> **Sécurité :** la télécommande n'est accessible que sur le réseau local. Sur un réseau partagé (public, festival), mettez un **code PIN**. Rouvrir le son d'un rack depuis la télécommande demande une confirmation.
 
 ## Multipiste : balance virtuelle {#multipiste}
 

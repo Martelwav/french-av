@@ -1,7 +1,7 @@
 ---
 title: Point Vidéo user guide
 product: Point Vidéo
-version: 2.9.2
+version: 2.9.3
 lead: Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.
 ---
 
@@ -9,13 +9,13 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### What you need
 
-- **Windows 10 or 11** (64-bit), or a **Mac** with Apple Silicon (M1 to M4) or Intel.
+- **Windows 10 or 11** (64-bit), or a **Mac** with Apple Silicon (M1 to M4) or Intel, running macOS 12 or later.
 - A control screen, and one or more output screens (projector, LED wall, TV…).
 - For NDI network output: **NDI Tools** (free, ndi.video).
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 2.9.2.exe** (in the Windows zip).
+1. Run **Installer Point Video 2.9.3.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
@@ -243,7 +243,7 @@ The video on air always takes priority over the control window, the preview and 
 | Mirror on N outputs | each output decodes: load × N |
 
 - While a video plays, the next cue is not preloaded (opening a decoder could make the on-air picture stutter): it preloads as soon as the output is free. Otherwise it starts about 0.2 s after GO. An option in Settings › Advanced preloads anyway.
-- The preview shows a still frame with a bar to move through it; **Play preview** loads the real video on demand.
+- The preview shows a still frame with a bar to move through it; **Play preview** loads the real video on demand. The preview is always muted: only the cue on air is heard.
 
 ### Before your first show
 
