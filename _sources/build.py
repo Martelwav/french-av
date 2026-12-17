@@ -324,7 +324,7 @@ pv = head("Point Vidéo · lecture vidéo de régie · French AV",
   <div class="grid">
     {feat("audio", "Son", "Choix de la carte son et des canaux, volume et fondus par cue, égaliseur 4 bandes, compresseur, vumètres.")}
     {feat("remote", "Pilotage", "Clavier, Stream Deck (icônes fournies), HTTP pour Bitfocus Companion, OSC, MIDI avec apprentissage.")}
-    {feat("screen", "Mélangeur ATEM", "Choix de l'entrée, coupe ou transition auto, audio : au lancement et à la fin de chaque cue.")}
+    {feat("screen", "Mélangeurs ATEM et GoStream", "ATEM ou OSEE GoStream (Duet, Deck) : choix de l'entrée, coupe ou transition auto, audio, au lancement et à la fin de chaque cue.")}
     {feat("shield", "PC de secours", "Il joue la même chose que le principal, se recale tout seul, et « Prendre la main » en un clic.")}
     {feat("list", "Vérification du show", "Fichiers introuvables, formats lourds, ATEM, image de fond, durée totale : tout est contrôlé avant de commencer.")}
     {feat("clock", "Sauvegarde automatique", "Après chaque modification, récupération après plantage, sortie relancée seule là où elle en était.")}

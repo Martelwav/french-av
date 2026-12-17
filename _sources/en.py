@@ -142,6 +142,8 @@ T = {
 "Pilotage": "Control",
 "Clavier, Stream Deck (icônes fournies), HTTP pour Bitfocus Companion, OSC, MIDI avec apprentissage.": "Keyboard, Stream Deck (icons included), HTTP for Bitfocus Companion, OSC, MIDI with learn.",
 "Mélangeur ATEM": "ATEM switcher",
+"Mélangeurs ATEM et GoStream": "ATEM and GoStream switchers",
+"ATEM ou OSEE GoStream (Duet, Deck) : choix de l'entrée, coupe ou transition auto, audio, au lancement et à la fin de chaque cue.": "ATEM or OSEE GoStream (Duet, Deck): input selection, cut or auto transition, audio, at the start and end of each cue.",
 "Choix de l'entrée, coupe ou transition auto, audio : au lancement et à la fin de chaque cue.": "Input selection, cut or auto transition, audio: at the start and end of each cue.",
 "PC de secours": "Backup computer",
 "Il joue la même chose que le principal, se recale tout seul, et « Prendre la main » en un clic.": "It plays the same thing as the main computer, stays in sync on its own, and takes over in one click.",

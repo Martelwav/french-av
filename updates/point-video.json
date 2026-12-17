@@ -1,12 +1,19 @@
 {
   "app": "point-video",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "date": "2026-12-17",
-  "notes_url": "https://github.com/Martelwav/point-video/releases/tag/v3.1.0",
+  "notes_url": "https://github.com/Martelwav/point-video/releases/tag/v3.2.0",
   "page_url": "https://martelwav.github.io/french-av/point-video.html",
+  "notes_fr": "Rechercher une mise à jour depuis l'appli ; pilotage du mélangeur OSEE GoStream ; nouvelles molettes N4 Pro (muet master, début/fin du cue, image par image, parties, volume du cue, fondu au noir).",
+  "notes_en": "In-app update check; OSEE GoStream switcher control; new N4 Pro knobs (master mute, cue in/out, frame jog, sections, cue volume, fade-to-black time).",
   "downloads": {
-    "windows": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Windows.zip",
-    "mac-arm64": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Mac-Apple-Silicon.zip",
-    "mac-x64": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Mac-Intel.zip"
+    "windows": "https://github.com/Martelwav/point-video/releases/download/v3.2.0/Point-Video-3.2.0-Windows.zip",
+    "mac-arm64": "https://github.com/Martelwav/point-video/releases/download/v3.2.0/Point-Video-3.2.0-Mac-Apple-Silicon.zip",
+    "mac-x64": "https://github.com/Martelwav/point-video/releases/download/v3.2.0/Point-Video-3.2.0-Mac-Intel.zip"
+  },
+  "sha256": {
+    "windows": "ee4d9a7f04c325eecab88ce98697704e3c0686fe8b0a24023f418e2ad707967f",
+    "mac-arm64": "43dc1f99fb61cd4b03aa74d5a221cab8e4f0a4bd29a3ff1feafca58dacd010d7",
+    "mac-x64": "6ab3d7fdcce92d9c94880aa6aa4a86c94d81b93f37114eda864942cf45143f77"
   }
 }
