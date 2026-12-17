@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Point Vidéo user guide 3.1.0 · French AV</title>
+<title>Point Vidéo user guide 3.2.0 · French AV</title>
 
 <meta name="description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
 <meta property="og:title" content="Point Vidéo user guide">
@@ -34,15 +34,15 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.1.0 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.2.0 · Updated 17 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
   <p class="lead">Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.</p>
   <div class="btns">
-    <a class="btn" href="../assets/manuels/Point-Video-3.1.0-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn" href="../assets/manuels/Point-Video-3.2.0-User-Guide.pdf" download>Download the PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Download Point Vidéo</a>
   </div>
 </div></header>
 <div class="wrap mbody">
-  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#essentiel">The essentials in 2 minutes</a></li><li><a href="#preparer">Preparing the show</a></li><li><a href="#cue">Cue settings</a></li><li><a href="#direct">Running the show</a></li><li><a href="#sorties">Outputs and picture</a></li><li><a href="#mapping">Video mapping (beta)</a></li><li><a href="#son">Sound</a></li><li><a href="#plateau">Stage display</a></li><li><a href="#pilotage">Remote control</a></li><li><a href="#atem">ATEM switcher</a></li><li><a href="#secours">Backup computer</a></li><li><a href="#perf">Performance and troubleshooting</a></li></ol></nav></aside>
+  <aside class="mtoc"><nav><div class="caption">Contents</div><ol><li><a href="#demarrer">Getting started</a></li><li><a href="#essentiel">The essentials in 2 minutes</a></li><li><a href="#preparer">Preparing the show</a></li><li><a href="#cue">Cue settings</a></li><li><a href="#direct">Running the show</a></li><li><a href="#sorties">Outputs and picture</a></li><li><a href="#mapping">Video mapping (beta)</a></li><li><a href="#son">Sound</a></li><li><a href="#plateau">Stage display</a></li><li><a href="#pilotage">Remote control</a></li><li><a href="#atem">Video switcher (ATEM, GoStream)</a></li><li><a href="#secours">Backup computer</a></li><li><a href="#perf">Performance and troubleshooting</a></li></ol></nav></aside>
   <article class="manual-text">
 <h2 id="demarrer">Getting started</h2>
 <h3>What you need</h3>
@@ -53,7 +53,7 @@
 </ul>
 <h3>Installing on Windows</h3>
 <ol>
-<li>Run <strong>Installer Point Video 3.1.0.exe</strong> (in the Windows zip).</li>
+<li>Run <strong>Installer Point Video 3.2.0.exe</strong> (in the Windows zip).</li>
 <li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the software is not digitally signed.</li>
 <li>The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates <code>.pvshow</code> show files.</li>
 </ol>
@@ -65,18 +65,25 @@
 <li>On first launch, macOS blocks the app once (it is not signed by Apple). Open System Settings › Privacy &amp; Security, then <strong>Open Anyway</strong> at the bottom of the page. On older macOS: right-click the app › Open.</li>
 <li>Accept the permission requests:
    - <strong>Screen Recording</strong>, to show the outputs' video in the main window (Master monitor). Restart Point Vidéo after allowing it.
-   - <strong>Local network</strong>, for ATEM, OSC, HTTP and the backup computer.</li>
+   - <strong>Local network</strong>, for the switcher (ATEM or GoStream), OSC, HTTP and the backup computer.</li>
 </ol>
 <blockquote>
 <p><strong>On Mac:</strong> the ⌘ key replaces Ctrl in every shortcut. Screen resolution is set in System Settings › Displays, and the channel count of a multichannel sound card in Audio MIDI Setup.</p>
 </blockquote>
+<h3>Updating</h3>
+<p>Settings › <strong>Update</strong> › <strong>Check for updates</strong> asks the French AV website. If a newer version exists, Point Vidéo shows what's new and offers <strong>Download the update</strong> (the file is verified), then the installation:</p>
+<ul>
+<li><strong>Windows</strong>: Point Vidéo closes and the new version's installer opens; follow its steps.</li>
+<li><strong>Mac</strong>: Point Vidéo closes, replaces the app in the same place and reopens. If the app is in a protected folder, the new version is shown in the Finder: drag it into Applications.</li>
+</ul>
+<p>Settings and shows are kept. Updating is refused in live mode and during playback; an unsaved show is offered for saving first. By default Point Vidéo also checks quietly at startup (can be turned off, no effect when offline). On Mac, the Point Vidéo menu also has “Check for Updates…”.</p>
 <h3>Language</h3>
 <p>At launch, Point Vidéo asks for the language: <strong>English</strong> or <strong>Français</strong>. Tick “Don't ask again” to keep that choice. You can also change it in Settings › Appearance: Point Vidéo restarts and picks the current show up exactly where it was.</p>
 <h3>Simple or advanced mode</h3>
 <p>At the top left, the <strong>Simple / Advanced</strong> switch:</p>
 <ul>
 <li><strong>Simple</strong> keeps the essentials: a single output, the list or pads, fade, loop, end action and volume.</li>
-<li><strong>Advanced</strong> opens everything else: several outputs, Master monitor, advanced audio, framing, ATEM, stage display, remote controls, backup computer.</li>
+<li><strong>Advanced</strong> opens everything else: several outputs, Master monitor, advanced audio, framing, ATEM or GoStream switcher, stage display, remote controls, backup computer.</li>
 </ul>
 <p>Switching to simple deletes nothing: everything comes back in advanced mode.</p>
 <h2 id="essentiel">The essentials in 2 minutes</h2>
@@ -150,7 +157,7 @@
 <h3>Background image</h3>
 <p>The background image shows when nothing is playing (logo, holding slide). <strong>Background</strong> button at the top (the first time, it asks for the image), or <strong>Show ▾ › Background image…</strong>. With several outputs, each output has its own, in Settings › Outputs. The image is saved with the show.</p>
 <h3>Checking the show</h3>
-<p><strong>Show ▾ › Check the show</strong>: missing files, heavy formats, ATEM not connected, missing background image, total duration… <strong>Do it before every show.</strong></p>
+<p><strong>Show ▾ › Check the show</strong>: missing files, heavy formats, switcher not connected, missing background image, total duration… <strong>Do it before every show.</strong></p>
 <h3>Undo, save, recover</h3>
 <ul>
 <li><strong>Undo / redo</strong>: Ctrl+Z and Ctrl+Y (or the Show menu), up to 100 changes. Disabled in live mode.</li>
@@ -169,7 +176,7 @@
 <li><strong>Start and end points</strong>, to play only part of the media.</li>
 <li><strong>Framing</strong>: crop in % and fit to screen (fit, fill, stretch). In advanced mode, <strong>Crop with the mouse</strong> under the preview: move the frame and drag its handles directly in the picture.</li>
 <li><strong>Trigger key</strong>: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. That key plays the cue directly, even in live mode. Backspace clears it.</li>
-<li><strong>ATEM commands</strong> when the cue starts and ends (see <a href="#atem">ATEM switcher</a>).</li>
+<li><strong>Switcher commands</strong> (ATEM or GoStream) when the cue starts and ends (see <a href="#atem">Video switcher</a>).</li>
 </ul>
 <h3>Cue audio</h3>
 <ul>
@@ -188,7 +195,7 @@
 <ul>
 <li>Current program, time remaining, transport.</li>
 <li>Processor load: green, orange above 60 %, red above 85 %.</li>
-<li>Left and right meters, ATEM and backup computer lights.</li>
+<li>Left and right meters, switcher (ATEM or GoStream) and backup computer lights.</li>
 <li>In edit mode, <strong>the progress bar is clickable</strong>: click or drag to move forwards or backwards in the cue on air (disabled in live mode).</li>
 </ul>
 <h3>Automatic safeguards</h3>
@@ -225,6 +232,7 @@
 </ul>
 <h2 id="son">Sound</h2>
 <p>Settings › Sound: the output sound card. In advanced mode, <strong>stereo or mono</strong>, and <strong>which outputs of the card</strong> (e.g. outputs 3 and 4, or output 5 in mono), for cards with many outputs.</p>
+<p><strong>Master mute</strong>: click the volume value at the top of the main window to mute every output without losing the volume setting (“MUTE” shows in red); click again or move the volume to unmute. Also from Companion, the N4 Pro, HTTP (<code>/mute/toggle</code>) or OSC (<code>/pv/mute</code>).</p>
 <blockquote>
 <p><strong>Windows:</strong> if the card only reports 2 channels, set its format to 4, 6 or 8 channels in the Windows sound settings.</p>
 </blockquote>
@@ -246,23 +254,90 @@
 <p>Turn the HTTP option on, then call (GET request):</p>
 <pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3
 /select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
-/live/toggle   /test/toggle   /bg/toggle   /state
+/live/toggle   /test/toggle   /bg/toggle   /mute/toggle   /state
+/pvseek/0.5   /pvseek/-0.04   /pvseek/pct/50   /pvstart   /pvend
+/in   /out   /inout/clear   /cuevol/80   /blackfade/1.5   /section/next   /section/prev
 </code></pre>
-<p>On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue is refused in live mode.</p>
+<p><code>/pvseek</code> moves the position in the <strong>selected cue</strong>'s timeline (the main window preview), <code>/in</code> and <code>/out</code> set the in and out points there (like “In here” and “Out here”), <code>/cuevol</code> sets the selected cue's volume (0 to 200 %), <code>/blackfade</code> the fade-to-black time, <code>/section</code> jumps to the next or previous section of the list.</p>
+<p>On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue, setting in/out points, cue volume or fade-to-black time is refused in live mode; mute still works.</p>
 <h3>Companion module and Mirabox N4 Pro</h3>
-<p>The “Companion” folder of the zip contains the <strong>Point Vidéo</strong> module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Its presets for the <strong>Mirabox N4 Pro</strong> use the touch-strip knobs: pick the cue (press = GO), scrub within the cue (press = pause), pick a spot in the cue and go there, volume; and the keys for GO, pause, black and the cues with their names. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces.</p>
+<p>The “Companion” folder of the zip contains the <strong>Point Vidéo</strong> module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces. Presets for the <strong>Mirabox N4 Pro</strong> touch-strip knobs (turn / press):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Knob</th>
+<th>Turn</th>
+<th>Press</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cues</td>
+<td>previous / next cue</td>
+<td>GO</td>
+</tr>
+<tr>
+<td>Sections</td>
+<td>previous / next section of the list</td>
+<td>GO</td>
+</tr>
+<tr>
+<td>Scrub</td>
+<td>±2 s or ±10 s in the cue on air</td>
+<td>pause</td>
+</tr>
+<tr>
+<td>Frame by frame</td>
+<td>±0.04 s in the cue on air</td>
+<td>pause</td>
+</tr>
+<tr>
+<td>Go to</td>
+<td>pick a spot in the cue (white marker)</td>
+<td>go there</td>
+</tr>
+<tr>
+<td>Cue timeline</td>
+<td>±0.5 s in the selected cue</td>
+<td>In here</td>
+</tr>
+<tr>
+<td>Fine timeline</td>
+<td>±1 frame in the selected cue</td>
+<td>Out here</td>
+</tr>
+<tr>
+<td>Master volume</td>
+<td>±2 %</td>
+<td>mute (or 100 %)</td>
+</tr>
+<tr>
+<td>Cue volume</td>
+<td>±2 % on the selected cue</td>
+<td>100 %</td>
+</tr>
+<tr>
+<td>Fade to black</td>
+<td>time ±0.1 s</td>
+<td>Black</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module <strong>1.1.0</strong> with 3.2.0.</p>
 <h3>OSC</h3>
 <p>For a lighting desk, QLab, TouchOSC…, on the chosen UDP port (8000 by default):</p>
 <pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
+/pv/mute   /pv/pvseek 0.5   /pv/in   /pv/out   /pv/cuevol 80   /pv/blackfade 1.5   /pv/section 1
 </code></pre>
 <h3>MIDI</h3>
 <p>Choose the device, then <strong>learn</strong> a key or button for each action. Option: a Program Change plays the matching cue.</p>
-<h2 id="atem">ATEM switcher</h2>
+<h2 id="atem">Video switcher (ATEM, GoStream)</h2>
+<p>Point Vidéo controls a <strong>Blackmagic ATEM</strong> or an <strong>OSEE GoStream</strong> switcher (Duet, Duet 8 ISO, Deck).</p>
 <ol>
-<li>Settings › ATEM switcher: the <strong>IP address</strong> and the <strong>M/E bus</strong>.</li>
-<li>In each cue, <strong>ATEM commands…</strong>: on start and/or at the end, choose the input, the transition (cut, auto transition, preview only), the audio (turn the input audio on, or AFV) and a delay.</li>
+<li>Settings › Video switcher: tick <strong>Control a video switcher</strong>, choose the type, then the <strong>IP address</strong> (and the <strong>M/E bus</strong> for an ATEM). The GoStream is reached on port 19010, like Companion; Companion and Point Vidéo can be connected at the same time (check it on your switcher before the show).</li>
+<li>In each cue, <strong>Switcher commands…</strong>: on start and/or at the end, choose the input, the transition (cut, auto transition, preview only), the audio (turn the input audio on, or AFV) and a delay.</li>
 </ol>
-<p>The end command is sent when the cue ends, or when you go to Black while it plays.</p>
+<p>The end command is sent when the cue ends, or when you go to Black while it plays. On a GoStream, the inputs offered are inputs 1 to 4, the media players, the colours, colour bars and black; the auto transition uses the type and duration set on the switcher. The light at the bottom of the window is green when the switcher is connected.</p>
 <h2 id="secours">Backup computer</h2>
 <p>Two computers play the same show at the same time: if the main one fails, the backup keeps going.</p>
 <ol>
@@ -312,7 +387,7 @@
 <li>The preview shows a still frame with a bar to move through it; <strong>Play preview</strong> loads the real video on demand. The preview is always muted: only the cue on air is heard.</li>
 </ul>
 <h3>Before your first show</h3>
-<p>Rehearse on the control computer with the real projector and all the equipment you will use (ATEM, Stream Deck, MIDI, NDI, backup computer). Run <strong>Check the show</strong>, then switch to <strong>live mode</strong>.</p>
+<p>Rehearse on the control computer with the real projector and all the equipment you will use (ATEM or GoStream switcher, Stream Deck, N4 Pro, MIDI, NDI, backup computer). Run <strong>Check the show</strong>, then switch to <strong>live mode</strong>.</p>
   </article>
 </div>
 <footer><div class="wrap">

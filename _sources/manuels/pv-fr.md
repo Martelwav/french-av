@@ -1,7 +1,8 @@
 ---
 title: Manuel de Point Vidéo
 product: Point Vidéo
-version: 3.1.0
+version: 3.2.0
+updated: Mis à jour le 17 décembre 2026
 lead: Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.
 ---
 
@@ -15,7 +16,7 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 3.1.0.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 3.2.0.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 
@@ -28,9 +29,18 @@ Pour désinstaller : Paramètres Windows › Applications, ou « Désinstaller P
 3. Au premier lancement, macOS bloque le logiciel une fois (il n'est pas signé par Apple). Ouvrez Réglages Système › Confidentialité et sécurité, puis **Ouvrir quand même** en bas de la page. Sur les anciens macOS : clic droit sur l'app › Ouvrir.
 4. Acceptez les demandes d'autorisation :
    - **Enregistrement de l'écran**, pour afficher la vidéo des sorties dans la fenêtre principale (retour Master). Relancez Point Vidéo après l'avoir acceptée.
-   - **Réseau local**, pour l'ATEM, l'OSC, le HTTP et le PC de secours.
+   - **Réseau local**, pour le mélangeur (ATEM ou GoStream), l'OSC, le HTTP et le PC de secours.
 
 > **Sur Mac :** la touche ⌘ remplace Ctrl dans tous les raccourcis. La résolution des écrans se règle dans Réglages Système › Écrans, et le nombre de canaux d'une carte son multicanal dans Configuration audio et MIDI.
+
+### Mettre à jour
+
+Paramètres › **Mise à jour** › **Rechercher une mise à jour** interroge le site French AV. Si une version plus récente existe, Point Vidéo affiche ses nouveautés et propose **Télécharger la mise à jour** (le fichier est contrôlé), puis l'installation :
+
+- **Windows** : Point Vidéo se ferme et l'installateur de la nouvelle version s'ouvre ; suivez ses étapes.
+- **Mac** : Point Vidéo se ferme, remplace l'appli au même endroit et se rouvre. Si l'appli est dans un dossier protégé, la nouvelle version s'affiche dans le Finder : glissez-la dans Applications.
+
+Les réglages et les shows sont conservés. La mise à jour est refusée en mode live et pendant une lecture ; un show non enregistré est proposé à l'enregistrement avant. Par défaut, Point Vidéo vérifie aussi discrètement au démarrage (option à décocher, sans effet hors ligne). Sur Mac, le menu Point Vidéo contient aussi « Rechercher une mise à jour… ».
 
 ### Langue
 
@@ -41,7 +51,7 @@ Pour désinstaller : Paramètres Windows › Applications, ou « Désinstaller P
 En haut à gauche, le sélecteur **Simple / Avancé** :
 
 - **Simple** garde l'essentiel : une seule sortie, la liste ou les pads, le fondu, la boucle, l'action de fin et le volume.
-- **Avancé** ouvre tout le reste : plusieurs sorties, retour Master, audio avancé, cadrage, ATEM, retour plateau, télécommandes, PC de secours.
+- **Avancé** ouvre tout le reste : plusieurs sorties, retour Master, audio avancé, cadrage, mélangeur ATEM ou GoStream, retour plateau, télécommandes, PC de secours.
 
 Passer en simple ne supprime rien : tout revient en repassant en avancé.
 
@@ -95,7 +105,7 @@ L'image de fond s'affiche quand rien ne joue (logo, visuel d'attente). Bouton **
 
 ### Vérifier le show
 
-Menu **Show ▾ › Vérifier le show** : fichiers introuvables, formats lourds, ATEM non connecté, image de fond manquante, durée totale… **À faire avant chaque show.**
+Menu **Show ▾ › Vérifier le show** : fichiers introuvables, formats lourds, mélangeur non connecté, image de fond manquante, durée totale… **À faire avant chaque show.**
 
 ### Annuler, enregistrer, récupérer
 
@@ -115,7 +125,7 @@ Sélectionnez un cue : ses réglages s'affichent à côté de l'aperçu.
 - **Points de début et de fin**, pour ne jouer qu'une partie du média.
 - **Cadrage** : rognage en % et ajustement à l'écran (adapter, remplir, étirer). En mode avancé, **Cadrer à la souris** sous l'aperçu : déplacez le cadre et tirez ses poignées directement dans l'image.
 - **Touche de lancement** : cliquez dans la case puis appuyez sur une lettre (sauf P et M), une touche F1 à F12 ou Maj + chiffre. Cette touche lance le cue directement, même en mode live. Retour arrière pour l'effacer.
-- **Commandes ATEM** au lancement et à la fin du cue (voir [Mélangeur ATEM](#atem)).
+- **Commandes du mélangeur** (ATEM ou GoStream) au lancement et à la fin du cue (voir [Mélangeur vidéo](#atem)).
 
 ### Son du cue
 
@@ -139,7 +149,7 @@ Le **cadenas** (Ctrl+L) verrouille toute l'édition. Il reste : lancer, pause, n
 
 - Programme en cours, temps restant, transport.
 - Charge du processeur : vert, orange au-delà de 60 %, rouge au-delà de 85 %.
-- Vumètres gauche et droite, voyants ATEM et PC de secours.
+- Vumètres gauche et droite, voyants du mélangeur (ATEM ou GoStream) et du PC de secours.
 - En mode édition, **la barre de progression est cliquable** : un clic ou un glisser avance ou recule dans le cue à l'antenne (désactivé en mode live).
 
 ### Protections automatiques
@@ -182,6 +192,8 @@ Paramètres › Diffusion › **Mapping (bêta)**, en mode avancé, puis **Ouvri
 
 Paramètres › Son : la carte son de sortie. En mode avancé, **stéréo ou mono**, et **sur quelles sorties de la carte** (ex. sorties 3 et 4, ou sortie 5 en mono), pour les cartes à nombreuses sorties.
 
+**Muet master** : cliquez sur la valeur du volume, en haut de la régie, pour couper le son de toutes les sorties sans perdre le réglage du volume (« MUET » s'affiche en rouge) ; recliquez ou touchez le volume pour le rétablir. Aussi depuis Companion, le N4 Pro, le HTTP (`/mute/toggle`) ou l'OSC (`/pv/mute`).
+
 > **Windows :** si la carte n'annonce que 2 canaux, réglez son format sur 4, 6 ou 8 canaux dans les paramètres son de Windows.
 
 ## Retour plateau {#plateau}
@@ -215,14 +227,33 @@ Activez l'option HTTP, puis appelez (requête GET) :
 ```
 /go   /pause   /stop   /next   /prev   /cut   /cue/3
 /select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
-/live/toggle   /test/toggle   /bg/toggle   /state
+/live/toggle   /test/toggle   /bg/toggle   /mute/toggle   /state
+/pvseek/0.5   /pvseek/-0.04   /pvseek/pct/50   /pvstart   /pvend
+/in   /out   /inout/clear   /cuevol/80   /blackfade/1.5   /section/next   /section/prev
 ```
 
-Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ». Avancer dans un cue est refusé en mode live.
+`/pvseek` déplace la position dans la timeline du **cue sélectionné** (l'aperçu de la régie), `/in` et `/out` y posent le début et la fin (comme « Début ici » et « Fin ici »), `/cuevol` règle le volume du cue sélectionné (0 à 200 %), `/blackfade` la durée du fondu au noir, `/section` saute à la partie suivante ou précédente de la liste.
+
+Sur un Stream Deck : action « Site web » avec l'option « Requête GET en arrière-plan ». Avancer dans un cue, régler le début, la fin, le volume du cue ou le fondu au noir est refusé en mode live ; le muet reste possible.
 
 ### Module Companion et Mirabox N4 Pro
 
-Le dossier « Companion » du zip contient le module **Point Vidéo** pour Companion 3.4 ou plus récent (Modules › Importer un module), à relier à l'adresse IP du PC Point Vidéo, port 7333. Il affiche le cue à l'antenne, le cue suivant et le temps restant. Ses préréglages pour le **Mirabox N4 Pro** utilisent les molettes de la barre tactile : choisir le cue (appui = GO), défiler dans le cue (appui = pause), choisir un endroit du cue et y aller, volume ; et les touches pour GO, pause, noir et les cues avec leur nom. Quitter le logiciel Mirabox et activer « Mirabox Stream Dock » dans Companion › Surfaces.
+Le dossier « Companion » du zip contient le module **Point Vidéo** pour Companion 3.4 ou plus récent (Modules › Importer un module), à relier à l'adresse IP du PC Point Vidéo, port 7333. Il affiche le cue à l'antenne, le cue suivant et le temps restant. Quitter le logiciel Mirabox et activer « Mirabox Stream Dock » dans Companion › Surfaces. Préréglages pour les molettes de la barre tactile du **Mirabox N4 Pro** (tourner / appuyer) :
+
+| Molette | Tourner | Appuyer |
+|---|---|---|
+| Cues | cue précédent / suivant | GO |
+| Parties | partie précédente / suivante de la liste | GO |
+| Défilement | ±2 s ou ±10 s dans le cue à l'antenne | pause |
+| Image par image | ±0,04 s dans le cue à l'antenne | pause |
+| Aller à | choisir un endroit du cue (repère blanc) | y aller |
+| Timeline du cue | ±0,5 s dans le cue sélectionné | Début ici |
+| Timeline fine | ±1 image dans le cue sélectionné | Fin ici |
+| Volume master | ±2 % | muet (ou 100 %) |
+| Volume du cue | ±2 % sur le cue sélectionné | 100 % |
+| Fondu au noir | durée ±0,1 s | Noir |
+
+Sur les touches de la timeline, une barre montre le début (vert), la fin (rouge) et la position (blanc). Les 10 touches reçoivent GO, pause, noir, muet, les cues avec leur nom (rouge à l'antenne, vert = prochain GO) et les touches Début ici, Fin ici, Effacer, aller au début ou à la fin réglés. Module **1.1.0** à réimporter avec la 3.2.0.
 
 ### OSC
 
@@ -230,18 +261,21 @@ Pour une console lumière, QLab, TouchOSC…, sur le port UDP choisi (8000 par d
 
 ```
 /pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
+/pv/mute   /pv/pvseek 0.5   /pv/in   /pv/out   /pv/cuevol 80   /pv/blackfade 1.5   /pv/section 1
 ```
 
 ### MIDI
 
 Choisissez l'appareil, puis **apprenez** une touche ou un bouton pour chaque action. Option : un Program Change lance le cue correspondant.
 
-## Mélangeur ATEM {#atem}
+## Mélangeur vidéo (ATEM, GoStream) {#atem}
 
-1. Paramètres › Mélangeur ATEM : l'**adresse IP** et le **bus M/E**.
-2. Dans chaque cue, **Commandes ATEM…** : au lancement et/ou à la fin, choisissez l'entrée, la transition (coupe, transition auto, preview seulement), l'audio (activer l'audio de l'entrée, ou AFV) et un délai.
+Point Vidéo pilote un mélangeur **Blackmagic ATEM** ou **OSEE GoStream** (Duet, Duet 8 ISO, Deck).
 
-La commande de fin est envoyée quand le cue se termine, ou quand on fait Noir pendant qu'il joue.
+1. Paramètres › Mélangeur vidéo : cochez **Piloter un mélangeur vidéo**, choisissez le type, puis l'**adresse IP** (et le **bus M/E** pour un ATEM). Le GoStream est joint sur le port 19010, comme avec Companion ; Companion et Point Vidéo peuvent être connectés en même temps (à vérifier sur votre mélangeur avant le show).
+2. Dans chaque cue, **Commandes du mélangeur…** : au lancement et/ou à la fin, choisissez l'entrée, la transition (coupe, transition auto, preview seulement), l'audio (activer l'audio de l'entrée, ou AFV) et un délai.
+
+La commande de fin est envoyée quand le cue se termine, ou quand on fait Noir pendant qu'il joue. Sur un GoStream, les entrées proposées sont les entrées 1 à 4, les lecteurs média, les couleurs, la mire et le noir ; la transition auto utilise le type et la durée réglés sur le mélangeur. Le voyant en bas de la fenêtre est vert quand le mélangeur est connecté.
 
 ## PC de secours {#secours}
 
@@ -271,4 +305,4 @@ La vidéo à l'antenne est toujours prioritaire sur la fenêtre de régie, l'ape
 
 ### Avant un premier show
 
-Faites une répétition sur l'ordinateur de régie, avec le vrai vidéoprojecteur et tout le matériel utilisé (ATEM, Stream Deck, MIDI, NDI, PC de secours). Lancez **Vérifier le show**, puis passez en **mode live**.
+Faites une répétition sur l'ordinateur de régie, avec le vrai vidéoprojecteur et tout le matériel utilisé (mélangeur ATEM ou GoStream, Stream Deck, N4 Pro, MIDI, NDI, PC de secours). Lancez **Vérifier le show**, puis passez en **mode live**.

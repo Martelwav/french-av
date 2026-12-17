@@ -8,9 +8,9 @@ SRC = Path(__file__).resolve().parent / "manuels"
 
 MANUALS = [
     # (source, langue, page de sortie, page produit, pdf, page de l'autre langue)
-    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-3.1.0.pdf",      "en/manual-point-video.html"),
+    ("pv-fr.md",  "fr", "manuel-point-video.html",    "point-video.html", "Manuel-Point-Video-3.2.0.pdf",      "en/manual-point-video.html"),
     ("bal-fr.md", "fr", "manuel-bal.html",            "bal.html",         "Manuel-BAL-1.7.0.pdf",              "en/manual-bal.html"),
-    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-3.1.0-User-Guide.pdf",  "manuel-point-video.html"),
+    ("pv-en.md",  "en", "en/manual-point-video.html", "point-video.html", "Point-Video-3.2.0-User-Guide.pdf",  "manuel-point-video.html"),
     ("bal-en.md", "en", "en/manual-bal.html",         "bal.html",         "BAL-1.7.0-User-Guide.pdf",          "manuel-bal.html"),
 ]
 
@@ -63,7 +63,7 @@ for src, lang, out, prod, pdf, other in MANUALS:
     logo = (f'<img class="appicon m" src="{pre}assets/brand/pv-icon-128.png" alt="Point Vidéo">' if is_pv else f'<img class="appicon m" src="{pre}assets/brand/bal-icon-128.png" alt="BAL">')
     pdf_href = f"{pre}assets/manuels/{pdf}"
     doc = head_nav + f"""<header class="mhead"><div class="wrap">
-  <div class="mtitle">{logo}<div><div class="caption">{t['ver']} {meta['version']} · {t['updated']}</div><h1>{meta['title']}</h1></div></div>
+  <div class="mtitle">{logo}<div><div class="caption">{t['ver']} {meta['version']} · {meta.get('updated', t['updated'])}</div><h1>{meta['title']}</h1></div></div>
   <p class="lead">{meta['lead']}</p>
   <div class="btns">
     <a class="btn" href="{pdf_href}" download>{t['pdf']}</a>

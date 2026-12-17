@@ -1,7 +1,8 @@
 ---
 title: Point Vidéo user guide
 product: Point Vidéo
-version: 3.1.0
+version: 3.2.0
+updated: Updated 17 December 2026
 lead: Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.
 ---
 
@@ -15,7 +16,7 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 3.1.0.exe** (in the Windows zip).
+1. Run **Installer Point Video 3.2.0.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
@@ -28,9 +29,18 @@ To uninstall: Windows Settings › Apps, or “Uninstall Point Vidéo” in the 
 3. On first launch, macOS blocks the app once (it is not signed by Apple). Open System Settings › Privacy & Security, then **Open Anyway** at the bottom of the page. On older macOS: right-click the app › Open.
 4. Accept the permission requests:
    - **Screen Recording**, to show the outputs' video in the main window (Master monitor). Restart Point Vidéo after allowing it.
-   - **Local network**, for ATEM, OSC, HTTP and the backup computer.
+   - **Local network**, for the switcher (ATEM or GoStream), OSC, HTTP and the backup computer.
 
 > **On Mac:** the ⌘ key replaces Ctrl in every shortcut. Screen resolution is set in System Settings › Displays, and the channel count of a multichannel sound card in Audio MIDI Setup.
+
+### Updating
+
+Settings › **Update** › **Check for updates** asks the French AV website. If a newer version exists, Point Vidéo shows what's new and offers **Download the update** (the file is verified), then the installation:
+
+- **Windows**: Point Vidéo closes and the new version's installer opens; follow its steps.
+- **Mac**: Point Vidéo closes, replaces the app in the same place and reopens. If the app is in a protected folder, the new version is shown in the Finder: drag it into Applications.
+
+Settings and shows are kept. Updating is refused in live mode and during playback; an unsaved show is offered for saving first. By default Point Vidéo also checks quietly at startup (can be turned off, no effect when offline). On Mac, the Point Vidéo menu also has “Check for Updates…”.
 
 ### Language
 
@@ -41,7 +51,7 @@ At launch, Point Vidéo asks for the language: **English** or **Français**. Tic
 At the top left, the **Simple / Advanced** switch:
 
 - **Simple** keeps the essentials: a single output, the list or pads, fade, loop, end action and volume.
-- **Advanced** opens everything else: several outputs, Master monitor, advanced audio, framing, ATEM, stage display, remote controls, backup computer.
+- **Advanced** opens everything else: several outputs, Master monitor, advanced audio, framing, ATEM or GoStream switcher, stage display, remote controls, backup computer.
 
 Switching to simple deletes nothing: everything comes back in advanced mode.
 
@@ -95,7 +105,7 @@ The background image shows when nothing is playing (logo, holding slide). **Back
 
 ### Checking the show
 
-**Show ▾ › Check the show**: missing files, heavy formats, ATEM not connected, missing background image, total duration… **Do it before every show.**
+**Show ▾ › Check the show**: missing files, heavy formats, switcher not connected, missing background image, total duration… **Do it before every show.**
 
 ### Undo, save, recover
 
@@ -115,7 +125,7 @@ Select a cue: its settings appear next to the preview.
 - **Start and end points**, to play only part of the media.
 - **Framing**: crop in % and fit to screen (fit, fill, stretch). In advanced mode, **Crop with the mouse** under the preview: move the frame and drag its handles directly in the picture.
 - **Trigger key**: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. That key plays the cue directly, even in live mode. Backspace clears it.
-- **ATEM commands** when the cue starts and ends (see [ATEM switcher](#atem)).
+- **Switcher commands** (ATEM or GoStream) when the cue starts and ends (see [Video switcher](#atem)).
 
 ### Cue audio
 
@@ -139,7 +149,7 @@ The **padlock** (Ctrl+L) locks all editing. You can still play, pause, go to bla
 
 - Current program, time remaining, transport.
 - Processor load: green, orange above 60 %, red above 85 %.
-- Left and right meters, ATEM and backup computer lights.
+- Left and right meters, switcher (ATEM or GoStream) and backup computer lights.
 - In edit mode, **the progress bar is clickable**: click or drag to move forwards or backwards in the cue on air (disabled in live mode).
 
 ### Automatic safeguards
@@ -182,6 +192,8 @@ Settings › Playout › **Mapping (beta)**, in advanced mode, then **Open mappi
 
 Settings › Sound: the output sound card. In advanced mode, **stereo or mono**, and **which outputs of the card** (e.g. outputs 3 and 4, or output 5 in mono), for cards with many outputs.
 
+**Master mute**: click the volume value at the top of the main window to mute every output without losing the volume setting (“MUTE” shows in red); click again or move the volume to unmute. Also from Companion, the N4 Pro, HTTP (`/mute/toggle`) or OSC (`/pv/mute`).
+
 > **Windows:** if the card only reports 2 channels, set its format to 4, 6 or 8 channels in the Windows sound settings.
 
 ## Stage display {#plateau}
@@ -215,14 +227,33 @@ Turn the HTTP option on, then call (GET request):
 ```
 /go   /pause   /stop   /next   /prev   /cut   /cue/3
 /select/3   /seek/10   /seek/-10   /seek/pct/50   /volume/80   /volume/up
-/live/toggle   /test/toggle   /bg/toggle   /state
+/live/toggle   /test/toggle   /bg/toggle   /mute/toggle   /state
+/pvseek/0.5   /pvseek/-0.04   /pvseek/pct/50   /pvstart   /pvend
+/in   /out   /inout/clear   /cuevol/80   /blackfade/1.5   /section/next   /section/prev
 ```
 
-On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue is refused in live mode.
+`/pvseek` moves the position in the **selected cue**'s timeline (the main window preview), `/in` and `/out` set the in and out points there (like “In here” and “Out here”), `/cuevol` sets the selected cue's volume (0 to 200 %), `/blackfade` the fade-to-black time, `/section` jumps to the next or previous section of the list.
+
+On a Stream Deck: “Website” action with the “GET request in background” option. Moving within a cue, setting in/out points, cue volume or fade-to-black time is refused in live mode; mute still works.
 
 ### Companion module and Mirabox N4 Pro
 
-The “Companion” folder of the zip contains the **Point Vidéo** module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Its presets for the **Mirabox N4 Pro** use the touch-strip knobs: pick the cue (press = GO), scrub within the cue (press = pause), pick a spot in the cue and go there, volume; and the keys for GO, pause, black and the cues with their names. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces.
+The “Companion” folder of the zip contains the **Point Vidéo** module for Companion 3.4 or later (Modules › Import module), connected to the IP address of the Point Vidéo computer, port 7333. It shows the cue on air, the next cue and the time left. Quit the Mirabox software and enable “Mirabox Stream Dock” in Companion › Surfaces. Presets for the **Mirabox N4 Pro** touch-strip knobs (turn / press):
+
+| Knob | Turn | Press |
+|---|---|---|
+| Cues | previous / next cue | GO |
+| Sections | previous / next section of the list | GO |
+| Scrub | ±2 s or ±10 s in the cue on air | pause |
+| Frame by frame | ±0.04 s in the cue on air | pause |
+| Go to | pick a spot in the cue (white marker) | go there |
+| Cue timeline | ±0.5 s in the selected cue | In here |
+| Fine timeline | ±1 frame in the selected cue | Out here |
+| Master volume | ±2 % | mute (or 100 %) |
+| Cue volume | ±2 % on the selected cue | 100 % |
+| Fade to black | time ±0.1 s | Black |
+
+On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module **1.1.0** with 3.2.0.
 
 ### OSC
 
@@ -230,18 +261,21 @@ For a lighting desk, QLab, TouchOSC…, on the chosen UDP port (8000 by default)
 
 ```
 /pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
+/pv/mute   /pv/pvseek 0.5   /pv/in   /pv/out   /pv/cuevol 80   /pv/blackfade 1.5   /pv/section 1
 ```
 
 ### MIDI
 
 Choose the device, then **learn** a key or button for each action. Option: a Program Change plays the matching cue.
 
-## ATEM switcher {#atem}
+## Video switcher (ATEM, GoStream) {#atem}
 
-1. Settings › ATEM switcher: the **IP address** and the **M/E bus**.
-2. In each cue, **ATEM commands…**: on start and/or at the end, choose the input, the transition (cut, auto transition, preview only), the audio (turn the input audio on, or AFV) and a delay.
+Point Vidéo controls a **Blackmagic ATEM** or an **OSEE GoStream** switcher (Duet, Duet 8 ISO, Deck).
 
-The end command is sent when the cue ends, or when you go to Black while it plays.
+1. Settings › Video switcher: tick **Control a video switcher**, choose the type, then the **IP address** (and the **M/E bus** for an ATEM). The GoStream is reached on port 19010, like Companion; Companion and Point Vidéo can be connected at the same time (check it on your switcher before the show).
+2. In each cue, **Switcher commands…**: on start and/or at the end, choose the input, the transition (cut, auto transition, preview only), the audio (turn the input audio on, or AFV) and a delay.
+
+The end command is sent when the cue ends, or when you go to Black while it plays. On a GoStream, the inputs offered are inputs 1 to 4, the media players, the colours, colour bars and black; the auto transition uses the type and duration set on the switcher. The light at the bottom of the window is green when the switcher is connected.
 
 ## Backup computer {#secours}
 
@@ -271,4 +305,4 @@ The video on air always takes priority over the control window, the preview and 
 
 ### Before your first show
 
-Rehearse on the control computer with the real projector and all the equipment you will use (ATEM, Stream Deck, MIDI, NDI, backup computer). Run **Check the show**, then switch to **live mode**.
+Rehearse on the control computer with the real projector and all the equipment you will use (ATEM or GoStream switcher, Stream Deck, N4 Pro, MIDI, NDI, backup computer). Run **Check the show**, then switch to **live mode**.
