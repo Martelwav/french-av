@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.4",
+  "version": "1.8.5",
   "date": "2026-12-17",
-  "notes_fr": "Windows Audio (WASAPI) plus fiable, bouton Synchroniser et calage automatique sur la fréquence du driver, recherche de mise à jour dans le menu, DeFeed KILL THEM ALL, timeline plus lisible, glisser-déposer de fichiers sur le multipiste, zoom dans l'éditeur de pad, grille de pads au choix et fenêtre pads séparée.",
-  "notes_en": "More reliable Windows Audio (WASAPI), Sync button and automatic driver sample rate matching, update check in the menu, DeFeed KILL THEM ALL, more readable timeline, drag and drop of audio files onto the multitrack, zoom in the pad editor, selectable pad grid and separate pads window.",
+  "notes_fr": "Garde-fou décrochages : une entrée sur une autre carte que la sortie (DirectSound, Windows Audio) est signalée et BAL repasse en sortie seule si le son décroche. EQ · Comp du lecteur audio ne gèle plus BAL. Inclut toutes les nouveautés 1.8.4.",
+  "notes_en": "Dropout guard: an input on a different card than the output (DirectSound, Windows Audio) is flagged and BAL switches to output only if the sound keeps dropping out. The audio player's EQ · Comp no longer freezes BAL. Includes everything new in 1.8.4.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
