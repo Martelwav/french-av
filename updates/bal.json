@@ -1,0 +1,13 @@
+{
+  "app": "bal",
+  "version": "1.8.3",
+  "date": "2026-12-17",
+  "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
+  "page_url": "https://martelwav.github.io/french-av/bal.html",
+  "downloads": {
+    "windows": "https://github.com/Martelwav/BAL/releases/download/bal/BAL-Windows-Setup.exe",
+    "mac": "https://github.com/Martelwav/BAL/releases/download/bal/BAL-Mac.dmg",
+    "mac-arm64": "https://github.com/Martelwav/BAL/releases/download/bal/BAL-Mac.dmg",
+    "mac-x64": "https://github.com/Martelwav/BAL/releases/download/bal/BAL-Mac.dmg"
+  }
+}

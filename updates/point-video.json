@@ -1,0 +1,12 @@
+{
+  "app": "point-video",
+  "version": "3.1.0",
+  "date": "2026-12-17",
+  "notes_url": "https://github.com/Martelwav/point-video/releases/tag/v3.1.0",
+  "page_url": "https://martelwav.github.io/french-av/point-video.html",
+  "downloads": {
+    "windows": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Windows.zip",
+    "mac-arm64": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Mac-Apple-Silicon.zip",
+    "mac-x64": "https://github.com/Martelwav/point-video/releases/download/v3.1.0/Point-Video-3.1.0-Mac-Intel.zip"
+  }
+}

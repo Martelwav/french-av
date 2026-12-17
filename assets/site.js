@@ -4,6 +4,7 @@
    BAL : release « bal » du dépôt BAL.
    Pour publier une nouvelle version : changer "version", "tag" et les noms de fichiers ci-dessous.
    "soon: true" grise un bouton tant que le fichier n'est pas en ligne. */
+/* Vérification des mises à jour dans les logiciels : changer aussi updates/bal.json et updates/point-video.json (version + liens). */
 const SITE = {
   owner: "Martelwav",
   repo:  "french-av",
