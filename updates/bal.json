@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.6",
-  "date": "2026-12-17",
-  "notes_fr": "Lecteur audio : EQ paramétrique 5 bandes et compresseur visuel, glisser-déposer cue list ↔ pads. Multipiste : plus de lecture accélérée (rééchantillonnage), forme d'onde de la piste choisie, curseur à l'arrêt, fichiers de longueurs différentes. BusComp : vumètre néon. Vue câblage : empiler les plugins en parallèle par glisser-déposer et patch libre (sauter des plugins, plugin vers plugin).",
-  "notes_en": "Audio player: 5-band parametric EQ and visual compressor, drag and drop between cue list and pads. Multitrack: no more sped-up playback (resampling), selected track waveform, cursor while stopped, files of different lengths. BusComp: neon VU meter. Wire view: stack plugins in parallel by drag and drop and free patching (skip plugins, plugin to plugin).",
+  "version": "1.8.7",
+  "date": "2026-12-18",
+  "notes_fr": "Correctif : BAL ne plante plus en passant en DirectSound. Haut-parleurs et réseau de micros d'une même carte sont reconnus comme une seule carte. Lecteur audio : bouton PAUSE (F8), mappable en MIDI / OSC. Rapport de plantage écrit dans Documents\\BAL\\Plantages.",
+  "notes_en": "Fix: BAL no longer crashes when switching to DirectSound. Speakers and microphone array of the same card are recognised as one card. Audio player: PAUSE button (F8), MIDI / OSC mappable. Crash report written to Documents\\BAL\\Plantages.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
