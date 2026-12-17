@@ -32,3 +32,7 @@ Code source : [Point Vidéo](https://github.com/Martelwav/point-video) · [BAL](
 Bugs et idées : onglet **Issues** de ce dépôt (formulaires « Signaler un bug » et « Proposer une idée »).
 
 made by FAV · French AV 🇫🇷 x Claude · Instagram : https://www.instagram.com/fav_french.av/
+
+## Référencement Google
+
+Après chaque modification des pages (nouvelle version, régénération), relancer `python3 _sources/seo.py` : il remet à jour les balises canonical / hreflang, la fiche logiciel (version lue dans assets/site.js) et `sitemap.xml`.
