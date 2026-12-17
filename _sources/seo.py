@@ -29,7 +29,10 @@ def patch(rel, fr, en, lang):
     h = re.sub(r'<link rel="canonical"[^>]*>\n?', "", h)
     h = re.sub(r'<link rel="alternate" hreflang="x-default"[^>]*>\n?', "", h)
     h = re.sub(r'<script type="application/ld\+json" id="seo">.*?</script>\n?', "", h, flags=re.S)
+    h = re.sub(r'<meta name="google-site-verification"[^>]*>\n?', "", h)
     add = f'<link rel="canonical" href="{BASE}{rel}">\n<link rel="alternate" hreflang="x-default" href="{BASE}{fr}">\n'
+    if rel == "index.html":  # validation Google Search Console
+        add += '<meta name="google-site-verification" content="nMc-bdiMcIsx-aY35-ipNJZFh6QxOoAGfXUEDdf9e9Q">\n'
     app = APPS.get(Path(fr).name)
     if app:
         ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
