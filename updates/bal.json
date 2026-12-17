@@ -1,7 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.3",
+  "version": "1.8.4",
   "date": "2026-12-17",
+  "notes_fr": "Windows Audio (WASAPI) plus fiable, bouton Synchroniser et calage automatique sur la fréquence du driver, recherche de mise à jour dans le menu, DeFeed KILL THEM ALL, timeline plus lisible, glisser-déposer de fichiers sur le multipiste, zoom dans l'éditeur de pad, grille de pads au choix et fenêtre pads séparée.",
+  "notes_en": "More reliable Windows Audio (WASAPI), Sync button and automatic driver sample rate matching, update check in the menu, DeFeed KILL THEM ALL, more readable timeline, drag and drop of audio files onto the multitrack, zoom in the pad editor, selectable pad grid and separate pads window.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
