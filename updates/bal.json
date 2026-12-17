@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.5",
+  "version": "1.8.6",
   "date": "2026-12-17",
-  "notes_fr": "Garde-fou décrochages : une entrée sur une autre carte que la sortie (DirectSound, Windows Audio) est signalée et BAL repasse en sortie seule si le son décroche. EQ · Comp du lecteur audio ne gèle plus BAL. Inclut toutes les nouveautés 1.8.4.",
-  "notes_en": "Dropout guard: an input on a different card than the output (DirectSound, Windows Audio) is flagged and BAL switches to output only if the sound keeps dropping out. The audio player's EQ · Comp no longer freezes BAL. Includes everything new in 1.8.4.",
+  "notes_fr": "Lecteur audio : EQ paramétrique 5 bandes et compresseur visuel, glisser-déposer cue list ↔ pads. Multipiste : plus de lecture accélérée (rééchantillonnage), forme d'onde de la piste choisie, curseur à l'arrêt, fichiers de longueurs différentes. BusComp : vumètre néon. Vue câblage : empiler les plugins en parallèle par glisser-déposer et patch libre (sauter des plugins, plugin vers plugin).",
+  "notes_en": "Audio player: 5-band parametric EQ and visual compressor, drag and drop between cue list and pads. Multitrack: no more sped-up playback (resampling), selected track waveform, cursor while stopped, files of different lengths. BusComp: neon VU meter. Wire view: stack plugins in parallel by drag and drop and free patching (skip plugins, plugin to plugin).",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
