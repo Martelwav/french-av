@@ -20,7 +20,7 @@ Les installeurs ne sont pas dans ce dépôt : ils sont joints aux **Releases** G
 
 | Logiciel | Dépôt et tag | Fichiers |
 |---|---|---|
-| Point Vidéo | `point-video`, tag `v3.0.1` | `Point-Video-3.0.1-Windows.zip`, `Point-Video-3.0.1-Mac-Apple-Silicon.zip`, `Point-Video-3.0.1-Mac-Intel.zip` |
+| Point Vidéo | `point-video`, tag `v3.1.0` | `Point-Video-3.1.0-Windows.zip`, `Point-Video-3.1.0-Mac-Apple-Silicon.zip`, `Point-Video-3.1.0-Mac-Intel.zip` |
 | BAL | `BAL`, tag `bal` | `BAL-Windows-Setup.exe` (à venir), `BAL-Mac.dmg` (à venir) |
 
 Pour publier une nouvelle version : créer la release dans le dépôt du logiciel, puis changer le numéro de version, le tag et les noms de fichiers en haut de `assets/site.js`.

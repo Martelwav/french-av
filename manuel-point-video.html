@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manuel de Point Vidéo 3.0.0 · French AV</title>
+<title>Manuel de Point Vidéo 3.1.0 · French AV</title>
 
 <meta name="description" content="Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.">
 <meta property="og:title" content="Manuel de Point Vidéo">
@@ -34,10 +34,10 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.0.0 · Mis à jour le 16 décembre 2026</div><h1>Manuel de Point Vidéo</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.1.0 · Mis à jour le 16 décembre 2026</div><h1>Manuel de Point Vidéo</h1></div></div>
   <p class="lead">Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.</p>
   <div class="btns">
-    <a class="btn" href="assets/manuels/Manuel-Point-Video-3.0.0.pdf" download>Télécharger le PDF</a>
+    <a class="btn" href="assets/manuels/Manuel-Point-Video-3.1.0.pdf" download>Télécharger le PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Télécharger Point Vidéo</a>
   </div>
 </div></header>
@@ -53,7 +53,7 @@
 </ul>
 <h3>Installer sous Windows</h3>
 <ol>
-<li>Lancez <strong>Installer Point Video 3.0.1.exe</strong> (dans le zip Windows).</li>
+<li>Lancez <strong>Installer Point Video 3.1.0.exe</strong> (dans le zip Windows).</li>
 <li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>. Ce message vient du fait que le logiciel n'est pas signé numériquement.</li>
 <li>L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show <code>.pvshow</code>.</li>
 </ol>
@@ -236,6 +236,12 @@
 <h3>Clavier et Stream Deck</h3>
 <p>Paramètres › Télécommande : des <strong>raccourcis globaux</strong>, qui marchent même quand Point Vidéo n'est pas au premier plan, pour Cue précédent, Cue suivant, Lecture, Pause, Stop.</p>
 <p>Sur un <strong>Stream Deck</strong> : action « Raccourci clavier » avec une touche F13 à F24, puis la même touche dans Point Vidéo. Des icônes prêtes sont fournies dans le dossier « Icones Stream Deck (FR) » (et EN).</p>
+<h3>Téléphone ou tablette</h3>
+<p>Un téléphone ou une tablette sur le même Wi-Fi pilote Point Vidéo depuis son navigateur, sans application à installer. Bouton <strong>TÉLÉCOMMANDE</strong> en bas de la fenêtre, puis <strong>Activer la télécommande (téléphone / tablette)</strong>, et scanner le <strong>QR code</strong> avec l'appareil photo (port 8080 par défaut). « Ajouter à l'écran d'accueil » en fait une vraie appli plein écran.</p>
+<p>Trois pages : <strong>Lecteur</strong> (GO, pause, noir, coupe, cue à l'antenne avec temps restant et barre pour aller à un endroit du cue, cue suivant, notes en gros), <strong>Cues</strong> (liste ou pads : toucher un cue le prépare pour le prochain GO, ▶ le lance tout de suite) et <strong>Réglages</strong> (volume, mode live, mire, fond).</p>
+<blockquote>
+<p><strong>Sécurité :</strong> accessible uniquement depuis le réseau local. Sur un réseau partagé, mettre un <strong>code PIN</strong>. En mode live, la télécommande respecte le verrou.</p>
+</blockquote>
 <h3>HTTP (Bitfocus Companion)</h3>
 <p>Activez l'option HTTP, puis appelez (requête GET) :</p>
 <pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3

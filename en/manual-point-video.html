@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Point Vidéo user guide 3.0.0 · French AV</title>
+<title>Point Vidéo user guide 3.1.0 · French AV</title>
 
 <meta name="description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
 <meta property="og:title" content="Point Vidéo user guide">
@@ -34,10 +34,10 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.0.0 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.1.0 · Updated 16 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
   <p class="lead">Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.</p>
   <div class="btns">
-    <a class="btn" href="../assets/manuels/Point-Video-3.0.0-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn" href="../assets/manuels/Point-Video-3.1.0-User-Guide.pdf" download>Download the PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Download Point Vidéo</a>
   </div>
 </div></header>
@@ -53,7 +53,7 @@
 </ul>
 <h3>Installing on Windows</h3>
 <ol>
-<li>Run <strong>Installer Point Video 3.0.1.exe</strong> (in the Windows zip).</li>
+<li>Run <strong>Installer Point Video 3.1.0.exe</strong> (in the Windows zip).</li>
 <li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the software is not digitally signed.</li>
 <li>The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates <code>.pvshow</code> show files.</li>
 </ol>
@@ -236,6 +236,12 @@
 <h3>Keyboard and Stream Deck</h3>
 <p>Settings › Remote control: <strong>global shortcuts</strong>, which work even when Point Vidéo is not in front, for Previous cue, Next cue, Play, Pause, Stop.</p>
 <p>On a <strong>Stream Deck</strong>: “Hotkey” action with a key from F13 to F24, then the same key in Point Vidéo. Ready-made icons are included in the “Stream Deck icons (EN)” folder (and FR).</p>
+<h3>Phone or tablet</h3>
+<p>A phone or tablet on the same Wi-Fi controls Point Vidéo from its browser, with no app to install. <strong>REMOTE</strong> button at the bottom of the window, then <strong>Enable the remote (phone / tablet)</strong>, and scan the <strong>QR code</strong> with the camera (port 8080 by default). “Add to Home Screen” turns it into a full-screen app.</p>
+<p>Three pages: <strong>Player</strong> (GO, pause, black, cut, cue on air with time left and a bar to jump within the cue, next cue, notes in large type), <strong>Cues</strong> (list or pads: tap a cue to make it the next GO, ▶ plays it right away) and <strong>Settings</strong> (volume, live mode, test pattern, background).</p>
+<blockquote>
+<p><strong>Security:</strong> only reachable from the local network. On a shared network, set a <strong>PIN code</strong>. In live mode the remote respects the lock.</p>
+</blockquote>
 <h3>HTTP (Bitfocus Companion)</h3>
 <p>Turn the HTTP option on, then call (GET request):</p>
 <pre><code>/go   /pause   /stop   /next   /prev   /cut   /cue/3

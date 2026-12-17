@@ -1,7 +1,7 @@
 ---
 title: Manuel de Point Vidéo
 product: Point Vidéo
-version: 3.0.0
+version: 3.1.0
 lead: Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.
 ---
 
@@ -15,7 +15,7 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 3.0.1.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 3.1.0.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 
@@ -199,6 +199,14 @@ Le panneau « Retour plateau » de la fenêtre principale envoie un **message au
 Paramètres › Télécommande : des **raccourcis globaux**, qui marchent même quand Point Vidéo n'est pas au premier plan, pour Cue précédent, Cue suivant, Lecture, Pause, Stop.
 
 Sur un **Stream Deck** : action « Raccourci clavier » avec une touche F13 à F24, puis la même touche dans Point Vidéo. Des icônes prêtes sont fournies dans le dossier « Icones Stream Deck (FR) » (et EN).
+
+### Téléphone ou tablette
+
+Un téléphone ou une tablette sur le même Wi-Fi pilote Point Vidéo depuis son navigateur, sans application à installer. Bouton **TÉLÉCOMMANDE** en bas de la fenêtre, puis **Activer la télécommande (téléphone / tablette)**, et scanner le **QR code** avec l'appareil photo (port 8080 par défaut). « Ajouter à l'écran d'accueil » en fait une vraie appli plein écran.
+
+Trois pages : **Lecteur** (GO, pause, noir, coupe, cue à l'antenne avec temps restant et barre pour aller à un endroit du cue, cue suivant, notes en gros), **Cues** (liste ou pads : toucher un cue le prépare pour le prochain GO, ▶ le lance tout de suite) et **Réglages** (volume, mode live, mire, fond).
+
+> **Sécurité :** accessible uniquement depuis le réseau local. Sur un réseau partagé, mettre un **code PIN**. En mode live, la télécommande respecte le verrou.
 
 ### HTTP (Bitfocus Companion)
 

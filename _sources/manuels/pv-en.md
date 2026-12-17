@@ -1,7 +1,7 @@
 ---
 title: Point Vidéo user guide
 product: Point Vidéo
-version: 3.0.0
+version: 3.1.0
 lead: Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.
 ---
 
@@ -15,7 +15,7 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 3.0.1.exe** (in the Windows zip).
+1. Run **Installer Point Video 3.1.0.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
@@ -199,6 +199,14 @@ The “Stage display” panel in the main window sends a **message to the speake
 Settings › Remote control: **global shortcuts**, which work even when Point Vidéo is not in front, for Previous cue, Next cue, Play, Pause, Stop.
 
 On a **Stream Deck**: “Hotkey” action with a key from F13 to F24, then the same key in Point Vidéo. Ready-made icons are included in the “Stream Deck icons (EN)” folder (and FR).
+
+### Phone or tablet
+
+A phone or tablet on the same Wi-Fi controls Point Vidéo from its browser, with no app to install. **REMOTE** button at the bottom of the window, then **Enable the remote (phone / tablet)**, and scan the **QR code** with the camera (port 8080 by default). “Add to Home Screen” turns it into a full-screen app.
+
+Three pages: **Player** (GO, pause, black, cut, cue on air with time left and a bar to jump within the cue, next cue, notes in large type), **Cues** (list or pads: tap a cue to make it the next GO, ▶ plays it right away) and **Settings** (volume, live mode, test pattern, background).
+
+> **Security:** only reachable from the local network. On a shared network, set a **PIN code**. In live mode the remote respects the lock.
 
 ### HTTP (Bitfocus Companion)
 
