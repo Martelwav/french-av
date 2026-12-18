@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.7",
+  "version": "1.8.8",
   "date": "2026-12-18",
-  "notes_fr": "Correctif : BAL ne plante plus en passant en DirectSound. Haut-parleurs et réseau de micros d'une même carte sont reconnus comme une seule carte. Lecteur audio : bouton PAUSE (F8), mappable en MIDI / OSC. Rapport de plantage écrit dans Documents\\BAL\\Plantages.",
-  "notes_en": "Fix: BAL no longer crashes when switching to DirectSound. Speakers and microphone array of the same card are recognised as one card. Audio player: PAUSE button (F8), MIDI / OSC mappable. Crash report written to Documents\\BAL\\Plantages.",
+  "notes_fr": "Lecteur audio : automation de volume sur chaque média et EQ dynamique BAL en plus de l'EQ et du compresseur. Multipiste : grille de patch (une piste vers plusieurs sorties), bouton Réinitialiser, zoom sur la forme d'onde et message pendant son calcul. Racks nommables. Learn annulé au changement d'onglet. Plugins Waves (F6…) : le scan du WaveShell n'est plus abandonné.",
+  "notes_en": "Audio player: per-media volume automation and BAL dynamic EQ alongside the EQ and compressor. Multitrack: patch grid (one track to several outputs), Reset button, waveform zoom and a message while it is computed. Racks can be named. Pending learn cancelled on tab change. Waves plugins (F6…): the WaveShell scan is no longer aborted.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
