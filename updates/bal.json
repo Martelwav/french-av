@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.10.0",
+  "version": "1.10.1",
   "date": "2026-12-18",
-  "notes_fr": "Moteur audio : racks calculés en parallèle sur plusieurs cœurs, comme REAPER (sandbox en parallèle). Windows : priorité « Pro Audio » (MMCSS) pour tous les pilotes, minuterie 1 ms, plus de bridage d'économie d'énergie ni de veille pendant le live. Cue Playlist dans le lecteur (à la suite, aléatoire, en boucle, sur PAD). Mode simple / avancé, mélange de plusieurs cartes son synchronisées (gigue et buffer automatiques), CPU et latence en haut, bouton PANIC, langue avec baguette, logo FAV, inspecteur agrandi. Raccourci Windows « BAL - La Boîte A Live ». Commande Spotify retirée.",
-  "notes_en": "Audio engine: racks processed in parallel on several cores, like REAPER (sandboxes in parallel). Windows: “Pro Audio” priority (MMCSS) for every driver, 1 ms timer, no power throttling or sleep during the show. Playlist cue in the player (in order, shuffle, loop, on a PAD). Simple / advanced mode, synchronised multi-card mixing (automatic jitter and buffer), CPU and latency at the top, PANIC button, language with baguette, FAV logo, bigger inspector. Windows shortcut “BAL - La Boîte A Live”. Spotify control removed.",
+  "notes_fr": "DeFeed : latence ramenée à 1,0 ms et nouveau débruitage voix (Voice Denoise). Windows Audio : bouton « Réduire la latence » (mode faible latence, ~5 ms si le pilote l'accepte). DirectSound : l'alerte « deux cartes différentes » ne s'affiche plus qu'en cas de vrais décrochages. Sélecteur Simple / Avancé en bas de la fenêtre principale. Rappel 1.10.0 : racks en parallèle sur plusieurs cœurs, priorité Pro Audio sous Windows, cue Playlist.",
+  "notes_en": "DeFeed: latency down to 1.0 ms and new voice denoising (Voice Denoise). Windows Audio: “Lower latency” button (low latency mode, ~5 ms if the driver allows it). DirectSound: the “two different cards” warning now only shows on real dropouts. Simple / Advanced selector at the bottom of the main window. Also in 1.10.0: racks processed in parallel on several cores, Pro Audio priority on Windows, Playlist cue.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
