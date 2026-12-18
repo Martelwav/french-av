@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.8.9",
+  "version": "1.10.0",
   "date": "2026-12-18",
-  "notes_fr": "Windows : DirectSound par défaut au premier lancement (au lieu de « Windows Audio »). DirectSound : buffer minimum 512 échantillons contre les clics (Realtek…). Garde-fou : si les décrochages s'accumulent en DirectSound / Windows Audio, BAL augmente tout seul le buffer d'un cran.",
-  "notes_en": "Windows: DirectSound by default on first launch (instead of “Windows Audio”). DirectSound: 512-sample minimum buffer against clicks (Realtek…). Safeguard: if dropouts pile up in DirectSound / Windows Audio, BAL raises the buffer one step by itself.",
+  "notes_fr": "Moteur audio : racks calculés en parallèle sur plusieurs cœurs, comme REAPER (sandbox en parallèle). Windows : priorité « Pro Audio » (MMCSS) pour tous les pilotes, minuterie 1 ms, plus de bridage d'économie d'énergie ni de veille pendant le live. Cue Playlist dans le lecteur (à la suite, aléatoire, en boucle, sur PAD). Mode simple / avancé, mélange de plusieurs cartes son synchronisées (gigue et buffer automatiques), CPU et latence en haut, bouton PANIC, langue avec baguette, logo FAV, inspecteur agrandi. Raccourci Windows « BAL - La Boîte A Live ». Commande Spotify retirée.",
+  "notes_en": "Audio engine: racks processed in parallel on several cores, like REAPER (sandboxes in parallel). Windows: “Pro Audio” priority (MMCSS) for every driver, 1 ms timer, no power throttling or sleep during the show. Playlist cue in the player (in order, shuffle, loop, on a PAD). Simple / advanced mode, synchronised multi-card mixing (automatic jitter and buffer), CPU and latency at the top, PANIC button, language with baguette, FAV logo, bigger inspector. Windows shortcut “BAL - La Boîte A Live”. Spotify control removed.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
