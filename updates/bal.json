@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.10.2",
-  "date": "2026-12-18",
-  "notes_fr": "Nouveaux plugins BAL Reverb (presets Hall, Plate, Room, Gated, Vocal, Drum) et BAL Convolution, sans latence. Bouton LEARN : tout bouton de BAL s'assigne à une touche, un contrôleur MIDI ou un OSC. Recherche dans les raccourcis. Lecteur : ASSIGNER et flèches de cue bien visibles, inspecteur redimensionnable, fondus à tirer sur la forme d'onde, clic = tête de lecture, STOP LISTE / STOP PADS, un GO coupe le cue en cours (option). Grille de patch : une sortie = une piste. Interface des plugins qui revient seule.",
-  "notes_en": "New BAL Reverb (Hall, Plate, Room, Gated, Vocal, Drum presets) and BAL Convolution plugins, zero latency. LEARN button: any BAL button can be assigned to a key, a MIDI controller or OSC. Shortcut search. Player: prominent ASSIGN and cue arrows, resizable inspector, draggable fades on the waveform, click = playhead, STOP LIST / STOP PADS, GO stops the current cue (optional). Patch grid: one output = one track. Plugin GUIs come back on their own.",
+  "version": "1.10.3",
+  "date": "2026-12-19",
+  "notes_fr": "Plugins : menu groupé par sous-dossiers (EQ, Dynamique…) pour les gros éditeurs, recherche de plugin, scan annulable, nouveau BAL Delay. Télécommande : boutons CUE PRÉC. / CUE SUIV. et cue en standby toujours visible. Mode LIVE : verrouillage depuis le menu, mot de passe optionnel.",
+  "notes_en": "Plugins: menu grouped by subfolders (EQ, Dynamics…) for large makers, plugin search, cancellable scan, new BAL Delay plugin. Remote: CUE PREV / CUE NEXT buttons and the standby cue stays in view. LIVE mode: lock from the menu, optional password.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {
