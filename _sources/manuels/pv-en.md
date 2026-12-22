@@ -1,8 +1,8 @@
 ---
 title: Point Vidéo user guide
 product: Point Vidéo
-version: 3.2.0
-updated: Updated 17 December 2026
+version: 3.2.1
+updated: Updated 22 December 2026
 lead: Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.
 ---
 
@@ -16,7 +16,7 @@ lead: Show video playback for conferences, concerts and events, on Windows and M
 
 ### Installing on Windows
 
-1. Run **Installer Point Video 3.2.0.exe** (in the Windows zip).
+1. Run **Installer Point Video 3.2.1.exe** (in the Windows zip).
 2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. This appears because the software is not digitally signed.
 3. The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates `.pvshow` show files.
 
@@ -124,12 +124,12 @@ Select a cue: its settings appear next to the preview.
 - **At the end**: hold the last frame, fade to black, or play the next cue.
 - **Start and end points**, to play only part of the media.
 - **Framing**: crop in % and fit to screen (fit, fill, stretch). In advanced mode, **Crop with the mouse** under the preview: move the frame and drag its handles directly in the picture.
-- **Trigger key**: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. That key plays the cue directly, even in live mode. Backspace clears it.
+- **Trigger key**: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. The letter is the one printed on your keyboard, whatever its layout. That key plays the cue directly, even in live mode. Backspace clears it.
 - **Switcher commands** (ATEM or GoStream) when the cue starts and ends (see [Video switcher](#atem)).
 
 ### Cue audio
 
-- **Volume** (adjustable live), **audio fade in** and **audio fade out**.
+- **Volume** from 0 to 200% (adjustable live), **audio fade in** and **audio fade out**.
 - **Advanced audio…**:
   - **4-band** parametric equaliser (low and high shelves, two bell bands) with its curve: drag the points with the mouse (frequency horizontally, gain vertically, mouse wheel for Q width);
   - **compressor**: adjustable threshold, 8:1 ratio, gain reduction meter.
@@ -155,7 +155,7 @@ The **padlock** (Ctrl+L) locks all editing. You can still play, pause, go to bla
 ### Automatic safeguards
 
 - Only one Point Vidéo window at a time: launching it again brings the open window to the front.
-- If an output crashes, it restarts by itself and resumes the video where it was. If the control window crashes, it reloads without cutting the outputs.
+- If an output crashes, it restarts by itself and resumes the video where it was. If the control window crashes, it reloads without cutting the outputs and gets back the show, the volume and live mode.
 - A file dropped by mistake on an output does not replace the picture. The keyboard always comes back to the control window: Space = GO works even after clicking an output.
 - The same cue triggered twice within 0.3 s (double press, bouncing controller) only plays once.
 - **Sound card unplugged**: alert, sound goes to the default device, then comes back by itself when plugged in again.
@@ -253,7 +253,7 @@ The “Companion” folder of the zip contains the **Point Vidéo** module for C
 | Cue volume | ±2 % on the selected cue | 100 % |
 | Fade to black | time ±0.1 s | Black |
 
-On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module **1.1.0** with 3.2.0.
+On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module **1.1.0** with 3.2.1.
 
 ### OSC
 

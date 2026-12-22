@@ -10,13 +10,13 @@ const SITE = {
   repo:  "french-av",
   products: {
     pv: {
-      version: "3.2.0",
-      tag: "v3.2.0",
+      version: "3.2.1",
+      tag: "v3.2.1",
       repo: "point-video",   // les installeurs sont publiés automatiquement dans la release du dépôt point-video
       files: [
-        { os: "win", label: "Windows",           sub: "10 et 11 · 64 bits", file: "Point-Video-3.2.0-Windows.zip" },
-        { os: "mac", label: "Mac Apple Silicon", sub: "M1 à M5",            file: "Point-Video-3.2.0-Mac-Apple-Silicon.zip" },
-        { os: "mac", label: "Mac Intel",         sub: "Processeur Intel",   file: "Point-Video-3.2.0-Mac-Intel.zip" }
+        { os: "win", label: "Windows",           sub: "10 et 11 · 64 bits", file: "Point-Video-3.2.1-Windows.zip" },
+        { os: "mac", label: "Mac Apple Silicon", sub: "M1 à M5",            file: "Point-Video-3.2.1-Mac-Apple-Silicon.zip" },
+        { os: "mac", label: "Mac Intel",         sub: "Processeur Intel",   file: "Point-Video-3.2.1-Mac-Intel.zip" }
       ],
       source: "https://github.com/Martelwav/point-video", license: "GPLv3"
     },

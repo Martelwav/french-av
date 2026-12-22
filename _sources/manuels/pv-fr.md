@@ -1,8 +1,8 @@
 ---
 title: Manuel de Point Vidéo
 product: Point Vidéo
-version: 3.2.0
-updated: Mis à jour le 17 décembre 2026
+version: 3.2.1
+updated: Mis à jour le 22 décembre 2026
 lead: Lecture vidéo de régie pour conférences, concerts et événements, sous Windows et Mac. Ce manuel couvre l'installation, la préparation d'un show, le direct et tous les réglages.
 ---
 
@@ -16,7 +16,7 @@ lead: Lecture vidéo de régie pour conférences, concerts et événements, sous
 
 ### Installer sous Windows
 
-1. Lancez **Installer Point Video 3.2.0.exe** (dans le zip Windows).
+1. Lancez **Installer Point Video 3.2.1.exe** (dans le zip Windows).
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message vient du fait que le logiciel n'est pas signé numériquement.
 3. L'installateur demande sa langue (français ou anglais). L'installation ne demande pas de droits administrateur ; elle crée un raccourci sur le Bureau et dans le menu Démarrer, et associe les fichiers de show `.pvshow`.
 
@@ -124,12 +124,12 @@ Sélectionnez un cue : ses réglages s'affichent à côté de l'aperçu.
 - **À la fin** : figer la dernière image, fondu au noir, ou enchaîner le cue suivant.
 - **Points de début et de fin**, pour ne jouer qu'une partie du média.
 - **Cadrage** : rognage en % et ajustement à l'écran (adapter, remplir, étirer). En mode avancé, **Cadrer à la souris** sous l'aperçu : déplacez le cadre et tirez ses poignées directement dans l'image.
-- **Touche de lancement** : cliquez dans la case puis appuyez sur une lettre (sauf P et M), une touche F1 à F12 ou Maj + chiffre. Cette touche lance le cue directement, même en mode live. Retour arrière pour l'effacer.
+- **Touche de lancement** : cliquez dans la case puis appuyez sur une lettre (sauf P et M), une touche F1 à F12 ou Maj + chiffre. La lettre est celle écrite sur votre clavier (AZERTY ou autre). Cette touche lance le cue directement, même en mode live. Retour arrière pour l'effacer.
 - **Commandes du mélangeur** (ATEM ou GoStream) au lancement et à la fin du cue (voir [Mélangeur vidéo](#atem)).
 
 ### Son du cue
 
-- **Volume** (modifiable en direct), **fondu audio d'entrée** et **fondu audio de sortie**.
+- **Volume** de 0 à 200 % (modifiable en direct), **fondu audio d'entrée** et **fondu audio de sortie**.
 - **Audio avancé…** :
   - égaliseur paramétrique **4 bandes** (grave et aigu en plateau, deux bandes en cloche) avec sa courbe : déplacez les points à la souris (fréquence à l'horizontale, gain à la verticale, molette pour la largeur Q) ;
   - **compresseur** : seuil réglable, ratio 8:1, vumètre de réduction de gain.
@@ -155,7 +155,7 @@ Le **cadenas** (Ctrl+L) verrouille toute l'édition. Il reste : lancer, pause, n
 ### Protections automatiques
 
 - Une seule fenêtre Point Vidéo à la fois : le relancer ramène la fenêtre déjà ouverte.
-- Si une sortie plante, elle se relance seule et reprend la vidéo là où elle en était. Si la fenêtre de régie plante, elle se recharge sans couper les sorties.
+- Si une sortie plante, elle se relance seule et reprend la vidéo là où elle en était. Si la fenêtre de régie plante, elle se recharge sans couper les sorties et retrouve le show, le volume et le mode live.
 - Un fichier lâché par erreur sur une sortie ne remplace pas l'image. Le clavier revient toujours à la régie : Espace = GO marche même après un clic sur une sortie.
 - Un même cue lancé deux fois en moins de 0,3 s (double appui, contrôleur qui rebondit) n'est lancé qu'une fois.
 - **Carte son débranchée** : alerte, le son passe par la carte par défaut, puis revient seul au rebranchement.
@@ -253,7 +253,7 @@ Le dossier « Companion » du zip contient le module **Point Vidéo** pour Compa
 | Volume du cue | ±2 % sur le cue sélectionné | 100 % |
 | Fondu au noir | durée ±0,1 s | Noir |
 
-Sur les touches de la timeline, une barre montre le début (vert), la fin (rouge) et la position (blanc). Les 10 touches reçoivent GO, pause, noir, muet, les cues avec leur nom (rouge à l'antenne, vert = prochain GO) et les touches Début ici, Fin ici, Effacer, aller au début ou à la fin réglés. Module **1.1.0** à réimporter avec la 3.2.0.
+Sur les touches de la timeline, une barre montre le début (vert), la fin (rouge) et la position (blanc). Les 10 touches reçoivent GO, pause, noir, muet, les cues avec leur nom (rouge à l'antenne, vert = prochain GO) et les touches Début ici, Fin ici, Effacer, aller au début ou à la fin réglés. Module **1.1.0** à réimporter avec la 3.2.1.
 
 ### OSC
 

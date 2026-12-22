@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Point Vidéo user guide 3.2.0 · French AV</title>
+<title>Point Vidéo user guide 3.2.1 · French AV</title>
 
 <meta name="description" content="Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.">
 <meta property="og:title" content="Point Vidéo user guide">
@@ -36,10 +36,10 @@
 </div></nav>
 
 <header class="mhead"><div class="wrap">
-  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.2.0 · Updated 17 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
+  <div class="mtitle"><img class="appicon m" src="../assets/brand/pv-icon-128.png" alt="Point Vidéo"><div><div class="caption">Version 3.2.1 · Updated 22 December 2026</div><h1>Point Vidéo user guide</h1></div></div>
   <p class="lead">Show video playback for conferences, concerts and events, on Windows and Mac. This guide covers installation, preparing a show, running it live and every setting.</p>
   <div class="btns">
-    <a class="btn" href="../assets/manuels/Point-Video-3.2.0-User-Guide.pdf" download>Download the PDF</a>
+    <a class="btn" href="../assets/manuels/Point-Video-3.2.1-User-Guide.pdf" download>Download the PDF</a>
     <a class="btn ghost" href="point-video.html#telecharger">Download Point Vidéo</a>
   </div>
 </div></header>
@@ -55,7 +55,7 @@
 </ul>
 <h3>Installing on Windows</h3>
 <ol>
-<li>Run <strong>Installer Point Video 3.2.0.exe</strong> (in the Windows zip).</li>
+<li>Run <strong>Installer Point Video 3.2.1.exe</strong> (in the Windows zip).</li>
 <li>If Windows shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the software is not digitally signed.</li>
 <li>The installer asks for its language (French or English). Installation needs no administrator rights; it creates shortcuts on the Desktop and in the Start menu, and associates <code>.pvshow</code> show files.</li>
 </ol>
@@ -177,12 +177,12 @@
 <li><strong>At the end</strong>: hold the last frame, fade to black, or play the next cue.</li>
 <li><strong>Start and end points</strong>, to play only part of the media.</li>
 <li><strong>Framing</strong>: crop in % and fit to screen (fit, fill, stretch). In advanced mode, <strong>Crop with the mouse</strong> under the preview: move the frame and drag its handles directly in the picture.</li>
-<li><strong>Trigger key</strong>: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. That key plays the cue directly, even in live mode. Backspace clears it.</li>
+<li><strong>Trigger key</strong>: click the box then press a letter (except P and M), a key from F1 to F12 or Shift + digit. The letter is the one printed on your keyboard, whatever its layout. That key plays the cue directly, even in live mode. Backspace clears it.</li>
 <li><strong>Switcher commands</strong> (ATEM or GoStream) when the cue starts and ends (see <a href="#atem">Video switcher</a>).</li>
 </ul>
 <h3>Cue audio</h3>
 <ul>
-<li><strong>Volume</strong> (adjustable live), <strong>audio fade in</strong> and <strong>audio fade out</strong>.</li>
+<li><strong>Volume</strong> from 0 to 200% (adjustable live), <strong>audio fade in</strong> and <strong>audio fade out</strong>.</li>
 <li><strong>Advanced audio…</strong>:</li>
 <li><strong>4-band</strong> parametric equaliser (low and high shelves, two bell bands) with its curve: drag the points with the mouse (frequency horizontally, gain vertically, mouse wheel for Q width);</li>
 <li><strong>compressor</strong>: adjustable threshold, 8:1 ratio, gain reduction meter.</li>
@@ -203,7 +203,7 @@
 <h3>Automatic safeguards</h3>
 <ul>
 <li>Only one Point Vidéo window at a time: launching it again brings the open window to the front.</li>
-<li>If an output crashes, it restarts by itself and resumes the video where it was. If the control window crashes, it reloads without cutting the outputs.</li>
+<li>If an output crashes, it restarts by itself and resumes the video where it was. If the control window crashes, it reloads without cutting the outputs and gets back the show, the volume and live mode.</li>
 <li>A file dropped by mistake on an output does not replace the picture. The keyboard always comes back to the control window: Space = GO works even after clicking an output.</li>
 <li>The same cue triggered twice within 0.3 s (double press, bouncing controller) only plays once.</li>
 <li><strong>Sound card unplugged</strong>: alert, sound goes to the default device, then comes back by itself when plugged in again.</li>
@@ -325,7 +325,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module <strong>1.1.0</strong> with 3.2.0.</p>
+<p>On the timeline keys, a bar shows the in point (green), the out point (red) and the position (white). The 10 keys take GO, pause, black, mute, the cues with their names (red on air, green = next GO) and In here, Out here, Clear, go to in or out point. Re-import module <strong>1.1.0</strong> with 3.2.1.</p>
 <h3>OSC</h3>
 <p>For a lighting desk, QLab, TouchOSC…, on the chosen UDP port (8000 by default):</p>
 <pre><code>/pv/go   /pv/pause   /pv/stop   /pv/next   /pv/prev   /pv/cut   /pv/cue 3
