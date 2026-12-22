@@ -1,9 +1,9 @@
 {
   "app": "bal",
-  "version": "1.10.3",
-  "date": "2026-12-19",
-  "notes_fr": "Plugins : menu groupé par sous-dossiers (EQ, Dynamique…) pour les gros éditeurs, recherche de plugin, scan annulable, nouveau BAL Delay. Télécommande : boutons CUE PRÉC. / CUE SUIV. et cue en standby toujours visible. Mode LIVE : verrouillage depuis le menu, mot de passe optionnel.",
-  "notes_en": "Plugins: menu grouped by subfolders (EQ, Dynamics…) for large makers, plugin search, cancellable scan, new BAL Delay plugin. Remote: CUE PREV / CUE NEXT buttons and the standby cue stays in view. LIVE mode: lock from the menu, optional password.",
+  "version": "1.10.5",
+  "date": "2026-12-22",
+  "notes_fr": "Version de fiabilité : relecture complète et nombreuses corrections. Lecteur : STOP en pause, même son joué par un cue et un pad, playlists. Les assignations MIDI / OSC suivent les cues et les plugins déplacés. Un plugin qui sort un signal invalide est coupé puis relancé seul. PANIC coupe les queues de reverb. Une session déplacée retrouve ses sons. L'interface des plugins BAL revient à chaque fois, LEARN limité aux commandes de jeu.",
+  "notes_en": "Reliability release: full code review and many fixes. Player: STOP while paused, same sound on a cue and a pad, playlists. MIDI / OSC assignments follow moved cues and plugins. A plugin that outputs an invalid signal is cut, then restarted on its own. PANIC cuts reverb tails. A session moved to another folder finds its sounds. BAL plugin interfaces always come back, LEARN limited to show controls.",
   "notes_url": "https://github.com/Martelwav/BAL/releases/tag/bal",
   "page_url": "https://martelwav.github.io/french-av/bal.html",
   "downloads": {

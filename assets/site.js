@@ -21,7 +21,7 @@ const SITE = {
       source: "https://github.com/Martelwav/point-video", license: "GPLv3"
     },
     bal: {
-      version: "1.10.3",
+      version: "1.10.5",
       tag: "bal",
       repo: "BAL",   // les installeurs sont publiés automatiquement par le dépôt BAL (release « bal »)
       files: [
